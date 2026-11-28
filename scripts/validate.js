@@ -12,12 +12,15 @@
 'use strict';
 
 const { readLinks, readTagGroups, tagVocabulary, normalizeUrl, linkId } = require('./lib/links');
+const { readBoards, validateBoards } = require('./lib/boards');
 const { CATEGORY_ORDER } = require('./lib/taxonomy');
 
 const REQUIRED = ['url', 'title', 'why', 'tags', 'category', 'added', 'favorite'];
-const ALLOWED = new Set(REQUIRED);
+const OPTIONAL = ['screenshot', 'palette', 'stack', 'fonts', 'region'];
+const ALLOWED = new Set([...REQUIRED, ...OPTIONAL]);
 const TAG_RE = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
+const HEX_RE = /^#[0-9a-fA-F]{6}$/;
 
 function isDate(value) {
   if (!DATE_RE.test(value)) return false;
@@ -146,6 +149,43 @@ function validateLinks(links, groups) {
       errors.push(at + '.favorite: must be true or false');
     }
 
+    if (link.screenshot !== undefined) {
+      if (typeof link.screenshot !== 'string' || !/^https:\/\//.test(link.screenshot)) {
+        errors.push(at + '.screenshot: must be an https url');
+      }
+    }
+
+    if (link.palette !== undefined) {
+      if (!Array.isArray(link.palette) || link.palette.length > 6) {
+        errors.push(at + '.palette: must be an array of up to 6 hex colours');
+      } else {
+        link.palette.forEach((colour, colourIndex) => {
+          if (typeof colour !== 'string' || !HEX_RE.test(colour)) {
+            errors.push(at + '.palette[' + colourIndex + ']: must look like #112233');
+          }
+        });
+      }
+    }
+
+    for (const key of ['stack', 'fonts']) {
+      if (link[key] === undefined) continue;
+      if (!Array.isArray(link[key]) || link[key].length > 8) {
+        errors.push(at + '.' + key + ': must be an array of up to 8 strings');
+        continue;
+      }
+      link[key].forEach((value, valueIndex) => {
+        if (typeof value !== 'string' || !value.trim() || value.length > 60) {
+          errors.push(at + '.' + key + '[' + valueIndex + ']: must be a short non-empty string');
+        }
+      });
+    }
+
+    if (link.region !== undefined) {
+      if (typeof link.region !== 'string' || !link.region.trim() || link.region.length > 40) {
+        errors.push(at + '.region: must be a short non-empty string');
+      }
+    }
+
     if (typeof link.url === 'string') {
       const id = linkId(link.url);
       if (seenIds.has(id)) {
@@ -163,6 +203,7 @@ function main() {
   const links = readLinks();
   const groups = readTagGroups();
   const result = validateLinks(links, groups);
+  if (Array.isArray(links)) result.errors.push(...validateBoards(readBoards(), links));
 
   for (const warning of result.warnings) console.warn('warning: ' + warning);
 

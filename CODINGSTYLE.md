@@ -115,6 +115,19 @@ this document explains the design language and engineering conventions used in r
 - `ramani add` is a dry run by default. `--write` validates the entry, writes it, then regenerates the api and readme.
 - cli output uses lowercase and one `#` heading, like the readme.
 
+# boards
+
+- `data/boards.json` is the source for named collections. `_data/boards.json` is a symlink so jekyll can read it.
+- every board url must already exist in `data/links.json`. never add arbitrary urls.
+- boards are published at `api/boards.json` and shareable as `/?board=name`.
+- optional link fields are `screenshot`, `palette`, `stack`, `fonts` and `region`. add them only when accurate.
+
+# deep links
+
+- the index reads `?q=`, `?tag=`, `?category=` and `?board=` on load.
+- keep those params in sync when the search or filters change, using `history.replaceState`.
+- deep links must work without javascript as plain page loads, and must degrade to the full index otherwise.
+
 # feed
 
 - `feed.xml` is an atom feed of the 30 newest links, rendered by jekyll from `data/links.json`.

@@ -1,6 +1,7 @@
 'use strict';
 
 const fs = require('fs');
+const os = require('os');
 const path = require('path');
 const crypto = require('crypto');
 
@@ -8,9 +9,22 @@ const { ROOT } = require('./site');
 
 const DATA_FILE = path.join(ROOT, 'data', 'links.json');
 const TAGS_FILE = path.join(ROOT, 'tags.md');
+const CACHE_DIR = process.env.XDG_CACHE_HOME
+  ? path.join(process.env.XDG_CACHE_HOME, 'ramani')
+  : path.join(os.homedir(), '.cache', 'ramani');
+const CACHE_DATA_FILE = path.join(CACHE_DIR, 'links.json');
 
-function readLinks() {
-  return JSON.parse(fs.readFileSync(DATA_FILE, 'utf8'));
+// Build scripts always read the checked-in data. the cli and mcp server use
+// this resolver so an installed copy can fall back to `ramani sync`.
+function resolveDataFile() {
+  if (process.env.RAMANI_DATA) return path.resolve(process.env.RAMANI_DATA);
+  if (fs.existsSync(DATA_FILE)) return DATA_FILE;
+  if (fs.existsSync(CACHE_DATA_FILE)) return CACHE_DATA_FILE;
+  return DATA_FILE;
+}
+
+function readLinks(file = DATA_FILE) {
+  return JSON.parse(fs.readFileSync(file, 'utf8'));
 }
 
 /**
@@ -96,6 +110,8 @@ function linkId(raw) {
 module.exports = {
   DATA_FILE,
   TAGS_FILE,
+  CACHE_DATA_FILE,
+  resolveDataFile,
   readLinks,
   readTagGroups,
   tagVocabulary,

@@ -29,7 +29,16 @@ node scripts/test-mcp.js
 # search, browse and draft entries from the terminal
 node bin/ramani search "fintech dashboard"
 node bin/ramani brief "onboarding for farmers"
+node bin/ramani export "fintech onboarding" --out brief.md
+node bin/ramani digest --since 7d
+node bin/ramani board add fintech-onboarding "Mercury"
 node bin/ramani add https://example.com
+
+# refresh the read-only cache for an installed copy
+node bin/ramani sync
+
+# report-only link liveness check
+node scripts/check-links.js --limit 20
 
 # run the local mcp server on stdio
 node mcp/server.js
@@ -85,10 +94,14 @@ commit the data and every regenerated file together.
 - `category` must come from `scripts/lib/taxonomy.js`. adding a category also means updating the enum in `data/links.schema.json` and the category dropdown in `.github/ISSUE_TEMPLATE/submit-a-link.yml`.
 - `added` is a real `yyyy-mm-dd` date and cannot be in the future.
 - `favorite` is `true` only for standout start-here picks.
+- optional enrichment fields are `screenshot`, `palette`, `stack`, `fonts` and `region`. only add them when they are accurate and maintainable.
+- boards live in `data/boards.json`. every board url must be a canonical url already in `data/links.json`.
 - never edit `README.md` tables, `api/`, `llms.txt` or `llms-full.txt` directly.
 - ranking lives only in `scripts/lib/search.js`. the cli and the mcp server must call it instead of reimplementing scoring.
 - the mcp server writes protocol messages to stdout. logs and diagnostics go to stderr, never stdout.
 - `ramani add` is a dry run by default. `--write` validates the candidate, then regenerates the api and readme.
+- `ramani sync` writes only `~/.cache/ramani/links.json`. it never edits the checkout.
+- `scripts/check-links.js` is report-only. it never deletes or edits links.
 - keep prose lowercase, calm and direct. no exclamation marks.
 - never commit `.env`, `_config.local.yml` or a model api key. the chat secret lives in supabase.
 - the site must keep working without javascript. scripts only add search, filtering, the palette and the chat.
@@ -109,20 +122,25 @@ commit the data and every regenerated file together.
 
 # layout
 
-- `index.html` is the home page: hero, search, tag filters, command palette and the grid.
+- `index.html` is the home page: hero, search, tag filters, command palette, board and category deep links, and the grid.
 - `cli.md` is the public command line reference at `/cli/`.
+- `taste.md` is the public note on why the directory and the tool exist.
 - `tags.md` is the tag vocabulary with live counts.
 - `_layouts/` and `_includes/` hold the frame.
 - `assets/css/style.css` is the only stylesheet.
 - `assets/js/` holds vanilla javascript with no build step.
 - `feed.xml` is the atom feed.
-- `bin/ramani` is the dependency-free cli for search, random, brief, get, similar, tags, stats, add and validate.
+- `bin/ramani` is the dependency-free cli for search, random, brief, get, open, similar, export, digest, boards, tags, stats, sync, add and validate.
 - `mcp/server.js` is the local stdio mcp server. see `mcp/README.md` for client config.
-- `scripts/lib/search.js` is the shared ranking and filtering code.
+- `scripts/lib/search.js` is the shared ranking, filtering, digest and export code.
 - `scripts/lib/prompt.js` is the shared brief prompt for the cli and the mcp server.
 - `scripts/lib/add.js` captures urls and prepares candidate entries.
-- `scripts/test-search.js` checks search, filters, similar links and the brief.
+- `scripts/lib/boards.js` reads and writes named board collections.
+- `data/boards.json` and `data/boards.schema.json` are the board source and contract.
+- `scripts/test-search.js` checks search, filters, similar links, the brief, digest and export.
 - `scripts/test-mcp.js` checks the mcp handshake, tools list, search and resources.
+- `scripts/check-links.js` is the report-only liveness check behind the scheduled workflow.
+- `package.json` holds the npm scripts and the `ramani` bin mapping.
 - `supabase/` holds the edge function behind the chat.
 - `scripts/` holds the build and validation tools.
 - `CODINGSTYLE.md` explains the design language. follow it for any ui change.

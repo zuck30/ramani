@@ -157,6 +157,14 @@ a{color:inherit}
 }
 .brand:hover .brand-mark{background-color:var(--link)}
 .brand-word{display:none}
+.brand-note{
+  margin:.7rem 0 0;
+  max-width:17rem;
+  font-family:var(--font-mono);
+  font-size:10px;
+  line-height:1.55;
+  color:var(--text-faint);
+}
 
 .sidenav{margin-top:2.4rem}
 .sidenav ul{list-style:none;margin:0;padding:0}
@@ -194,6 +202,14 @@ a{color:inherit}
 .nav-icon-tags{
   -webkit-mask:url('../icons/nav-tags.png') center/contain no-repeat;
   mask:url('../icons/nav-tags.png') center/contain no-repeat;
+}
+.nav-icon-taste{
+  -webkit-mask:url('../icons/nav-taste.png') center/contain no-repeat;
+  mask:url('../icons/nav-taste.png') center/contain no-repeat;
+}
+.nav-icon-cli{
+  -webkit-mask:url('../icons/nav-cli.png') center/contain no-repeat;
+  mask:url('../icons/nav-cli.png') center/contain no-repeat;
 }
 .nav-icon-search{
   -webkit-mask:url('../icons/nav-search.png') center/contain no-repeat;
@@ -855,6 +871,7 @@ html[data-theme="dark"] .theme-toggle .theme-icon[data-when="dark"]{display:bloc
     .sidebar{background:var(--bg)}
   }
   .brand-word{display:inline}
+  .brand-note{display:none}
   .sidenav{display:none}
   .sidebar-actions{
     position:static;

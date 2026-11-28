@@ -220,6 +220,64 @@ function randomLinks(links, options = {}) {
   return pool.slice(0, limit).map((link) => ({ ...link, score: 0 }));
 }
 
+function dateDaysAgo(days) {
+  const date = new Date();
+  date.setUTCDate(date.getUTCDate() - days);
+  return date.toISOString().slice(0, 10);
+}
+
+function parseSince(value, fallbackDays = 7) {
+  if (!value) return dateDaysAgo(fallbackDays);
+  if (/^\d{4}-\d{2}-\d{2}$/.test(String(value))) return String(value);
+
+  const match = String(value).match(/^(\d+)\s*([dwmy])$/i);
+  if (!match) return dateDaysAgo(fallbackDays);
+
+  const unit = match[2].toLowerCase();
+  const days = Number(match[1]) * (unit === 'w' ? 7 : unit === 'm' ? 30 : unit === 'y' ? 365 : 1);
+  return dateDaysAgo(days);
+}
+
+function digestLinks(links, options = {}) {
+  const since = parseSince(options.since);
+  const limit = parseLimit(options.limit, 100, 500);
+  const pool = filterLinks(links, options)
+    .filter((link) => String(link.added || '') >= since)
+    .sort((a, b) => {
+      const added = String(b.added || '').localeCompare(String(a.added || ''));
+      return added !== 0 ? added : compareText(a.title, b.title);
+    });
+
+  return { since, count: pool.length, links: pool.slice(0, limit) };
+}
+
+function exportMarkdown(query, links) {
+  const lines = ['# ramani export: ' + (query || 'all'), ''];
+
+  if (!links.length) {
+    lines.push('no links matched.');
+    return lines.join('\n');
+  }
+
+  for (const link of links) {
+    const title = String(link.title).replace(/[[\]]/g, '');
+    lines.push('- [' + title + '](<' + link.url + '>): ' + link.why);
+    lines.push('  tags: ' + (link.tags || []).join(', ') + ' | category: ' + link.category);
+  }
+
+  return lines.join('\n');
+}
+
+function formatDigest(digest) {
+  const lines = ['# digest: since ' + digest.since, '', digest.count + ' new links', ''];
+  if (!digest.links.length) {
+    lines.push('nothing new in that window.');
+    return lines.join('\n');
+  }
+  lines.push(digest.links.map((link, index) => formatLink(link, index + 1)).join('\n\n'));
+  return lines.join('\n');
+}
+
 function tagReport(links, groups) {
   const counts = new Map();
   for (const link of links) {
@@ -319,6 +377,10 @@ module.exports = {
   randomLinks,
   stats,
   buildBrief,
+  parseSince,
+  digestLinks,
+  exportMarkdown,
+  formatDigest,
   tagReport,
   categoryReport,
   formatLink,

@@ -48,7 +48,7 @@ add this to `claude_desktop_config.json`:
 - `similar_links`: tag and category overlap.
 - `random_links`: deliberate browsing, optionally filtered.
 - `brief`: the best references for a project or question.
-- `list_tags`, `list_categories`, `stats`.
+- `list_tags`, `list_categories`, `list_boards`, `get_board`, `stats`.
 - `validate_data`: the same checks as `scripts/validate.js`.
 - `add_link`: capture a url into a candidate entry. dry run by default; set `dry_run` to `false` to write and regenerate.
 
@@ -57,6 +57,7 @@ add this to `claude_desktop_config.json`:
 - `ramani://links`
 - `ramani://tags`
 - `ramani://categories`
+- `ramani://boards`
 - `ramani://stats`
 - `ramani://schema`
 - `ramani://style`

@@ -93,6 +93,8 @@ node scripts/build-api.js
 node scripts/build-readme.js
 ```
 
+optional fields are `screenshot`, `palette`, `stack`, `fonts` and `region`. add them only when they are accurate.
+
 3. commit the data and every regenerated file, then push to `main`. github actions builds and deploys the site automatically.
 
 for a one-off suggestion, the [submit a link form](https://github.com/zuck30/ramani/issues/new?template=submit-a-link.yml) is enough.
@@ -107,8 +109,10 @@ the map is also a machine-readable dataset. every surface is static, versioned i
 - [api/tags.json](https://zuck30.github.io/ramani/api/tags.json) and [api/categories.json](https://zuck30.github.io/ramani/api/categories.json): counts and vocabulary.
 - [api/search-index.json](https://zuck30.github.io/ramani/api/search-index.json): compact arrays for local search.
 - [api/feed.json](https://zuck30.github.io/ramani/api/feed.json): the 30 newest links as json feed.
+- [api/boards.json](https://zuck30.github.io/ramani/api/boards.json): named collections of links.
 - [data/links.schema.json](data/links.schema.json): the json schema for the source data.
 - [cli](https://zuck30.github.io/ramani/cli/): install and full command reference for the command line tool.
+- [taste](https://zuck30.github.io/ramani/taste/): why the directory exists and why taste matters for agents.
 
 coding agents should start with [AGENTS.md](AGENTS.md), which lists the commands and invariants. run `node scripts/validate.js` before committing.
 
@@ -121,11 +125,14 @@ node bin/ramani search "fintech dashboard" --limit 5
 node bin/ramani random --tag minimal
 node bin/ramani brief "onboarding for farmers"
 node bin/ramani brief "onboarding for farmers" --prompt
+node bin/ramani export "fintech onboarding" --out brief.md
+node bin/ramani digest --since 7d
+node bin/ramani board add fintech-onboarding "Mercury"
 node bin/ramani add https://example.com
 node mcp/server.js
 ```
 
-`add` is a dry run by default. add `--write` to append the entry and regenerate the api and readme. `brief --prompt` prints a ready-to-paste prompt without calling a model. `mcp/server.js` exposes search, get, similar, random, brief, stats, validation and add to any mcp client. see [mcp](mcp/README.md) for the config.
+`add` is a dry run by default. add `--write` to append the entry and regenerate the api and readme. `brief --prompt` prints a ready-to-paste prompt without calling a model. `export` writes markdown for notes or a brief. `digest` shows new links in a time window. boards are named collections, published at `api/boards.json` and shareable as `/?board=name`. `mcp/server.js` exposes search, get, similar, random, brief, boards, stats, validation and add to any mcp client. see [mcp](mcp/README.md) for the config.
 
 # project layout
 
@@ -138,11 +145,14 @@ node mcp/server.js
   <tbody>
     <tr><td><code>data/links.json</code></td><td>source of truth for every site, tag and note.</td></tr>
     <tr><td><code>data/links.schema.json</code></td><td>json schema for the source data.</td></tr>
+    <tr><td><code>data/boards.json</code></td><td>named collections of links for a project or a brief.</td></tr>
+    <tr><td><code>data/boards.schema.json</code></td><td>json schema for the board file.</td></tr>
     <tr><td><code>api/</code></td><td>generated read-only json for agents and other programs.</td></tr>
     <tr><td><code>llms.txt</code></td><td>generated short index for language models; <code>llms-full.txt</code> has every link.</td></tr>
     <tr><td><code>AGENTS.md</code></td><td>the contract and commands for coding agents.</td></tr>
     <tr><td><code>index.html</code></td><td>home page: hero, search, tag filters, command palette and the link grid.</td></tr>
     <tr><td><code>cli.md</code></td><td>public command line reference at <code>/cli/</code>.</td></tr>
+    <tr><td><code>taste.md</code></td><td>why the directory exists and why taste matters.</td></tr>
     <tr><td><code>tags.md</code></td><td>controlled tag vocabulary and live counts.</td></tr>
     <tr><td><code>_layouts/</code></td><td>jekyll layout (head, theme boot, page frame).</td></tr>
     <tr><td><code>_includes/</code></td><td>sidebar navigation and footer.</td></tr>
@@ -156,10 +166,14 @@ node mcp/server.js
     <tr><td><code>feed.xml</code></td><td>atom feed of the 30 newest links.</td></tr>
     <tr><td><code>bin/ramani</code></td><td>dependency-free cli for search, random, brief and add.</td></tr>
     <tr><td><code>mcp/server.js</code></td><td>local stdio mcp server; config in <code>mcp/README.md</code>.</td></tr>
-    <tr><td><code>scripts/lib/search.js</code></td><td>shared ranking and filters.</td></tr>
+    <tr><td><code>scripts/lib/search.js</code></td><td>shared ranking, filters, digest and export.</td></tr>
+    <tr><td><code>scripts/lib/prompt.js</code></td><td>shared brief prompt for the cli and mcp server.</td></tr>
     <tr><td><code>scripts/lib/add.js</code></td><td>url capture and candidate entries.</td></tr>
-    <tr><td><code>scripts/test-search.js</code></td><td>search and filter checks.</td></tr>
+    <tr><td><code>scripts/lib/boards.js</code></td><td>named board collections.</td></tr>
+    <tr><td><code>scripts/test-search.js</code></td><td>search, filter, digest and export checks.</td></tr>
     <tr><td><code>scripts/test-mcp.js</code></td><td>mcp handshake, tools and resource checks.</td></tr>
+    <tr><td><code>scripts/check-links.js</code></td><td>report-only link liveness check.</td></tr>
+    <tr><td><code>package.json</code></td><td>npm scripts and the global bin mapping.</td></tr>
     <tr><td><code>privacy.md</code></td><td>plain-language note on analytics and the chat.</td></tr>
     <tr><td><code>.github/</code></td><td>build workflows and the submit a link issue form.</td></tr>
     <tr><td><a href="supabase/README.md">supabase</a></td><td>the edge function that answers the chat panel.</td></tr>

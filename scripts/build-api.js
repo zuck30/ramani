@@ -21,6 +21,7 @@ const path = require('path');
 const { ROOT, SITE, REPO, siteEmail } = require('./lib/site');
 const { CATEGORY_ORDER, label } = require('./lib/taxonomy');
 const { readLinks, readTagGroups, tagVocabulary, latestDate, linkId } = require('./lib/links');
+const { readBoards } = require('./lib/boards');
 
 function write(relativePath, content) {
   const file = path.join(ROOT, relativePath);
@@ -68,16 +69,23 @@ function main() {
     })
     .map((item) => item.link);
 
-  const entries = ordered.map((link) => ({
-    id: linkId(link.url),
-    url: link.url,
-    title: link.title,
-    why: link.why,
-    tags: link.tags,
-    category: link.category,
-    added: link.added,
-    favorite: link.favorite,
-  }));
+  const optionalFields = ['screenshot', 'palette', 'stack', 'fonts', 'region'];
+  const entries = ordered.map((link) => {
+    const entry = {
+      id: linkId(link.url),
+      url: link.url,
+      title: link.title,
+      why: link.why,
+      tags: link.tags,
+      category: link.category,
+      added: link.added,
+      favorite: link.favorite,
+    };
+    for (const field of optionalFields) {
+      if (link[field] !== undefined) entry[field] = link[field];
+    }
+    return entry;
+  });
 
   const tagCounts = new Map();
   for (const link of links) {
@@ -179,6 +187,13 @@ function main() {
       date_published: link.added + 'T00:00:00Z',
       tags: [...new Set([link.category, ...link.tags])],
     })),
+  });
+
+  const boards = readBoards();
+  writeJson('api/boards.json', {
+    ...base,
+    count: boards.boards.length,
+    boards: boards.boards,
   });
 
   const liveCategories = categories.filter((category) => category.count > 0);

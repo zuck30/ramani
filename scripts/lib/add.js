@@ -169,6 +169,22 @@ function metaTags(html) {
   return tags;
 }
 
+function detectFonts(html) {
+  const found = new Set();
+  const re = /fonts\.googleapis\.com\/css2?\?([^"']+)/gi;
+  let match;
+
+  while ((match = re.exec(html))) {
+    const query = new URLSearchParams(match[1].replace(/&amp;/g, '&'));
+    for (const family of query.getAll('family')) {
+      const name = family.split(':')[0].replace(/\+/g, ' ').trim();
+      if (name) found.add(name);
+    }
+  }
+
+  return [...found].slice(0, 8);
+}
+
 function detectStack(html, meta) {
   const haystack = String(html).toLowerCase();
   const generator = String(meta.generator || '').toLowerCase();
@@ -273,6 +289,7 @@ async function fetchMetadata(url) {
     site_name: cleanTitle(meta['og:site_name'] || '', ''),
     theme: String(meta['theme-color'] || '').trim(),
     stack: detectStack(html, meta),
+    fonts: detectFonts(html),
   };
 }
 
@@ -305,6 +322,14 @@ function regenerate() {
 }
 
 async function addLink(options = {}) {
+  if (!fs.existsSync(DATA_FILE)) {
+    return {
+      ok: false,
+      reason: 'no-repo',
+      error: 'ramani add needs the repository checkout. use ramani sync for read-only data.',
+    };
+  }
+
   const url = normalizeInputUrl(options.url);
   if (!url) {
     return { ok: false, reason: 'invalid-url', error: 'a valid https url is required' };
@@ -318,7 +343,7 @@ async function addLink(options = {}) {
   }
 
   const fetchPage = options.fetchPage !== false;
-  let meta = { url, title: '', description: '', site_name: '', theme: '', stack: [] };
+  let meta = { url, title: '', description: '', site_name: '', theme: '', stack: [], fonts: [] };
   let fetchError = '';
 
   if (fetchPage) {
@@ -359,6 +384,12 @@ async function addLink(options = {}) {
     added: options.added || new Date().toISOString().slice(0, 10),
     favorite: options.favorite === true,
   };
+
+  if (meta.stack && meta.stack.length) entry.stack = meta.stack.slice(0, 8);
+  if (meta.fonts && meta.fonts.length) entry.fonts = meta.fonts.slice(0, 8);
+  if (/^#[0-9a-fA-F]{6}$/.test(meta.theme || '')) entry.palette = [meta.theme];
+  const regionTag = tags.find((tag) => ['tanzania', 'kenya', 'africa', 'global'].includes(tag));
+  if (regionTag) entry.region = regionTag;
 
   const check = validateLinks([...links, entry], groups);
   if (check.errors.length) {
@@ -427,4 +458,5 @@ module.exports = {
   suggestCategory,
   suggestTags,
   normalizeInputUrl,
+  regenerate,
 };

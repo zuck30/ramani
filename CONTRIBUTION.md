@@ -28,6 +28,7 @@ review the dry run first. `--write` regenerates the api and readme as well.
    - `category`: one of the existing categories used by the project (for example `landing-pages`, `saas-dashboards`, `fintech`, `corporate-defence`, `agriculture-farms`, `food-beverage`, `education`, `portfolios-creative`, `local-tanzania`, `resources`, `reading`)
    - `added`: date added in `yyyy-mm-dd` format
    - `favorite`: `true` only for standout "start here" picks, otherwise `false`
+   - optional: `screenshot`, `palette`, `stack`, `fonts`, `region`
 3. validate the data and regenerate the generated files:
    ```bash
    node scripts/validate.js
@@ -43,6 +44,7 @@ review the dry run first. `--write` regenerates the api and readme as well.
 - write `why` as a concise description of what makes the site useful or notable.
 - reuse existing tags/categories where possible for consistency.
 - keep changes focused and include both `data/links.json` and regenerated `README.md` in the same contribution.
+- boards live in `data/boards.json`. add a url to a board only after it exists in `data/links.json`.
 
 # development notes
 

@@ -65,4 +65,7 @@ exclude:
   - CONTRIBUTION.md
   - CODINGSTYLE.md
   - AGENTS.md
+  - package.json
+  - package-lock.json
+  - dead-links.json
   - LICENSE

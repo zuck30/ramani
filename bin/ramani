@@ -7,27 +7,43 @@
  */
 'use strict';
 
-const { spawnSync } = require('child_process');
+const fs = require('fs');
+const { spawn, spawnSync } = require('child_process');
 const path = require('path');
 
 const { ROOT } = require('../scripts/lib/site');
-const { readLinks, readTagGroups } = require('../scripts/lib/links');
+const {
+  readLinks,
+  readTagGroups,
+  resolveDataFile,
+  CACHE_DATA_FILE,
+} = require('../scripts/lib/links');
 const search = require('../scripts/lib/search');
-const { addLink } = require('../scripts/lib/add');
+const { addLink, regenerate } = require('../scripts/lib/add');
 const { briefPromptText } = require('../scripts/lib/prompt');
+const boards = require('../scripts/lib/boards');
 
 const HELP = `ramani
 
 usage:
-  ramani search <query> [--tag t] [--category c] [--favorite] [--limit n] [--json]
-  ramani random [--tag t] [--category c] [--limit n] [--json]
-  ramani get <url-or-title> [--json]
+  ramani search <query> [--tag t] [--category c] [--favorite] [--limit n] [--open] [--json]
+  ramani random [--tag t] [--category c] [--limit n] [--open] [--json]
+  ramani get <url-or-title> [--open] [--json]
+  ramani open <url-or-title>
   ramani similar <url-or-title> [--limit n] [--json]
-  ramani brief <project> [--tag t] [--category c] [--limit n] [--prompt] [--json]
+  ramani brief <project> [--tag t] [--category c] [--limit n] [--prompt] [--open] [--json]
+  ramani export <query> [--tag t] [--category c] [--limit n] [--out file] [--json]
+  ramani digest [--since 7d] [--tag t] [--category c] [--limit n] [--json]
   ramani add <url> [--title t] [--why text] [--tags a,b] [--category c] [--favorite] [--no-fetch] [--write] [--json]
+  ramani board list [--json]
+  ramani board show <name> [--json]
+  ramani board create <name> [--title t] [--description text]
+  ramani board add <name> <url-or-title...>
+  ramani board remove <name> <url-or-title...>
   ramani tags [--json]
   ramani categories [--json]
   ramani stats [--json]
+  ramani sync
   ramani validate
 
 examples:
@@ -35,6 +51,9 @@ examples:
   ramani random --tag minimal --limit 5
   ramani brief "onboarding for farmers" --limit 5
   ramani brief "onboarding for farmers" --prompt
+  ramani export "fintech onboarding" --out brief.md
+  ramani digest --since 7d
+  ramani board add fintech-onboarding "Mercury"
   ramani add https://example.com
   ramani add https://example.com --write`;
 
@@ -95,6 +114,27 @@ function json(value) {
   process.stdout.write(JSON.stringify(value, null, 2) + '\n');
 }
 
+function openUrls(links, flag) {
+  if (!flag || !links.length) return;
+
+  const requested = flag === true ? 1 : Number.parseInt(flag, 10);
+  const count = Math.max(1, Math.min(Number.isFinite(requested) ? requested : 1, 10));
+  const selected = links.slice(0, count);
+  const command = process.platform === 'darwin' ? 'open' : process.platform === 'win32' ? 'cmd' : 'xdg-open';
+  const argsFor = (url) => (process.platform === 'win32' ? ['/c', 'start', '', url] : [url]);
+
+  for (const link of selected) {
+    try {
+      const child = spawn(command, argsFor(link.url), { detached: true, stdio: 'ignore' });
+      child.on('error', () => {});
+      child.unref();
+      process.stdout.write('opened ' + link.url + '\n');
+    } catch (error) {
+      process.stderr.write('could not open ' + link.url + '\n');
+    }
+  }
+}
+
 function printLinks(links, heading) {
   if (heading) process.stdout.write('# ' + heading + '\n\n');
   if (!links.length) {
@@ -102,6 +142,30 @@ function printLinks(links, heading) {
     return;
   }
   process.stdout.write(links.map((link, index) => search.formatLink(link, index + 1)).join('\n\n') + '\n');
+}
+
+function boardView(data, name, links) {
+  const board = boards.findBoard(data, name);
+  if (!board) return null;
+  return {
+    ...board,
+    links: board.urls.map((url) => {
+      const link = search.getLink(links, { url });
+      return link || { url, title: url, why: 'not in the map', tags: [], category: '' };
+    }),
+  };
+}
+
+function printBoard(view) {
+  process.stdout.write('# board: ' + view.title + '\n\n');
+  if (view.description) process.stdout.write(view.description + '\n\n');
+  if (!view.links.length) {
+    process.stdout.write('empty board.\n');
+    return;
+  }
+  process.stdout.write(
+    view.links.map((link, index) => search.formatLink(link, index + 1)).join('\n\n') + '\n'
+  );
 }
 
 function printAdd(result) {
@@ -140,7 +204,7 @@ function printAdd(result) {
 async function main() {
   const { args, flags } = parseArgs(process.argv.slice(2));
   const command = args.shift() || 'help';
-  const links = readLinks();
+  const links = readLinks(resolveDataFile());
 
   if (command === 'help' || flags.help === true) {
     process.stdout.write(HELP + '\n');
@@ -155,6 +219,7 @@ async function main() {
       favorite: asBool(flags.favorite),
       limit: flags.limit,
     });
+    if (flags.open) openUrls(results, flags.open);
     if (flags.json === true) return json(results);
     return printLinks(results, 'search: ' + (args.join(' ') || 'all'));
   }
@@ -165,6 +230,7 @@ async function main() {
       category: flags.category,
       limit: flags.limit || flags.n,
     });
+    if (flags.open) openUrls(results, flags.open);
     if (flags.json === true) return json(results);
     return printLinks(results, 'random');
   }
@@ -176,7 +242,19 @@ async function main() {
       process.exitCode = 1;
       return;
     }
+    if (flags.open) openUrls([link], flags.open);
     if (flags.json === true) return json(link);
+    return process.stdout.write(search.formatLink(link) + '\n');
+  }
+
+  if (command === 'open') {
+    const link = search.getLink(links, { url: args[0], title: args.join(' ') });
+    if (!link) {
+      process.stderr.write('no link found for: ' + args.join(' ') + '\n');
+      process.exitCode = 1;
+      return;
+    }
+    openUrls([link], true);
     return process.stdout.write(search.formatLink(link) + '\n');
   }
 
@@ -204,11 +282,73 @@ async function main() {
       category: flags.category,
       limit: flags.limit,
     });
+    if (flags.open) openUrls(brief.picks, flags.open);
     if (flags.prompt === true) {
       return process.stdout.write(briefPromptText(brief, search.formatBrief(brief)) + '\n');
     }
     if (flags.json === true) return json(brief);
     return process.stdout.write(search.formatBrief(brief) + '\n');
+  }
+
+  if (command === 'export') {
+    const query = args.join(' ').trim();
+    if (!query) {
+      process.stderr.write('usage: ramani export <query> [--out file]\n');
+      process.exitCode = 1;
+      return;
+    }
+
+    const results = search.searchLinks(links, {
+      query,
+      tags: flags.tag || flags.tags,
+      category: flags.category,
+      limit: flags.limit || 50,
+    });
+
+    if (flags.json === true) return json(results);
+
+    const markdown = search.exportMarkdown(query, results);
+    if (flags.out) {
+      const file = path.resolve(String(flags.out));
+      fs.mkdirSync(path.dirname(file), { recursive: true });
+      fs.writeFileSync(file, markdown + '\n');
+      return process.stdout.write('wrote ' + file + '\n');
+    }
+    return process.stdout.write(markdown + '\n');
+  }
+
+  if (command === 'digest') {
+    const digest = search.digestLinks(links, {
+      since: flags.since,
+      tags: flags.tag || flags.tags,
+      category: flags.category,
+      limit: flags.limit,
+    });
+    if (flags.json === true) return json(digest);
+    return process.stdout.write(search.formatDigest(digest) + '\n');
+  }
+
+  if (command === 'sync') {
+    const remote = 'https://raw.githubusercontent.com/zuck30/ramani/main/data/links.json';
+    try {
+      const response = await fetch(remote, {
+        headers: { 'user-agent': 'ramani-sync/1.0' },
+        signal: AbortSignal.timeout(20000),
+      });
+      if (!response.ok) throw new Error('responded ' + response.status);
+      const data = await response.json();
+      if (!Array.isArray(data)) throw new Error('remote data is not an array');
+      fs.mkdirSync(path.dirname(CACHE_DATA_FILE), { recursive: true });
+      fs.writeFileSync(CACHE_DATA_FILE, JSON.stringify(data, null, 2) + '\n');
+      process.stdout.write('synced ' + data.length + ' links to ' + CACHE_DATA_FILE + '\n');
+      if (resolveDataFile() === path.join(ROOT, 'data', 'links.json')) {
+        process.stdout.write('note: this checkout still takes priority over the cache.\n');
+      }
+    } catch (error) {
+      process.stderr.write('sync failed: ' + (error instanceof Error ? error.message : String(error)) + '\n');
+      process.exitCode = 1;
+    }
+    return;
   }
 
   if (command === 'tags') {
@@ -273,6 +413,100 @@ async function main() {
       printAdd(result);
     }
     if (!result.ok) process.exitCode = 1;
+    return;
+  }
+
+  if (command === 'board') {
+    const action = args.shift() || 'list';
+    const data = boards.readBoards();
+
+    if (action === 'list') {
+      if (flags.json === true) return json(data.boards);
+      process.stdout.write('# boards\n\n');
+      if (!data.boards.length) {
+        process.stdout.write('no boards yet. create one with ramani board create <name>.\n');
+        return;
+      }
+      for (const board of data.boards) {
+        process.stdout.write('- ' + board.name + ': ' + board.title + ' (' + board.urls.length + ' links)\n');
+      }
+      return;
+    }
+
+    if (action === 'show') {
+      const view = boardView(data, args[0] || '', links);
+      if (!view) {
+        process.stderr.write('no board found for: ' + (args[0] || '') + '\n');
+        process.exitCode = 1;
+        return;
+      }
+      if (flags.json === true) return json(view);
+      return printBoard(view);
+    }
+
+    if (action === 'create') {
+      const name = args[0];
+      if (!name) {
+        process.stderr.write('usage: ramani board create <name>\n');
+        process.exitCode = 1;
+        return;
+      }
+      try {
+        const board = boards.createBoard(data, name, {
+          title: flags.title,
+          description: flags.description,
+        });
+        boards.writeBoards(data);
+        regenerate();
+        process.stdout.write('created board: ' + board.name + '\n');
+      } catch (error) {
+        process.stderr.write((error instanceof Error ? error.message : String(error)) + '\n');
+        process.exitCode = 1;
+      }
+      return;
+    }
+
+    if (action === 'add' || action === 'remove') {
+      const name = args.shift();
+      if (!name || !args.length) {
+        process.stderr.write('usage: ramani board ' + action + ' <name> <url-or-title...>\n');
+        process.exitCode = 1;
+        return;
+      }
+
+      let board = boards.findBoard(data, name);
+      if (!board && action === 'remove') {
+        process.stderr.write('no board found for: ' + name + '\n');
+        process.exitCode = 1;
+        return;
+      }
+
+      const resolved = [];
+      for (const value of args) {
+        const link = search.getLink(links, { url: value, title: value });
+        if (!link) {
+          process.stderr.write('not in the map: ' + value + '\n');
+          process.exitCode = 1;
+          return;
+        }
+        resolved.push(link.url);
+      }
+
+      for (const url of resolved) {
+        board = action === 'add'
+          ? boards.addUrl(data, name, url, { title: flags.title, description: flags.description })
+          : boards.removeUrl(data, name, url);
+      }
+
+      boards.writeBoards(data);
+      regenerate();
+      const verb = action === 'add' ? 'added' : 'removed';
+      process.stdout.write(verb + ' ' + resolved.length + ' link' + (resolved.length === 1 ? '' : 's') + ' on ' + board.name + '\n');
+      return;
+    }
+
+    process.stderr.write('unknown board action: ' + action + '\n');
+    process.exitCode = 1;
     return;
   }
 

@@ -51,6 +51,7 @@ description: Explore Ramani, a map of 500+ websites for web design inspiration, 
   {% if idx > 60 %}{% assign idx = 60 %}{% endif %}
   <a class="card" style="--i: {{ idx }}" href="{{ l.url }}" target="_blank" rel="noopener"
      data-tags="{{ l.tags | join: ',' }}"
+     data-category="{{ l.category }}"
      data-text="{{ l.title | downcase }} {{ l.why | downcase }} {{ l.category | downcase }} {{ l.tags | join: ' ' | downcase }}"{% if site.analytics.goatcounter and site.analytics.goatcounter != "" %}{% assign card_host = l.url | split: '//' | last | split: '/' | first | remove_first: 'www.' %} data-goatcounter-click="outbound-{{ card_host }}" data-goatcounter-title="{{ l.title | escape }}" data-goatcounter-no-session="1"{% endif %}>
     <span class="card-bg" aria-hidden="true"></span>
     <span class="card-media" aria-hidden="true">
@@ -79,6 +80,7 @@ description: Explore Ramani, a map of 500+ websites for web design inspiration, 
   <p class="empty hidden" id="empty">nothing on the map matches that, try clearing a filter.</p>
 </div>
 
+<script id="boards-data" type="application/json">{{ site.data.boards.boards | jsonify }}</script>
 <script>
 (function () {
   'use strict';
@@ -91,6 +93,31 @@ description: Explore Ramani, a map of 500+ websites for web design inspiration, 
   var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
   var total = cards.length;
   var active = {};
+  var params = new URLSearchParams(location.search);
+  var category = params.get('category') || '';
+  var boardName = params.get('board') || '';
+  var boardUrls = null;
+
+  function urlKey(value) {
+    return String(value || '')
+      .toLowerCase()
+      .replace(/^https?:\/\//, '')
+      .replace(/^www\./, '')
+      .replace(/\/+$/, '');
+  }
+
+  var boardsEl = document.getElementById('boards-data');
+  if (boardName && boardsEl) {
+    try {
+      var boardList = JSON.parse(boardsEl.textContent || '[]');
+      var board = boardList.filter(function (item) { return item.name === boardName; })[0];
+      if (board) boardUrls = new Set(board.urls.map(urlKey));
+    } catch (error) {
+      /* a malformed board should not break the index */
+    }
+  }
+
+  search.value = params.get('q') || '';
 
   function focusSearch() {
     search.focus();
@@ -122,13 +149,29 @@ description: Explore Ramani, a map of 500+ websites for web design inspiration, 
     return counts[b] - counts[a] || (a < b ? -1 : a > b ? 1 : 0);
   });
 
-  function filter() {
+  function syncUrl() {
+    var next = new URLSearchParams();
+    var q = search.value.trim();
+    if (q) next.set('q', q);
+
+    var need = tags.filter(function (t) { return active[t]; });
+    if (need.length) next.set('tag', need.join(','));
+    if (category) next.set('category', category);
+    if (boardName) next.set('board', boardName);
+
+    var query = next.toString();
+    history.replaceState(null, '', location.pathname + (query ? '?' + query : ''));
+  }
+
+  function filter(updateUrl) {
     var q = search.value.trim().toLowerCase();
     var need = tags.filter(function (t) { return active[t]; });
     var visible = 0;
     cards.forEach(function (card) {
       var ok = true;
       if (q && (card.dataset.text || '').indexOf(q) === -1) ok = false;
+      if (ok && category && card.dataset.category !== category) ok = false;
+      if (ok && boardUrls && !boardUrls.has(urlKey(card.getAttribute('href')))) ok = false;
       if (ok && need.length) {
         var ctags = (card.dataset.tags || '').split(',').map(function (s) { return s.trim(); });
         for (var i = 0; i < need.length; i++) {
@@ -141,6 +184,7 @@ description: Explore Ramani, a map of 500+ websites for web design inspiration, 
     shownEl.textContent = visible;
     if (shownTopEl) shownTopEl.textContent = visible;
     emptyEl.classList.toggle('hidden', visible !== 0);
+    if (updateUrl !== false) syncUrl();
   }
 
   // Filter chips.
@@ -177,14 +221,17 @@ description: Explore Ramani, a map of 500+ websites for web design inspiration, 
       }
     });
     search.value = '';
+    category = '';
+    boardName = '';
+    boardUrls = null;
     filter();
   });
   tagBox.appendChild(clear);
 
-  search.addEventListener('input', filter);
+  search.addEventListener('input', function () { filter(); });
 
-  // Deep links from the tags page: /?tag=dark or /?tag=dark,minimal
-  var wanted = (new URLSearchParams(location.search).get('tag') || '')
+  // Deep links: /?tag=dark, /?q=fintech, /?category=fintech, /?board=start-here
+  var wanted = (params.get('tag') || '')
     .split(',')
     .map(function (s) { return s.trim(); })
     .filter(Boolean);
@@ -196,6 +243,6 @@ description: Explore Ramani, a map of 500+ websites for web design inspiration, 
     chip.setAttribute('aria-pressed', 'true');
   });
 
-  filter();
+  filter(false);
 })();
 </script>

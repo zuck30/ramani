@@ -6,6 +6,8 @@ on:
     paths:
       - data/links.json
       - data/links.schema.json
+      - data/boards.json
+      - data/boards.schema.json
       - tags.md
       - scripts/**
       - _config.yml

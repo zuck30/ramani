@@ -30,12 +30,17 @@ ramani stats
 | `ramani search "fintech dashboard"` | ranked search over title, tags, why and category. prefix matching means `farmers` finds `farm`. |
 | `ramani random --tag minimal` | random links, optionally filtered by tag or category. |
 | `ramani get "Craft"` | one entry by exact url or title, with a search fallback. |
+| `ramani open "Craft"` | open one entry in your browser. |
 | `ramani similar "Craft"` | entries sharing tags and category with the source. |
 | `ramani brief "onboarding for farmers"` | the best references for a project, with notes and tags. |
+| `ramani export "fintech onboarding"` | markdown shortlist, ready for notes or a brief. |
+| `ramani digest --since 7d` | new links in a time window. |
+| `ramani board add fintech-onboarding "Mercury"` | add a link to a named collection. |
 | `ramani tags` | the controlled tag vocabulary with live counts. |
 | `ramani categories` | categories with counts. |
 | `ramani stats` | link, tag, category and favourite counts. |
 | `ramani validate` | the same checks as `scripts/validate.js`. |
+| `ramani sync` | refresh the read-only cache from github. |
 | `ramani add <url>` | capture a url into a candidate entry. dry run by default. |
 | `ramani add <url> --write` | validate, append, then regenerate the api and readme. |
 
@@ -55,6 +60,43 @@ ramani similar "Mercury" --json
 - `--limit`
 - `--favorite`
 - `--json`
+- `--open` or `--open=N` on search, random, get and brief
+
+# export and digest
+
+`export` turns a search into markdown. write it to a file when you want to carry references into obsidian, notion or a design brief:
+
+```bash
+ramani export "fintech onboarding" --out fintech.md
+ramani export "minimal portfolio" --tag minimal --limit 10
+```
+
+`digest` shows what changed recently:
+
+```bash
+ramani digest --since 7d
+ramani digest --since 30d --category fintech --json
+```
+
+# collections
+
+boards are named shortlists for a project. they live in `data/boards.json` and are published at `api/boards.json`. a board can be shared as `/?board=name` on the site.
+
+```bash
+ramani board create fintech-onboarding --title "Fintech onboarding"
+ramani board add fintech-onboarding "Mercury" "Firstbase"
+ramani board show fintech-onboarding
+```
+
+# sync
+
+the cli reads the repository data when it is present. outside a checkout, install the package or link it globally and refresh the read-only cache:
+
+```bash
+ramani sync
+```
+
+`sync` fetches the latest `data/links.json` from github into `~/.cache/ramani/links.json`. the checkout still wins when it exists.
 
 # for an agent
 
@@ -68,7 +110,7 @@ paste the output into any agent. it includes the project, the references and ins
 
 # adding a link
 
-the default is a dry run. it fetches the title, description, theme colour and stack hints, deduplicates the url, suggests a category and tags, and validates the candidate without writing anything:
+the default is a dry run. it fetches the title, description, theme colour and stack hints, deduplicates the url, suggests a category, tags and region, and validates the candidate without writing anything:
 
 ```bash
 ramani add https://example.com
@@ -117,6 +159,6 @@ the same search functions power a local [mcp server](https://github.com/zuck30/r
 - it does not call the supabase chat endpoint.
 - it does not write to `data/links.json` unless you pass `--write`.
 - it does not commit or push to git.
-- it does not use a remote api. `add` is the only command that fetches a page.
+- it does not use a remote api. `add` fetches a page and `sync` refreshes the cache, nothing else does.
 
 those are deliberate boundaries. the cli stays small, deterministic and safe to run in a terminal. reasoning belongs to the agent using the mcp server, and the site chat stays separate.

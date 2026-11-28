@@ -9,8 +9,9 @@ read-only json generated from [`data/links.json`](../data/links.json) by [`scrip
 | [`categories.json`](categories.json) | category counts and labels. |
 | [`search-index.json`](search-index.json) | compact arrays in the order listed in `fields`. |
 | [`feed.json`](feed.json) | the 30 newest links as [json feed](https://www.jsonfeed.org/version/1.1/). |
+| [`boards.json`](boards.json) | named collections of links for a project or a brief. |
 
-all urls are absolute. `updated` is the newest `added` date in the source, so the output is deterministic. the json schema for the source data is at [`data/links.schema.json`](../data/links.schema.json).
+all urls are absolute. `updated` is the newest `added` date in the source, so the output is deterministic. links may also carry optional `screenshot`, `palette`, `stack`, `fonts` and `region` fields. the json schema for the source data is at [`data/links.schema.json`](../data/links.schema.json).
 
 example: list the fintech links with `jq`
 

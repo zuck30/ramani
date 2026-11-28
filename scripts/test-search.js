@@ -53,6 +53,17 @@ const promptText = briefPromptText(brief, search.formatBrief(brief));
 assert.ok(promptText.includes('pattern worth stealing'), 'prompt should ask for concrete patterns');
 assert.ok(promptText.includes('project: fintech dashboard'), 'prompt should carry the project');
 
+const digest = search.digestLinks(links, { since: '2026-11-20', limit: 10 });
+assert.ok(digest.count > 0, 'digest should find recent links');
+assert.ok(digest.links.every((link) => link.added >= digest.since), 'digest should respect the window');
+
+const exported = search.exportMarkdown('fintech', fintech);
+assert.ok(exported.startsWith('# ramani export: fintech'), 'export should use one hash');
+assert.ok(exported.includes('](<https://'), 'export should use angle-bracket urls');
+
+const boards = require('./lib/boards').readBoards();
+assert.ok(Array.isArray(boards.boards), 'boards should be an array');
+
 const groups = search.tagReport(links, readTagGroups());
 assert.ok(groups.length > 0, 'tag report should have groups');
 assert.strictEqual(search.categoryReport(links).length, CATEGORY_ORDER.length, 'category report should cover the vocabulary');

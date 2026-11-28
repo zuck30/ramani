@@ -64,6 +64,47 @@
       "favorite": {
         "type": "boolean",
         "description": "true only for standout start-here picks."
+      },
+      "screenshot": {
+        "type": "string",
+        "format": "uri",
+        "pattern": "^https://",
+        "description": "optional screenshot url."
+      },
+      "palette": {
+        "type": "array",
+        "maxItems": 6,
+        "uniqueItems": true,
+        "items": {
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$"
+        },
+        "description": "optional hex colours from the site."
+      },
+      "stack": {
+        "type": "array",
+        "maxItems": 8,
+        "uniqueItems": true,
+        "items": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "description": "optional framework or platform hints."
+      },
+      "fonts": {
+        "type": "array",
+        "maxItems": 8,
+        "uniqueItems": true,
+        "items": {
+          "type": "string",
+          "maxLength": 60
+        },
+        "description": "optional typefaces used by the site."
+      },
+      "region": {
+        "type": "string",
+        "maxLength": 40,
+        "description": "optional region label when it is more specific than the tags."
       }
     }
   }

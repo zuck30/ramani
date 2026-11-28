@@ -17,3 +17,6 @@ _config.local.yml
 # local tooling
 .playwright-cli/
 .mimocode/
+
+# generated link-liveness report
+dead-links.json

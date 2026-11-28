@@ -13,12 +13,13 @@ const path = require('path');
 const readline = require('readline');
 
 const { ROOT } = require('../scripts/lib/site');
-const { readLinks, readTagGroups, linkId } = require('../scripts/lib/links');
+const { readLinks, readTagGroups, resolveDataFile, linkId } = require('../scripts/lib/links');
 const { CATEGORY_ORDER } = require('../scripts/lib/taxonomy');
 const { validateLinks } = require('../scripts/validate');
 const search = require('../scripts/lib/search');
 const { addLink } = require('../scripts/lib/add');
 const { briefPromptText } = require('../scripts/lib/prompt');
+const { readBoards, findBoard } = require('../scripts/lib/boards');
 
 const SERVER_INFO = { name: 'ramani', version: '1.0.0' };
 const PROTOCOL_VERSIONS = ['2025-11-25', '2025-06-18', '2025-03-26', '2024-11-05'];
@@ -184,6 +185,37 @@ function readTools() {
       },
     },
     {
+      name: 'list_boards',
+      title: 'List boards',
+      description: 'List the named collections of links.',
+      inputSchema: { type: 'object', properties: {}, additionalProperties: false },
+      annotations: {
+        title: 'List boards',
+        readOnlyHint: true,
+        destructiveHint: false,
+        idempotentHint: true,
+        openWorldHint: false,
+      },
+    },
+    {
+      name: 'get_board',
+      title: 'Get a board',
+      description: 'Read one board with its links resolved against the directory.',
+      inputSchema: {
+        type: 'object',
+        properties: { name: { type: 'string' } },
+        required: ['name'],
+        additionalProperties: false,
+      },
+      annotations: {
+        title: 'Get a board',
+        readOnlyHint: true,
+        destructiveHint: false,
+        idempotentHint: true,
+        openWorldHint: false,
+      },
+    },
+    {
       name: 'stats',
       title: 'Dataset stats',
       description: 'Return link, tag, category and favourite counts plus the newest added date.',
@@ -292,6 +324,12 @@ function listResources() {
       mimeType: 'application/json',
     },
     {
+      uri: 'ramani://boards',
+      name: 'ramani boards',
+      description: 'named collections of links for a project or a brief.',
+      mimeType: 'application/json',
+    },
+    {
       uri: 'ramani://stats',
       name: 'ramani stats',
       description: 'link, tag, category and favourite counts.',
@@ -319,7 +357,7 @@ function listResources() {
 }
 
 function readResource(uri) {
-  const links = readLinks();
+  const links = readLinks(resolveDataFile());
 
   if (uri === 'ramani://links') {
     return {
@@ -354,6 +392,14 @@ function readResource(uri) {
     };
   }
 
+  if (uri === 'ramani://boards') {
+    return {
+      uri,
+      mimeType: 'application/json',
+      text: JSON.stringify(readBoards(), null, 2),
+    };
+  }
+
   if (uri === 'ramani://schema' || uri === 'ramani://style' || uri === 'ramani://agents') {
     const files = {
       'ramani://schema': ['data/links.schema.json', 'application/schema+json'],
@@ -375,7 +421,7 @@ function briefPrompt(args) {
   const query = String(args.query || args.project || '').trim();
   if (!query) return null;
 
-  const links = readLinks();
+  const links = readLinks(resolveDataFile());
   const brief = search.buildBrief(links, { query, limit: parseLimit(args.limit, 5) });
   const text = briefPromptText(brief, search.formatBrief(brief));
 
@@ -386,7 +432,7 @@ function briefPrompt(args) {
 }
 
 async function callTool(name, args = {}) {
-  const links = readLinks();
+  const links = readLinks(resolveDataFile());
 
   if (name === 'search_links') {
     const results = search.searchLinks(links, {
@@ -458,6 +504,23 @@ async function callTool(name, args = {}) {
 
   if (name === 'list_categories') {
     return jsonResult({ categories: search.categoryReport(links) });
+  }
+
+  if (name === 'list_boards') {
+    return jsonResult({ boards: readBoards().boards });
+  }
+
+  if (name === 'get_board') {
+    const data = readBoards();
+    const board = findBoard(data, args.name || '');
+    if (!board) return jsonResult({ error: 'no board found' }, true);
+    return jsonResult({
+      ...board,
+      links: board.urls.map((url) => {
+        const link = search.getLink(links, { url });
+        return link ? publicLink(link) : { url };
+      }),
+    });
   }
 
   if (name === 'stats') {
