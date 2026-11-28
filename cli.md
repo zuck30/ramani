@@ -9,6 +9,50 @@ description: search, browse, brief and add links from the ramani command line.
 
 `ramani` is a local command line tool over the same links as this site. it reads [`data/links.json`](https://github.com/zuck30/ramani/blob/main/data/links.json) directly, so it is fast, works offline, and never needs an api key.
 
+# start here
+
+it is already installed on this machine. these five commands are enough for most days.
+
+1. check that it works:
+
+   ```bash
+   ramani stats
+   ```
+
+2. find a reference:
+
+   ```bash
+   ramani search "fintech dashboard"
+   ```
+
+3. get a shortlist for a project:
+
+   ```bash
+   ramani brief "onboarding for farmers"
+   ```
+
+4. open a result:
+
+   ```bash
+   ramani open "Mercury"
+   ```
+
+5. save a shortlist:
+
+   ```bash
+   ramani export "fintech onboarding" --out brief.md
+   ```
+
+if you only remember one command, use `ramani brief`. if `ramani stats` says command not found, follow the install section below. the rest of this page is reference.
+
+# a simple daily loop
+
+- when you see a site worth keeping: `ramani add <url>`, review it, then `ramani add <url> --write`.
+- when you start a project: `ramani brief "the project in a few words"`.
+- when you need more like one reference: `ramani similar "Craft"`.
+- when you want to give an agent the same taste: `ramani brief "the project" --prompt`.
+- when you want to see what changed: `ramani digest --since 7d`.
+
 # install
 
 the repository already contains the executable. from the repository root, link it into a directory on your `path`:
