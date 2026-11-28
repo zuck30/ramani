@@ -56,6 +56,16 @@ ramani similar "Mercury" --json
 - `--favorite`
 - `--json`
 
+# for an agent
+
+`--prompt` turns a brief into a self-contained prompt without calling a model:
+
+```bash
+ramani brief "onboarding for farmers" --prompt
+```
+
+paste the output into any agent. it includes the project, the references and instructions for naming the concrete pattern worth stealing.
+
 # adding a link
 
 the default is a dry run. it fetches the title, description, theme colour and stack hints, deduplicates the url, suggests a category and tags, and validates the candidate without writing anything:

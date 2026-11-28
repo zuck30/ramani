@@ -18,6 +18,7 @@ const { CATEGORY_ORDER } = require('../scripts/lib/taxonomy');
 const { validateLinks } = require('../scripts/validate');
 const search = require('../scripts/lib/search');
 const { addLink } = require('../scripts/lib/add');
+const { briefPromptText } = require('../scripts/lib/prompt');
 
 const SERVER_INFO = { name: 'ramani', version: '1.0.0' };
 const PROTOCOL_VERSIONS = ['2025-11-25', '2025-06-18', '2025-03-26', '2024-11-05'];
@@ -370,29 +371,13 @@ function readResource(uri) {
   return null;
 }
 
-const PROMPT_TEXT = `you are helping with a design or product brief.
-
-use the ramani references below. for each one:
-- name the concrete pattern worth stealing, not a vague compliment.
-- say what it does well in one short line.
-- if a reference does not fit, ignore it.
-
-keep the prose lowercase, calm and direct. no emoji, no exclamation marks, no em dashes.
-finish with one sentence on the direction you would take.`;
-
 function briefPrompt(args) {
   const query = String(args.query || args.project || '').trim();
   if (!query) return null;
 
   const links = readLinks();
   const brief = search.buildBrief(links, { query, limit: parseLimit(args.limit, 5) });
-  const text = [
-    PROMPT_TEXT,
-    '',
-    'project: ' + query,
-    '',
-    search.formatBrief(brief),
-  ].join('\n');
+  const text = briefPromptText(brief, search.formatBrief(brief));
 
   return {
     description: 'a short reference brief for: ' + query,

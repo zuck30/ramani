@@ -14,6 +14,7 @@ const { ROOT } = require('../scripts/lib/site');
 const { readLinks, readTagGroups } = require('../scripts/lib/links');
 const search = require('../scripts/lib/search');
 const { addLink } = require('../scripts/lib/add');
+const { briefPromptText } = require('../scripts/lib/prompt');
 
 const HELP = `ramani
 
@@ -22,7 +23,7 @@ usage:
   ramani random [--tag t] [--category c] [--limit n] [--json]
   ramani get <url-or-title> [--json]
   ramani similar <url-or-title> [--limit n] [--json]
-  ramani brief <project> [--tag t] [--category c] [--limit n] [--json]
+  ramani brief <project> [--tag t] [--category c] [--limit n] [--prompt] [--json]
   ramani add <url> [--title t] [--why text] [--tags a,b] [--category c] [--favorite] [--no-fetch] [--write] [--json]
   ramani tags [--json]
   ramani categories [--json]
@@ -33,6 +34,7 @@ examples:
   ramani search "fintech dashboard"
   ramani random --tag minimal --limit 5
   ramani brief "onboarding for farmers" --limit 5
+  ramani brief "onboarding for farmers" --prompt
   ramani add https://example.com
   ramani add https://example.com --write`;
 
@@ -202,6 +204,9 @@ async function main() {
       category: flags.category,
       limit: flags.limit,
     });
+    if (flags.prompt === true) {
+      return process.stdout.write(briefPromptText(brief, search.formatBrief(brief)) + '\n');
+    }
     if (flags.json === true) return json(brief);
     return process.stdout.write(search.formatBrief(brief) + '\n');
   }

@@ -33,6 +33,12 @@ const messages = [
     method: 'resources/read',
     params: { uri: 'ramani://stats' },
   },
+  {
+    jsonrpc: '2.0',
+    id: 5,
+    method: 'prompts/get',
+    params: { name: 'brief', arguments: { query: 'farm dashboard', limit: 2 } },
+  },
 ];
 
 const input = messages.map((message) => JSON.stringify(message)).join('\n') + '\n';
@@ -46,9 +52,9 @@ assert.strictEqual(result.status, 0, 'mcp server should exit cleanly: ' + (resul
 assert.ok(result.stdout.trim(), 'mcp server should write responses');
 
 const responses = result.stdout.trim().split('\n').map((line) => JSON.parse(line));
-assert.strictEqual(responses.length, 4, 'one response per request, none for notifications');
+assert.strictEqual(responses.length, 5, 'one response per request, none for notifications');
 
-const [initialize, tools, searchResult, stats] = responses;
+const [initialize, tools, searchResult, stats, prompt] = responses;
 assert.strictEqual(initialize.result.serverInfo.name, 'ramani', 'server info should name the server');
 assert.ok(
   tools.result.tools.some((tool) => tool.name === 'search_links'),
@@ -62,6 +68,10 @@ assert.strictEqual(
 assert.ok(
   stats.result.contents[0].text.includes('519'),
   'resources/read should return the stats'
+);
+assert.ok(
+  prompt.result.messages[0].content.text.includes('pattern worth stealing'),
+  'prompts/get should return the shared brief prompt'
 );
 
 console.log('ok: mcp checks passed');

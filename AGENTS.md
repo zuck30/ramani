@@ -119,6 +119,7 @@ commit the data and every regenerated file together.
 - `bin/ramani` is the dependency-free cli for search, random, brief, get, similar, tags, stats, add and validate.
 - `mcp/server.js` is the local stdio mcp server. see `mcp/README.md` for client config.
 - `scripts/lib/search.js` is the shared ranking and filtering code.
+- `scripts/lib/prompt.js` is the shared brief prompt for the cli and the mcp server.
 - `scripts/lib/add.js` captures urls and prepares candidate entries.
 - `scripts/test-search.js` checks search, filters, similar links and the brief.
 - `scripts/test-mcp.js` checks the mcp handshake, tools list, search and resources.

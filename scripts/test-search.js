@@ -5,6 +5,7 @@ const assert = require('assert');
 const { readLinks, readTagGroups } = require('./lib/links');
 const { CATEGORY_ORDER } = require('./lib/taxonomy');
 const search = require('./lib/search');
+const { briefPromptText } = require('./lib/prompt');
 
 const links = readLinks();
 
@@ -47,6 +48,10 @@ assert.ok(random.every((link) => link.tags.includes('minimal')), 'random links s
 const brief = search.buildBrief(links, { query: 'fintech dashboard', limit: 5 });
 assert.strictEqual(brief.picks.length, 5, 'brief should return the requested number of picks');
 assert.ok(search.formatBrief(brief).startsWith('# brief:'), 'brief output should use one hash');
+
+const promptText = briefPromptText(brief, search.formatBrief(brief));
+assert.ok(promptText.includes('pattern worth stealing'), 'prompt should ask for concrete patterns');
+assert.ok(promptText.includes('project: fintech dashboard'), 'prompt should carry the project');
 
 const groups = search.tagReport(links, readTagGroups());
 assert.ok(groups.length > 0, 'tag report should have groups');
