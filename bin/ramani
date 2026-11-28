@@ -1,0 +1,288 @@
+#!/usr/bin/env node
+/**
+ * ramani - a small cli over data/links.json.
+ *
+ * Pure node, no dependencies. The mcp server in mcp/server.js exposes the
+ * same search functions to agents that speak the protocol.
+ */
+'use strict';
+
+const { spawnSync } = require('child_process');
+const path = require('path');
+
+const { ROOT } = require('../scripts/lib/site');
+const { readLinks, readTagGroups } = require('../scripts/lib/links');
+const search = require('../scripts/lib/search');
+const { addLink } = require('../scripts/lib/add');
+
+const HELP = `ramani
+
+usage:
+  ramani search <query> [--tag t] [--category c] [--favorite] [--limit n] [--json]
+  ramani random [--tag t] [--category c] [--limit n] [--json]
+  ramani get <url-or-title> [--json]
+  ramani similar <url-or-title> [--limit n] [--json]
+  ramani brief <project> [--tag t] [--category c] [--limit n] [--json]
+  ramani add <url> [--title t] [--why text] [--tags a,b] [--category c] [--favorite] [--no-fetch] [--write] [--json]
+  ramani tags [--json]
+  ramani categories [--json]
+  ramani stats [--json]
+  ramani validate
+
+examples:
+  ramani search "fintech dashboard"
+  ramani random --tag minimal --limit 5
+  ramani brief "onboarding for farmers" --limit 5
+  ramani add https://example.com
+  ramani add https://example.com --write`;
+
+function parseArgs(argv) {
+  const args = [];
+  const flags = {};
+
+  for (let index = 0; index < argv.length; index += 1) {
+    const item = argv[index];
+
+    if (item === '--') {
+      args.push(...argv.slice(index + 1));
+      break;
+    }
+
+    if (item === '--no-fetch') {
+      flags.fetch = false;
+      continue;
+    }
+
+    if (item.startsWith('--')) {
+      const body = item.slice(2);
+      const equals = body.indexOf('=');
+      const key = equals === -1 ? body : body.slice(0, equals);
+      let value = equals === -1 ? undefined : body.slice(equals + 1);
+      const camel = key.replace(/-([a-z])/g, (match, letter) => letter.toUpperCase());
+
+      if (value === undefined) {
+        const next = argv[index + 1];
+        if (next && !next.startsWith('-')) {
+          value = next;
+          index += 1;
+        } else {
+          value = true;
+        }
+      }
+
+      if (flags[camel] !== undefined) {
+        if (!Array.isArray(flags[camel])) flags[camel] = [flags[camel]];
+        flags[camel].push(value);
+      } else {
+        flags[camel] = value;
+      }
+      continue;
+    }
+
+    args.push(item);
+  }
+
+  return { args, flags };
+}
+
+function asBool(value) {
+  return value === true || value === 'true' || value === '1' || value === 'yes';
+}
+
+function json(value) {
+  process.stdout.write(JSON.stringify(value, null, 2) + '\n');
+}
+
+function printLinks(links, heading) {
+  if (heading) process.stdout.write('# ' + heading + '\n\n');
+  if (!links.length) {
+    process.stdout.write('no links matched. try a broader query or tag.\n');
+    return;
+  }
+  process.stdout.write(links.map((link, index) => search.formatLink(link, index + 1)).join('\n\n') + '\n');
+}
+
+function printAdd(result) {
+  if (result.ok && result.dry_run) {
+    process.stdout.write('# add: ' + result.entry.title + '\n\n');
+    json(result.entry);
+    if (result.notes && result.notes.length) {
+      process.stdout.write('\nnotes:\n');
+      for (const note of result.notes) process.stdout.write('- ' + note + '\n');
+    }
+    process.stdout.write('\nrun again with --write to add it.\n');
+    return;
+  }
+
+  if (result.ok) {
+    process.stdout.write('added: ' + result.entry.url + '\n');
+    process.stdout.write('regenerated: ' + result.generated.join(', ') + '\n');
+    return;
+  }
+
+  process.stdout.write('not added: ' + result.reason + '\n');
+  if (result.existing) {
+    process.stdout.write('already in the map: ' + result.existing.title + ' (' + result.existing.url + ')\n');
+  }
+  if (result.error) process.stdout.write(result.error + '\n');
+  if (result.errors && result.errors.length) {
+    for (const error of result.errors) process.stdout.write('error: ' + error + '\n');
+  }
+  if (result.entry) {
+    process.stdout.write('\ncandidate:\n');
+    json(result.entry);
+  }
+}
+
+async function main() {
+  const { args, flags } = parseArgs(process.argv.slice(2));
+  const command = args.shift() || 'help';
+  const links = readLinks();
+
+  if (command === 'help' || flags.help === true) {
+    process.stdout.write(HELP + '\n');
+    return;
+  }
+
+  if (command === 'search') {
+    const results = search.searchLinks(links, {
+      query: args.join(' '),
+      tags: flags.tag || flags.tags,
+      category: flags.category,
+      favorite: asBool(flags.favorite),
+      limit: flags.limit,
+    });
+    if (flags.json === true) return json(results);
+    return printLinks(results, 'search: ' + (args.join(' ') || 'all'));
+  }
+
+  if (command === 'random') {
+    const results = search.randomLinks(links, {
+      tags: flags.tag || flags.tags,
+      category: flags.category,
+      limit: flags.limit || flags.n,
+    });
+    if (flags.json === true) return json(results);
+    return printLinks(results, 'random');
+  }
+
+  if (command === 'get') {
+    const link = search.getLink(links, { url: args[0], title: args.join(' ') });
+    if (!link) {
+      process.stderr.write('no link found for: ' + args.join(' ') + '\n');
+      process.exitCode = 1;
+      return;
+    }
+    if (flags.json === true) return json(link);
+    return process.stdout.write(search.formatLink(link) + '\n');
+  }
+
+  if (command === 'similar') {
+    const source = search.getLink(links, { url: args[0], title: args.join(' ') });
+    const results = search.similarLinks(links, {
+      url: args[0],
+      title: args.join(' '),
+      limit: flags.limit,
+    });
+    if (flags.json === true) return json(results);
+    return printLinks(results, source ? 'similar to ' + source.title : 'similar');
+  }
+
+  if (command === 'brief') {
+    if (!args.join(' ').trim()) {
+      process.stderr.write('usage: ramani brief <project>\n');
+      process.exitCode = 1;
+      return;
+    }
+
+    const brief = search.buildBrief(links, {
+      query: args.join(' '),
+      tags: flags.tag || flags.tags,
+      category: flags.category,
+      limit: flags.limit,
+    });
+    if (flags.json === true) return json(brief);
+    return process.stdout.write(search.formatBrief(brief) + '\n');
+  }
+
+  if (command === 'tags') {
+    const groups = search.tagReport(links, readTagGroups());
+    if (flags.json === true) return json(groups);
+    process.stdout.write('# tags\n\n');
+    for (const group of groups) {
+      process.stdout.write(group.name + '\n');
+      for (const tag of group.tags) {
+        process.stdout.write('  ' + tag.name + ': ' + tag.count + '\n');
+      }
+      process.stdout.write('\n');
+    }
+    return;
+  }
+
+  if (command === 'categories') {
+    const categories = search.categoryReport(links);
+    if (flags.json === true) return json(categories);
+    process.stdout.write('# categories\n\n');
+    for (const category of categories) {
+      process.stdout.write('- ' + category.label + ': ' + category.count + '\n');
+    }
+    return;
+  }
+
+  if (command === 'stats') {
+    const result = search.stats(links);
+    if (flags.json === true) return json(result);
+    process.stdout.write('# stats\n\n');
+    process.stdout.write(result.links + ' links\n');
+    process.stdout.write(result.tags + ' tags\n');
+    process.stdout.write(result.categories + ' categories\n');
+    process.stdout.write(result.favorites + ' favourites\n');
+    process.stdout.write('updated ' + result.updated + '\n');
+    return;
+  }
+
+  if (command === 'add') {
+    const url = args[0];
+    if (!url) {
+      process.stderr.write('usage: ramani add <url>\n');
+      process.exitCode = 1;
+      return;
+    }
+
+    const result = await addLink({
+      url,
+      title: flags.title,
+      why: flags.why,
+      tags: flags.tags,
+      category: flags.category,
+      added: flags.added,
+      favorite: asBool(flags.favorite),
+      fetchPage: flags.fetch !== false,
+      dryRun: flags.write !== true,
+    });
+
+    if (flags.json === true) {
+      json(result);
+    } else {
+      printAdd(result);
+    }
+    if (!result.ok) process.exitCode = 1;
+    return;
+  }
+
+  if (command === 'validate') {
+    const result = spawnSync(process.execPath, [path.join(ROOT, 'scripts', 'validate.js')], {
+      stdio: 'inherit',
+    });
+    process.exitCode = result.status === null ? 1 : result.status;
+    return;
+  }
+
+  process.stderr.write('unknown command: ' + command + '\n\n' + HELP + '\n');
+  process.exitCode = 1;
+}
+
+main().catch((error) => {
+  process.stderr.write((error instanceof Error ? error.stack : String(error)) + '\n');
+  process.exitCode = 1;
+});

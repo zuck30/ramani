@@ -1,0 +1,57 @@
+# ramani
+
+> ramani is a hand-curated map of 519 good, unsloppy, tasteful websites across 11 categories and 52 tags. every entry has a one-line note on why it is worth keeping. the data is released under the mit licence.
+
+ramani is a static site. the source data is at https://zuck30.github.io/ramani/data/links.json, the full index is at https://zuck30.github.io/ramani/llms-full.txt, and a compact json api is under https://zuck30.github.io/ramani/api/.
+
+# data
+
+- [links.json](https://zuck30.github.io/ramani/api/links.json): every link, newest first.
+- [tags.json](https://zuck30.github.io/ramani/api/tags.json): tag counts, groups and the controlled vocabulary.
+- [categories.json](https://zuck30.github.io/ramani/api/categories.json): category counts.
+- [search-index.json](https://zuck30.github.io/ramani/api/search-index.json): compact arrays for local search.
+- [feed.json](https://zuck30.github.io/ramani/api/feed.json): the 30 newest links as json feed.
+- [schema](https://zuck30.github.io/ramani/data/links.schema.json): json schema for the source data.
+- [source](https://github.com/zuck30/ramani): the repository, issues and submit a link form.
+
+# start here
+
+- [Anduril](<https://www.anduril.com/>): Dark cinematic defence UI; great scroll reveals.
+- [Apify](<https://apify.com/>): Web scraping platform; playful yet technical brand.
+- [Learn Anything](<https://learn-anything.xyz>): Maps of what to learn; exactly what it says.
+- [Palantir](<https://www.palantir.com>): Dark industrial data platform; the defence aesthetic to beat.
+- [Porsche Racing](<https://racing.porsche.com/?locale=en>): Motorsport storytelling; cinematic scroll-driven pages.
+- [SaaSpo](<https://saaspo.com>): SaaS design inspiration gallery; hand-picked selection.
+- [The Odin Project](<https://www.theodinproject.com/>): Free full-stack curriculum; the gold standard path.
+- [Untitled UI](<https://www.untitledui.com/react/components>): Best-in-class UI kit reference; every pattern solved.
+
+# categories
+
+- landing pages: 66 links
+- saas dashboards: 89 links
+- fintech: 28 links
+- corporate defence: 7 links
+- agriculture farms: 14 links
+- food beverage: 7 links
+- education: 78 links
+- portfolios creative: 36 links
+- local tanzania: 47 links
+- resources: 111 links
+- reading: 36 links
+
+# tags
+
+- theme: dark, light, colorful, monochrome
+- style: minimal, brutalist, glass, editorial, playful, cinematic
+- motion: motion, scroll-driven, cursor
+- industry: fintech, saas, agency, ecommerce, education, edtech, gov, nonprofit, farm, food, travel, defence, dev, design, ai, cloud, hardware, oss, privacy, marketing, media, sports, health, security, communications, gaming
+- technology: api, open-source, developer, frontend, software-engineer, ml, chinese-ai
+- region: tanzania, kenya, africa, global
+- use: reference, template, tool, reading, portfolio
+
+# about
+
+- made by shadrackovsky.
+- licence: mit.
+- contact: mwalyangashadrack@gmail.com.
+- last data update: 2026-11-28.

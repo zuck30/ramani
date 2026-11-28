@@ -1,0 +1,7200 @@
+{
+  "version": 1,
+  "generated_by": "scripts/build-api.js",
+  "updated": "2026-11-28",
+  "title": "ramani",
+  "description": "a map of the good, unsloppy, tasteful web.",
+  "home_page_url": "https://zuck30.github.io/ramani/",
+  "source": "https://zuck30.github.io/ramani/data/links.json",
+  "schema": "https://zuck30.github.io/ramani/data/links.schema.json",
+  "license": "MIT",
+  "order": "added descending, then title",
+  "count": 519,
+  "links": [
+    {
+      "id": "craft-do-9c3364",
+      "url": "https://www.craft.do/",
+      "title": "Craft",
+      "why": "Notes and docs app; soft product-led storytelling with a disciplined visual system.",
+      "tags": [
+        "saas",
+        "design",
+        "minimal"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-28",
+      "favorite": false
+    },
+    {
+      "id": "duolingo-com-e6b17f",
+      "url": "https://www.duolingo.com/",
+      "title": "Duolingo",
+      "why": "Language learning at consumer scale; mascot-led onboarding that never feels like homework.",
+      "tags": [
+        "education",
+        "playful",
+        "global"
+      ],
+      "category": "education",
+      "added": "2026-11-28",
+      "favorite": false
+    },
+    {
+      "id": "kira-learning-com-543d09",
+      "url": "https://www.kira-learning.com/",
+      "title": "Kira Learning",
+      "why": "AI operating system for schools; instruction, assessment and intervention as one loop.",
+      "tags": [
+        "education",
+        "ai",
+        "saas"
+      ],
+      "category": "education",
+      "added": "2026-11-28",
+      "favorite": false
+    },
+    {
+      "id": "kyoto-travel-en-e0dee3",
+      "url": "https://kyoto.travel/en/",
+      "title": "Kyoto Travel",
+      "why": "Kyoto City official guide; deep wayfinding across areas, seasons and itineraries.",
+      "tags": [
+        "travel",
+        "reference",
+        "global"
+      ],
+      "category": "resources",
+      "added": "2026-11-28",
+      "favorite": false
+    },
+    {
+      "id": "lalal-ai-560b15",
+      "url": "https://www.lalal.ai/",
+      "title": "LALAL.AI",
+      "why": "Stem splitter and vocal remover; one upload, one job, no clutter.",
+      "tags": [
+        "ai",
+        "tool"
+      ],
+      "category": "resources",
+      "added": "2026-11-28",
+      "favorite": false
+    },
+    {
+      "id": "mindmarket-com-57a08d",
+      "url": "https://mindmarket.com/",
+      "title": "MindMarket",
+      "why": "Global qualitative research agency; one-partner positioning and clean sector navigation.",
+      "tags": [
+        "agency",
+        "global"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-28",
+      "favorite": false
+    },
+    {
+      "id": "outlier-ai-e01c47",
+      "url": "https://outlier.ai/",
+      "title": "Outlier",
+      "why": "Expert marketplace from Scale AI; humans writing and grading the prompts that train models.",
+      "tags": [
+        "ai",
+        "saas",
+        "global"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-28",
+      "favorite": false
+    },
+    {
+      "id": "refero-design-cec594",
+      "url": "https://refero.design/",
+      "title": "Refero",
+      "why": "Curated UI and UX screenshot library; searchable patterns from shipped products.",
+      "tags": [
+        "design",
+        "reference",
+        "tool"
+      ],
+      "category": "resources",
+      "added": "2026-11-28",
+      "favorite": false
+    },
+    {
+      "id": "scoutforschools-com-5da404",
+      "url": "https://www.scoutforschools.com/",
+      "title": "Scout",
+      "why": "Agentic student information system; enrollment, compliance and reporting in one record.",
+      "tags": [
+        "education",
+        "saas",
+        "ai"
+      ],
+      "category": "education",
+      "added": "2026-11-28",
+      "favorite": false
+    },
+    {
+      "id": "scoutco-ai-509d0a",
+      "url": "https://scoutco.ai/",
+      "title": "Scout AI",
+      "why": "Defence robotics foundation model; dark mission-console framing for autonomous vehicles.",
+      "tags": [
+        "defence",
+        "ai",
+        "hardware"
+      ],
+      "category": "corporate-defence",
+      "added": "2026-11-28",
+      "favorite": false
+    },
+    {
+      "id": "slush-org-714fc1",
+      "url": "https://slush.org/",
+      "title": "Slush",
+      "why": "Founder-focused startup event; dense editorial grid and a bold countdown.",
+      "tags": [
+        "editorial",
+        "global"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-28",
+      "favorite": false
+    },
+    {
+      "id": "vansita-design-6d7086",
+      "url": "https://vansita.design/",
+      "title": "Vansita Addanki",
+      "why": "Product designer portfolio; AI and B2B case studies beside a playful experiments shelf.",
+      "tags": [
+        "design",
+        "minimal"
+      ],
+      "category": "portfolios-creative",
+      "added": "2026-11-28",
+      "favorite": false
+    },
+    {
+      "id": "apiframe-ai-f0b21d",
+      "url": "https://apiframe.ai/",
+      "title": "Apiframe",
+      "why": "Generative media API; one endpoint for image, video, and music models.",
+      "tags": [
+        "ai",
+        "api",
+        "dev",
+        "saas"
+      ],
+      "category": "resources",
+      "added": "2026-11-27",
+      "favorite": false
+    },
+    {
+      "id": "cyanite-ai-4e869c",
+      "url": "https://cyanite.ai/",
+      "title": "Cyanite",
+      "why": "AI music tagging and similarity search; clear product framing for a technical api.",
+      "tags": [
+        "ai",
+        "api",
+        "dev",
+        "media"
+      ],
+      "category": "resources",
+      "added": "2026-11-27",
+      "favorite": false
+    },
+    {
+      "id": "feed-fm-a8dbb7",
+      "url": "https://www.feed.fm/",
+      "title": "Feed.fm",
+      "why": "Licensed music api and sdks for apps; clear b2b pitch with live player demos.",
+      "tags": [
+        "api",
+        "saas",
+        "media",
+        "dev"
+      ],
+      "category": "resources",
+      "added": "2026-11-27",
+      "favorite": false
+    },
+    {
+      "id": "joycetower-ie-4864dd",
+      "url": "https://joycetower.ie/",
+      "title": "James Joyce Tower",
+      "why": "Literary museum; collection-led storytelling with confident editorial pacing.",
+      "tags": [
+        "editorial",
+        "global",
+        "reference"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-27",
+      "favorite": false
+    },
+    {
+      "id": "aws-amazon-com-db2f91",
+      "url": "https://aws.amazon.com/?nc2=h_home",
+      "title": "Amazon Web Services",
+      "why": "Amazon's cloud platform; the default breadth of infrastructure and AI services.",
+      "tags": [
+        "cloud",
+        "dev",
+        "tool",
+        "global"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-26",
+      "favorite": false
+    },
+    {
+      "id": "bloomreach-com-en-5530f0",
+      "url": "https://www.bloomreach.com/en",
+      "title": "Bloomreach",
+      "why": "AI personalization platform; real-time customer experiences across channels.",
+      "tags": [
+        "ai",
+        "saas",
+        "ecommerce"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-26",
+      "favorite": false
+    },
+    {
+      "id": "comma-surf-82f8bd",
+      "url": "https://comma.surf/",
+      "title": "Comma",
+      "why": "Open-source 24/7 personal AI agent; always-on and self-hostable.",
+      "tags": [
+        "ai",
+        "oss",
+        "tool"
+      ],
+      "category": "resources",
+      "added": "2026-11-26",
+      "favorite": false
+    },
+    {
+      "id": "elevenlabs-io-db294b",
+      "url": "https://elevenlabs.io",
+      "title": "ElevenLabs",
+      "why": "AI voice generator and voice agents; lifelike speech in 90+ languages.",
+      "tags": [
+        "ai",
+        "saas",
+        "tool"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-26",
+      "favorite": false
+    },
+    {
+      "id": "helloenjoy-itch-io-hellorun-4a1f97",
+      "url": "https://helloenjoy.itch.io/hellorun",
+      "title": "Hello Run",
+      "why": "Hypnotic 3D runner game built around speed and rhythm.",
+      "tags": [
+        "playful",
+        "motion",
+        "design"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-26",
+      "favorite": false
+    },
+    {
+      "id": "heraclosgame-com-7d1cf6",
+      "url": "https://heraclosgame.com/",
+      "title": "Heraclos",
+      "why": "WebGL adventure game; Gobelins student project with cinematic atmosphere.",
+      "tags": [
+        "playful",
+        "motion",
+        "design"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-26",
+      "favorite": false
+    },
+    {
+      "id": "itrust-co-tz-e8c617",
+      "url": "https://itrust.co.tz/",
+      "title": "iTrust Finance",
+      "why": "Tanzanian investment, brokerage, loans and payments platform; one-stop finance marketing.",
+      "tags": [
+        "fintech",
+        "tanzania",
+        "africa"
+      ],
+      "category": "fintech",
+      "added": "2026-11-26",
+      "favorite": false
+    },
+    {
+      "id": "kiddisco-asmallgame-com-0aaae1",
+      "url": "https://kiddisco.asmallgame.com/",
+      "title": "Kid Disco",
+      "why": "WebGL browser game with a Boy vs Bacteria soundtrack; playful arcade energy.",
+      "tags": [
+        "playful",
+        "colorful",
+        "motion"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-26",
+      "favorite": false
+    },
+    {
+      "id": "ludo-ai-a25d3c",
+      "url": "https://ludo.ai/",
+      "title": "Ludo.ai",
+      "why": "AI game asset pipeline; sprites, icons, textures, music and 3D in one place.",
+      "tags": [
+        "ai",
+        "tool",
+        "dev"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-26",
+      "favorite": false
+    },
+    {
+      "id": "monks-com-e73755",
+      "url": "https://www.monks.com/",
+      "title": "Monks",
+      "why": "Global content, data, media and tech agency; bold digital brand work.",
+      "tags": [
+        "agency",
+        "global",
+        "design"
+      ],
+      "category": "portfolios-creative",
+      "added": "2026-11-26",
+      "favorite": false
+    },
+    {
+      "id": "neural4d-com-home-519e64",
+      "url": "https://www.neural4d.com/home",
+      "title": "Neural4D",
+      "why": "Text and image to 3D generator; fast, production-ready assets.",
+      "tags": [
+        "ai",
+        "tool",
+        "design"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-26",
+      "favorite": false
+    },
+    {
+      "id": "note-com-4b8894",
+      "url": "https://note.com/",
+      "title": "Note",
+      "why": "Japanese platform for essays, manga, photos and audio; creator-first publishing.",
+      "tags": [
+        "reading",
+        "editorial",
+        "global"
+      ],
+      "category": "reading",
+      "added": "2026-11-26",
+      "favorite": false
+    },
+    {
+      "id": "pablotheflamingo-com-213362",
+      "url": "https://pablotheflamingo.com/",
+      "title": "Pablo the Flamingo",
+      "why": "Music-driven illustrated toy; Matter.js and Three.js mischief.",
+      "tags": [
+        "playful",
+        "colorful",
+        "motion"
+      ],
+      "category": "portfolios-creative",
+      "added": "2026-11-26",
+      "favorite": false
+    },
+    {
+      "id": "rabbit-tech-4fde7e",
+      "url": "https://www.rabbit.tech/",
+      "title": "Rabbit",
+      "why": "rabbit OS3 and r1; pocket AI hardware with an agentic web interface.",
+      "tags": [
+        "hardware",
+        "ai",
+        "minimal"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-26",
+      "favorite": false
+    },
+    {
+      "id": "render-com-d9dad3",
+      "url": "https://render.com/",
+      "title": "Render",
+      "why": "Cloud platform for deploying and scaling apps; developer-first infrastructure.",
+      "tags": [
+        "cloud",
+        "dev",
+        "saas"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-26",
+      "favorite": false
+    },
+    {
+      "id": "rome-mrdoob-com-79267f",
+      "url": "https://rome.mrdoob.com/",
+      "title": "ROME",
+      "why": "Interactive 3D film for Danger Mouse's Rome; scrolling cinematic WebGL.",
+      "tags": [
+        "motion",
+        "cinematic",
+        "design"
+      ],
+      "category": "portfolios-creative",
+      "added": "2026-11-26",
+      "favorite": false
+    },
+    {
+      "id": "rubygems-org-f13572",
+      "url": "https://rubygems.org/",
+      "title": "RubyGems",
+      "why": "Official ruby gem registry; the default package source for bundler and most rails projects.",
+      "tags": [
+        "dev",
+        "oss",
+        "tool",
+        "global"
+      ],
+      "category": "resources",
+      "added": "2026-11-26",
+      "favorite": false
+    },
+    {
+      "id": "scaler-com-5923f9",
+      "url": "https://www.scaler.com/",
+      "title": "Scaler",
+      "why": "Tech upskilling academy; structured engineering and AI curriculum.",
+      "tags": [
+        "education",
+        "dev",
+        "ai"
+      ],
+      "category": "education",
+      "added": "2026-11-26",
+      "favorite": false
+    },
+    {
+      "id": "sloyd-ai-d1a805",
+      "url": "https://www.sloyd.ai/",
+      "title": "Sloyd",
+      "why": "AI 3D model generator; controllable assets for games, design and 3D printing.",
+      "tags": [
+        "ai",
+        "tool",
+        "dev"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-26",
+      "favorite": false
+    },
+    {
+      "id": "tinyhumans-ai-f5faab",
+      "url": "https://tinyhumans.ai/",
+      "title": "TinyHumans",
+      "why": "Open-source AI agents for desktop and coding; OpenHuman and Medulla.",
+      "tags": [
+        "ai",
+        "oss",
+        "dev",
+        "tool"
+      ],
+      "category": "resources",
+      "added": "2026-11-26",
+      "favorite": false
+    },
+    {
+      "id": "uberviz-io-be79bb",
+      "url": "https://www.uberviz.io/",
+      "title": "Uberviz",
+      "why": "Creative data visualization studio; code-driven motion experiments.",
+      "tags": [
+        "design",
+        "motion",
+        "agency"
+      ],
+      "category": "portfolios-creative",
+      "added": "2026-11-26",
+      "favorite": false
+    },
+    {
+      "id": "vaalentin-github-io-2015-45f219",
+      "url": "https://vaalentin.github.io/2015/",
+      "title": "Vaalentin 2015",
+      "why": "French creative developer's WebGL experiments; playful browser visuals.",
+      "tags": [
+        "motion",
+        "dev",
+        "playful"
+      ],
+      "category": "portfolios-creative",
+      "added": "2026-11-26",
+      "favorite": false
+    },
+    {
+      "id": "vestra-ai-f5e302",
+      "url": "https://vestra.ai/",
+      "title": "Vestra",
+      "why": "AI teammates for your own AI office; proactive agent-led workflows.",
+      "tags": [
+        "ai",
+        "saas",
+        "tool"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-26",
+      "favorite": false
+    },
+    {
+      "id": "africastalking-com-39c25a",
+      "url": "https://africastalking.com",
+      "title": "Africa's Talking",
+      "why": "African communications platform; sms, voice, ussd and payments apis for developers.",
+      "tags": [
+        "saas",
+        "dev",
+        "africa",
+        "tool"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-25",
+      "favorite": false
+    },
+    {
+      "id": "chatbot-com-0a5b97",
+      "url": "https://www.chatbot.com/",
+      "title": "Chatbot",
+      "why": "Live chat and customer support platform; clean SaaS marketing.",
+      "tags": [
+        "saas",
+        "tool",
+        "global"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-24",
+      "favorite": false
+    },
+    {
+      "id": "senjaropay-com-15b9ab",
+      "url": "https://senjaropay.com/",
+      "title": "SenjaRoPay",
+      "why": "Payment platform; simple transaction flows.",
+      "tags": [
+        "fintech",
+        "saas"
+      ],
+      "category": "fintech",
+      "added": "2026-11-24",
+      "favorite": false
+    },
+    {
+      "id": "auth0-com-bfddb4",
+      "url": "https://auth0.com/",
+      "title": "Auth0",
+      "why": "authentication platform; developer-first docs and product pages.",
+      "tags": [
+        "dev",
+        "api",
+        "saas"
+      ],
+      "category": "resources",
+      "added": "2026-11-23",
+      "favorite": false
+    },
+    {
+      "id": "awana-digital-b6236e",
+      "url": "https://awana.digital/",
+      "title": "Awana Digital",
+      "why": "non-profit studio; co-developing technology for social justice.",
+      "tags": [
+        "nonprofit",
+        "design",
+        "global"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-23",
+      "favorite": false
+    },
+    {
+      "id": "beta-gouv-fr-ba3d3e",
+      "url": "https://beta.gouv.fr/",
+      "title": "beta.gouv.fr",
+      "why": "french public services incubator; plain, civic design.",
+      "tags": [
+        "gov",
+        "design",
+        "global"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-23",
+      "favorite": false
+    },
+    {
+      "id": "bitcoin-org-en-2ad676",
+      "url": "https://bitcoin.org/en/",
+      "title": "Bitcoin",
+      "why": "reference site for bitcoin; plain explainers and downloads.",
+      "tags": [
+        "reference",
+        "reading"
+      ],
+      "category": "resources",
+      "added": "2026-11-23",
+      "favorite": false
+    },
+    {
+      "id": "chain-com-049c0c",
+      "url": "https://chain.com/",
+      "title": "Chain",
+      "why": "stablecoin infrastructure; cards, wallets and payouts over one api.",
+      "tags": [
+        "fintech",
+        "api",
+        "global"
+      ],
+      "category": "fintech",
+      "added": "2026-11-23",
+      "favorite": false
+    },
+    {
+      "id": "cityofsydney-nsw-gov-au-c91b5e",
+      "url": "https://www.cityofsydney.nsw.gov.au/",
+      "title": "City of Sydney",
+      "why": "council site; service-first navigation at scale.",
+      "tags": [
+        "gov",
+        "reference",
+        "global"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-23",
+      "favorite": false
+    },
+    {
+      "id": "cloudcannon-com-cc1807",
+      "url": "https://cloudcannon.com/",
+      "title": "CloudCannon",
+      "why": "git-backed cms; visual editing for static sites.",
+      "tags": [
+        "dev",
+        "saas",
+        "tool"
+      ],
+      "category": "resources",
+      "added": "2026-11-23",
+      "favorite": false
+    },
+    {
+      "id": "wearecollins-com-777fbc",
+      "url": "https://wearecollins.com/",
+      "title": "COLLINS",
+      "why": "brand agency; confident type-driven case studies.",
+      "tags": [
+        "agency",
+        "design",
+        "editorial"
+      ],
+      "category": "portfolios-creative",
+      "added": "2026-11-23",
+      "favorite": false
+    },
+    {
+      "id": "customer-io-11967c",
+      "url": "https://customer.io/",
+      "title": "Customer.io",
+      "why": "Customer engagement platform; messaging automation for SaaS.",
+      "tags": [
+        "saas",
+        "tool",
+        "marketing"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-23",
+      "favorite": false
+    },
+    {
+      "id": "doordash-com-96c6dc",
+      "url": "https://www.doordash.com/",
+      "title": "DoorDash",
+      "why": "Food delivery marketplace; polished consumer app and brand.",
+      "tags": [
+        "saas",
+        "global"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-23",
+      "favorite": false
+    },
+    {
+      "id": "getfernand-com-6b443b",
+      "url": "https://getfernand.com/",
+      "title": "Fernand",
+      "why": "Shared inbox and customer support tool; clean support UX.",
+      "tags": [
+        "saas",
+        "tool"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-23",
+      "favorite": false
+    },
+    {
+      "id": "foia-gov-471953",
+      "url": "https://www.foia.gov/",
+      "title": "FOIA.gov",
+      "why": "public records portal; plain language and clear steps.",
+      "tags": [
+        "gov",
+        "reference",
+        "global"
+      ],
+      "category": "resources",
+      "added": "2026-11-23",
+      "favorite": false
+    },
+    {
+      "id": "giga-ai-ac5b6f",
+      "url": "https://giga.ai/",
+      "title": "Giga",
+      "why": "AI platform; modern agent and automation tooling.",
+      "tags": [
+        "ai",
+        "saas",
+        "tool"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-23",
+      "favorite": false
+    },
+    {
+      "id": "glideapps-com-9f81e8",
+      "url": "https://www.glideapps.com/",
+      "title": "Glide",
+      "why": "No-code app builder; turn spreadsheets into apps.",
+      "tags": [
+        "saas",
+        "tool",
+        "dev"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-23",
+      "favorite": false
+    },
+    {
+      "id": "griffin-com-aa433b",
+      "url": "https://www.griffin.com/",
+      "title": "Griffin",
+      "why": "Banking-as-a-service platform; embedded finance APIs.",
+      "tags": [
+        "saas",
+        "dev",
+        "cloud"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-23",
+      "favorite": false
+    },
+    {
+      "id": "gumloop-com-7bf3d1",
+      "url": "https://www.gumloop.com/",
+      "title": "Gumloop",
+      "why": "No-code AI workflow builder; automate tasks with LLMs.",
+      "tags": [
+        "ai",
+        "saas",
+        "tool",
+        "dev"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-23",
+      "favorite": false
+    },
+    {
+      "id": "lattice-com-3240a0",
+      "url": "https://lattice.com/",
+      "title": "Lattice",
+      "why": "hr platform; structured, people-first marketing.",
+      "tags": [
+        "saas",
+        "tool",
+        "global"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-23",
+      "favorite": false
+    },
+    {
+      "id": "localcan-com-318e1b",
+      "url": "https://www.localcan.com/",
+      "title": "LocalCan",
+      "why": "Local tunneling tool; expose localhost to the internet.",
+      "tags": [
+        "dev",
+        "tool"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-23",
+      "favorite": false
+    },
+    {
+      "id": "mailta-pe-4d234f",
+      "url": "https://www.mailta.pe/",
+      "title": "MailTape",
+      "why": "music discovery; illustrated weekly playlists.",
+      "tags": [
+        "media",
+        "colorful",
+        "playful"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-23",
+      "favorite": false
+    },
+    {
+      "id": "markdownguide-org-8898af",
+      "url": "https://www.markdownguide.org/",
+      "title": "Markdown Guide",
+      "why": "reference guide for markdown; plain, searchable docs.",
+      "tags": [
+        "reference",
+        "reading",
+        "tool"
+      ],
+      "category": "resources",
+      "added": "2026-11-23",
+      "favorite": false
+    },
+    {
+      "id": "himatt-com-02ab6f",
+      "url": "https://himatt.com/",
+      "title": "Matt Grey",
+      "why": "product design consultant; restrained case studies and clear writing.",
+      "tags": [
+        "portfolio",
+        "design",
+        "minimal"
+      ],
+      "category": "portfolios-creative",
+      "added": "2026-11-23",
+      "favorite": false
+    },
+    {
+      "id": "moma-org-cce098",
+      "url": "https://www.moma.org/",
+      "title": "MoMA",
+      "why": "museum of modern art; exhibition-led editorial layout.",
+      "tags": [
+        "editorial",
+        "global"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-23",
+      "favorite": false
+    },
+    {
+      "id": "release-mozilla-org-bc78b8",
+      "url": "https://release.mozilla.org/",
+      "title": "Mozilla Release Management",
+      "why": "engineering blog; shipping notes from the firefox team.",
+      "tags": [
+        "dev",
+        "editorial"
+      ],
+      "category": "reading",
+      "added": "2026-11-23",
+      "favorite": false
+    },
+    {
+      "id": "netflix-com-tz-e65dac",
+      "url": "https://www.netflix.com/tz/",
+      "title": "Netflix",
+      "why": "streaming landing page; poster-led rows and a dark canvas.",
+      "tags": [
+        "media",
+        "cinematic",
+        "dark"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-23",
+      "favorite": false
+    },
+    {
+      "id": "papermark-com-1a9cf1",
+      "url": "https://www.papermark.com/",
+      "title": "Papermark",
+      "why": "Secure virtual data room and document sharing for M&A and fundraising.",
+      "tags": [
+        "saas",
+        "tool",
+        "security"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-23",
+      "favorite": false
+    },
+    {
+      "id": "rehanbutt-com-0ecfa9",
+      "url": "https://rehanbutt.com/",
+      "title": "Rehan Butt",
+      "why": "ui and ux portfolio; wide-ranging work and speaking archive.",
+      "tags": [
+        "portfolio",
+        "design"
+      ],
+      "category": "portfolios-creative",
+      "added": "2026-11-23",
+      "favorite": false
+    },
+    {
+      "id": "relume-ai-2cee85",
+      "url": "https://www.relume.ai/",
+      "title": "Relume",
+      "why": "AI website builder; assembles marketing sites from human-built components.",
+      "tags": [
+        "ai",
+        "saas",
+        "tool"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-23",
+      "favorite": false
+    },
+    {
+      "id": "roommaster-com-d13c70",
+      "url": "https://www.roommaster.com/",
+      "title": "roommaster",
+      "why": "All-in-one hotel management software; PMS, booking, and revenue tools.",
+      "tags": [
+        "saas",
+        "tool"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-23",
+      "favorite": false
+    },
+    {
+      "id": "siteleaf-com-9a24b5",
+      "url": "https://www.siteleaf.com/",
+      "title": "Siteleaf",
+      "why": "friendly cms for static sites; jekyll-first publishing.",
+      "tags": [
+        "dev",
+        "tool",
+        "saas"
+      ],
+      "category": "resources",
+      "added": "2026-11-23",
+      "favorite": false
+    },
+    {
+      "id": "sketch-com-ba384f",
+      "url": "https://www.sketch.com/",
+      "title": "Sketch",
+      "why": "design and prototyping app; a calm, work-first interface.",
+      "tags": [
+        "design",
+        "tool",
+        "saas"
+      ],
+      "category": "resources",
+      "added": "2026-11-23",
+      "favorite": false
+    },
+    {
+      "id": "somewhere-com-f1c9bf",
+      "url": "https://somewhere.com/",
+      "title": "Somewhere",
+      "why": "Remote talent hiring platform; confident saas marketing.",
+      "tags": [
+        "saas",
+        "global",
+        "marketing"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-23",
+      "favorite": false
+    },
+    {
+      "id": "developer-spotify-com-58d623",
+      "url": "https://developer.spotify.com/",
+      "title": "Spotify for Developers",
+      "why": "developer portal; clear api docs and a strong dark theme.",
+      "tags": [
+        "dev",
+        "media",
+        "api"
+      ],
+      "category": "resources",
+      "added": "2026-11-23",
+      "favorite": false
+    },
+    {
+      "id": "sydneynewyearseve-com-3eade1",
+      "url": "https://www.sydneynewyearseve.com/",
+      "title": "Sydney New Year's Eve",
+      "why": "event site; cinematic countdown and a bold typographic lockup.",
+      "tags": [
+        "cinematic",
+        "colorful",
+        "global"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-23",
+      "favorite": false
+    },
+    {
+      "id": "twin-so-4949b4",
+      "url": "https://twin.so/",
+      "title": "Twin",
+      "why": "AI agent platform; build and run autonomous agents.",
+      "tags": [
+        "ai",
+        "saas",
+        "tool"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-23",
+      "favorite": false
+    },
+    {
+      "id": "dev-twitch-tv-12df99",
+      "url": "https://dev.twitch.tv/",
+      "title": "Twitch Developers",
+      "why": "developer portal; api docs for live streaming.",
+      "tags": [
+        "dev",
+        "media",
+        "api"
+      ],
+      "category": "resources",
+      "added": "2026-11-23",
+      "favorite": false
+    },
+    {
+      "id": "twitchcon-com-c47bc0",
+      "url": "https://www.twitchcon.com/",
+      "title": "TwitchCon",
+      "why": "creator convention site; loud, event-first energy.",
+      "tags": [
+        "playful",
+        "colorful",
+        "global"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-23",
+      "favorite": false
+    },
+    {
+      "id": "vesterheim-org-b747eb",
+      "url": "https://vesterheim.org/",
+      "title": "Vesterheim",
+      "why": "norwegian-american museum; collection-led storytelling.",
+      "tags": [
+        "editorial",
+        "global"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-23",
+      "favorite": false
+    },
+    {
+      "id": "unstats-un-org-unsd-wsd-2025-index-html-365334",
+      "url": "https://unstats.un.org/unsd/wsd/2025/index.html",
+      "title": "World Statistics Day",
+      "why": "un campaign microsite; editorial data storytelling.",
+      "tags": [
+        "gov",
+        "editorial",
+        "global"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-23",
+      "favorite": false
+    },
+    {
+      "id": "yeoman-io-e437b2",
+      "url": "https://yeoman.io/",
+      "title": "Yeoman",
+      "why": "scaffolding tool for modern web apps; docs that get to the point.",
+      "tags": [
+        "dev",
+        "oss",
+        "tool"
+      ],
+      "category": "resources",
+      "added": "2026-11-23",
+      "favorite": false
+    },
+    {
+      "id": "careers-7-eleven-com-dddec0",
+      "url": "https://careers.7-eleven.com/",
+      "title": "7-Eleven Careers",
+      "why": "retail careers site; plain listing pages and a strong brand block.",
+      "tags": [
+        "editorial",
+        "global"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-22",
+      "favorite": false
+    },
+    {
+      "id": "airisnet-com-443a08",
+      "url": "https://airisnet.com/",
+      "title": "airis:net",
+      "why": "computer vision company; restrained technical presentation.",
+      "tags": [
+        "ai",
+        "global"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-22",
+      "favorite": false
+    },
+    {
+      "id": "amazon-jobs-en-b1a8e8",
+      "url": "https://www.amazon.jobs/en",
+      "title": "Amazon Careers",
+      "why": "large-scale job board; search-first header and three clear pathways.",
+      "tags": [
+        "editorial",
+        "global"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-22",
+      "favorite": false
+    },
+    {
+      "id": "animenewsnetwork-com-2165c2",
+      "url": "https://www.animenewsnetwork.com/",
+      "title": "Anime News Network",
+      "why": "anime news and encyclopedia; dense, long-running editorial archive.",
+      "tags": [
+        "media",
+        "editorial",
+        "global"
+      ],
+      "category": "reading",
+      "added": "2026-11-22",
+      "favorite": false
+    },
+    {
+      "id": "appsumo-com-3e7f0d",
+      "url": "https://appsumo.com/",
+      "title": "AppSumo",
+      "why": "lifetime software deals; a marketplace of tools sold without monthly fees.",
+      "tags": [
+        "saas",
+        "ecommerce",
+        "tool",
+        "global"
+      ],
+      "category": "resources",
+      "added": "2026-11-22",
+      "favorite": false
+    },
+    {
+      "id": "api-artic-edu-docs-4d0e4b",
+      "url": "https://api.artic.edu/docs/",
+      "title": "Art Institute of Chicago API",
+      "why": "museum rest api; documented endpoints for collection data.",
+      "tags": [
+        "api",
+        "design",
+        "reference"
+      ],
+      "category": "resources",
+      "added": "2026-11-22",
+      "favorite": false
+    },
+    {
+      "id": "artsearch-io-2f1e15",
+      "url": "https://artsearch.io/",
+      "title": "Art Search",
+      "why": "semantic art search api; a million works filterable by epoch and material.",
+      "tags": [
+        "api",
+        "design",
+        "tool"
+      ],
+      "category": "resources",
+      "added": "2026-11-22",
+      "favorite": false
+    },
+    {
+      "id": "ashbyhq-com-91f921",
+      "url": "https://www.ashbyhq.com/",
+      "title": "Ashby",
+      "why": "all-in-one recruiting suite; ats, scheduling and analytics in one place.",
+      "tags": [
+        "saas",
+        "tool",
+        "global"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-22",
+      "favorite": false
+    },
+    {
+      "id": "chrisstapleton-com-dcb09c",
+      "url": "https://chrisstapleton.com/",
+      "title": "Chris Stapleton",
+      "why": "artist site; compressed type, muted photography and a stark tour list.",
+      "tags": [
+        "editorial",
+        "dark",
+        "global"
+      ],
+      "category": "portfolios-creative",
+      "added": "2026-11-22",
+      "favorite": false
+    },
+    {
+      "id": "clickpesa-com-bd2d04",
+      "url": "https://clickpesa.com/",
+      "title": "ClickPesa",
+      "why": "Tanzanian payment platform; collections, payouts and risk management for smes and microfinance.",
+      "tags": [
+        "fintech",
+        "tanzania",
+        "africa",
+        "api"
+      ],
+      "category": "fintech",
+      "added": "2026-11-22",
+      "favorite": false
+    },
+    {
+      "id": "cloudmersive-com-77717b",
+      "url": "https://www.cloudmersive.com/",
+      "title": "Cloudmersive",
+      "why": "api suite; document conversion, validation and security endpoints.",
+      "tags": [
+        "api",
+        "tool",
+        "dev"
+      ],
+      "category": "resources",
+      "added": "2026-11-22",
+      "favorite": false
+    },
+    {
+      "id": "deeplead-io-9a3c06",
+      "url": "https://www.deeplead.io/",
+      "title": "DeepLead",
+      "why": "lead timeline predictor; one input, one blunt promise.",
+      "tags": [
+        "saas",
+        "tool"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-22",
+      "favorite": false
+    },
+    {
+      "id": "edenai-co-b4eb4f",
+      "url": "https://www.edenai.co/",
+      "title": "Eden AI",
+      "why": "ai gateway and llm router; one api across roughly a thousand models.",
+      "tags": [
+        "ai",
+        "api",
+        "tool"
+      ],
+      "category": "resources",
+      "added": "2026-11-22",
+      "favorite": false
+    },
+    {
+      "id": "fayen-co-tz-fd863c",
+      "url": "https://fayen.co.tz/",
+      "title": "Fayen",
+      "why": "tanzanian travel booking; flights and trip planning in one flow.",
+      "tags": [
+        "tanzania",
+        "africa",
+        "travel"
+      ],
+      "category": "local-tanzania",
+      "added": "2026-11-22",
+      "favorite": false
+    },
+    {
+      "id": "fintie-com-9daa77",
+      "url": "https://www.fintie.com/",
+      "title": "Fintie",
+      "why": "device case store; clear category merchandising and a light product grid.",
+      "tags": [
+        "ecommerce",
+        "colorful",
+        "global"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-22",
+      "favorite": false
+    },
+    {
+      "id": "firstorion-com-3e47be",
+      "url": "https://firstorion.com/",
+      "title": "First Orion",
+      "why": "branded calling and caller id; a dense b2b product site.",
+      "tags": [
+        "saas",
+        "global"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-22",
+      "favorite": false
+    },
+    {
+      "id": "gandr-ai-b67450",
+      "url": "https://gandr.ai/",
+      "title": "Gandr",
+      "why": "text-to-speech and voice cloning; flat per-stream pricing across 23 languages.",
+      "tags": [
+        "ai",
+        "tool",
+        "saas"
+      ],
+      "category": "resources",
+      "added": "2026-11-22",
+      "favorite": false
+    },
+    {
+      "id": "geekflare-com-340e0e",
+      "url": "https://geekflare.com/",
+      "title": "Geekflare",
+      "why": "scraping, search and screenshot apis; one key across three endpoints.",
+      "tags": [
+        "dev",
+        "api",
+        "tool"
+      ],
+      "category": "resources",
+      "added": "2026-11-22",
+      "favorite": false
+    },
+    {
+      "id": "gitapp-dancodes-online-f05e78",
+      "url": "https://gitapp.dancodes.online/",
+      "title": "GitApp",
+      "why": "desktop github client; notifications and quick review outside the browser.",
+      "tags": [
+        "dev",
+        "tool",
+        "global"
+      ],
+      "category": "resources",
+      "added": "2026-11-22",
+      "favorite": false
+    },
+    {
+      "id": "goodweb-com-au-56d73e",
+      "url": "https://goodweb.com.au/",
+      "title": "Good Web Solutions",
+      "why": "australian wordpress studio; straightforward small-business site design.",
+      "tags": [
+        "agency",
+        "design",
+        "global"
+      ],
+      "category": "portfolios-creative",
+      "added": "2026-11-22",
+      "favorite": false
+    },
+    {
+      "id": "greenhouse-com-c72215",
+      "url": "https://www.greenhouse.com/",
+      "title": "Greenhouse",
+      "why": "hiring platform; structured interviews and pipeline tracking.",
+      "tags": [
+        "saas",
+        "tool",
+        "global"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-22",
+      "favorite": false
+    },
+    {
+      "id": "imagga-com-f01b87",
+      "url": "https://imagga.com/",
+      "title": "Imagga",
+      "why": "image and video recognition apis; tagging, moderation and visual search.",
+      "tags": [
+        "ai",
+        "api",
+        "tool"
+      ],
+      "category": "resources",
+      "added": "2026-11-22",
+      "favorite": false
+    },
+    {
+      "id": "about-instagram-com-71a614",
+      "url": "https://about.instagram.com/",
+      "title": "Instagram, about",
+      "why": "corporate about site; oversized editorial type and a gradient-outlined cta.",
+      "tags": [
+        "editorial",
+        "minimal",
+        "global"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-22",
+      "favorite": false
+    },
+    {
+      "id": "about-instagram-com-about-us-careers-98027e",
+      "url": "https://about.instagram.com/about-us/careers",
+      "title": "Instagram, careers",
+      "why": "careers page in the same system; eyebrow labels and a photo collage.",
+      "tags": [
+        "editorial",
+        "minimal",
+        "global"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-22",
+      "favorite": false
+    },
+    {
+      "id": "jacksondeanmusic-com-b5a73f",
+      "url": "https://www.jacksondeanmusic.com/",
+      "title": "Jackson Dean",
+      "why": "artist site; tour dates and records for a country act.",
+      "tags": [
+        "editorial",
+        "global"
+      ],
+      "category": "portfolios-creative",
+      "added": "2026-11-22",
+      "favorite": false
+    },
+    {
+      "id": "gojarrett-com-c072e3",
+      "url": "https://www.gojarrett.com/",
+      "title": "Jarrett",
+      "why": "logistics and supply chain site; dense corporate storytelling.",
+      "tags": [
+        "global"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-22",
+      "favorite": false
+    },
+    {
+      "id": "keen-io-9d3e59",
+      "url": "https://keen.io/",
+      "title": "Keen",
+      "why": "event streaming platform on apache kafka; managed and quick to start.",
+      "tags": [
+        "dev",
+        "api",
+        "cloud",
+        "tool"
+      ],
+      "category": "resources",
+      "added": "2026-11-22",
+      "favorite": false
+    },
+    {
+      "id": "kittl-com-4be524",
+      "url": "https://www.kittl.com/",
+      "title": "Kittl",
+      "why": "ai design platform; image generation, mockups and curated type in one editor.",
+      "tags": [
+        "design",
+        "ai",
+        "tool",
+        "saas"
+      ],
+      "category": "resources",
+      "added": "2026-11-22",
+      "favorite": false
+    },
+    {
+      "id": "landoffer-ai-cdeee6",
+      "url": "https://landoffer.ai/",
+      "title": "LandOffer",
+      "why": "ai job search; resume-based alerts and autofilled applications.",
+      "tags": [
+        "ai",
+        "saas",
+        "tool"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-22",
+      "favorite": false
+    },
+    {
+      "id": "lever-co-8d3a28",
+      "url": "https://www.lever.co/",
+      "title": "Lever",
+      "why": "recruiting software; ats and crm in a calm, readable interface.",
+      "tags": [
+        "saas",
+        "tool",
+        "global"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-22",
+      "favorite": false
+    },
+    {
+      "id": "luxurytoursandsafaris-com-77c8af",
+      "url": "https://www.luxurytoursandsafaris.com/",
+      "title": "Luxury Tours and Safaris",
+      "why": "tanzanian safari operator; serengeti, zanzibar and kilimanjaro itineraries.",
+      "tags": [
+        "tanzania",
+        "africa",
+        "travel"
+      ],
+      "category": "local-tanzania",
+      "added": "2026-11-22",
+      "favorite": false
+    },
+    {
+      "id": "machinetutors-com-37f013",
+      "url": "https://machinetutors.com/",
+      "title": "Machinetutors",
+      "why": "ai consultancy; quiet, engineering-led presentation.",
+      "tags": [
+        "ai",
+        "agency",
+        "global"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-22",
+      "favorite": false
+    },
+    {
+      "id": "careers-mckesson-com-en-f381d5",
+      "url": "https://careers.mckesson.com/en",
+      "title": "McKesson Careers",
+      "why": "healthcare careers site; search-led hero and clear role categories.",
+      "tags": [
+        "editorial",
+        "global"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-22",
+      "favorite": false
+    },
+    {
+      "id": "mobbin-com-8347b0",
+      "url": "https://mobbin.com/",
+      "title": "Mobbin",
+      "why": "ui and ux reference library; searchable mobile and web app screenshots.",
+      "tags": [
+        "design",
+        "reference",
+        "tool",
+        "global"
+      ],
+      "category": "resources",
+      "added": "2026-11-22",
+      "favorite": false
+    },
+    {
+      "id": "nekosapi-com-10b06b",
+      "url": "https://nekosapi.com/",
+      "title": "Nekos API",
+      "why": "open-source anime image api; reference for small api docs done well.",
+      "tags": [
+        "api",
+        "tool",
+        "open-source"
+      ],
+      "category": "resources",
+      "added": "2026-11-22",
+      "favorite": false
+    },
+    {
+      "id": "notify-africa-91ff36",
+      "url": "https://notify.africa/",
+      "title": "Notify Africa",
+      "why": "tanzanian messaging platform; bulk sms, whatsapp api and chatbots.",
+      "tags": [
+        "tanzania",
+        "africa",
+        "dev",
+        "saas"
+      ],
+      "category": "local-tanzania",
+      "added": "2026-11-22",
+      "favorite": false
+    },
+    {
+      "id": "notion-com-4bad20",
+      "url": "https://www.notion.com/",
+      "title": "Notion",
+      "why": "ai workspace; documents, databases and agents on one surface.",
+      "tags": [
+        "saas",
+        "tool"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-22",
+      "favorite": false
+    },
+    {
+      "id": "obsidian-md-77fa62",
+      "url": "https://obsidian.md/",
+      "title": "Obsidian",
+      "why": "local-first markdown notes; calm typography and a deep plugin ecosystem.",
+      "tags": [
+        "tool",
+        "minimal"
+      ],
+      "category": "resources",
+      "added": "2026-11-22",
+      "favorite": false
+    },
+    {
+      "id": "picsart-com-575069",
+      "url": "https://picsart.com/",
+      "title": "Picsart",
+      "why": "image and video editor; a full creative suite inside the browser.",
+      "tags": [
+        "design",
+        "tool",
+        "saas"
+      ],
+      "category": "resources",
+      "added": "2026-11-22",
+      "favorite": false
+    },
+    {
+      "id": "rpcs3-net-7cdcf2",
+      "url": "https://rpcs3.net/",
+      "title": "RPCS3",
+      "why": "open-source playstation 3 emulator; builds, compatibility lists and progress reports.",
+      "tags": [
+        "gaming",
+        "oss",
+        "tool"
+      ],
+      "category": "resources",
+      "added": "2026-11-22",
+      "favorite": false
+    },
+    {
+      "id": "screensdesign-com-63e861",
+      "url": "https://screensdesign.com/",
+      "title": "ScreensDesign",
+      "why": "app design library; onboarding flows and paywalls with revenue context.",
+      "tags": [
+        "design",
+        "reference",
+        "tool",
+        "global"
+      ],
+      "category": "resources",
+      "added": "2026-11-22",
+      "favorite": false
+    },
+    {
+      "id": "setapp-com-9e0bb0",
+      "url": "https://setapp.com/",
+      "title": "Setapp",
+      "why": "mac app subscription; a curated catalogue of tools for one monthly fee.",
+      "tags": [
+        "tool",
+        "saas",
+        "global"
+      ],
+      "category": "resources",
+      "added": "2026-11-22",
+      "favorite": false
+    },
+    {
+      "id": "tally-so-8e6a68",
+      "url": "https://tally.so/",
+      "title": "Tally",
+      "why": "free form builder; unlimited forms and a typing-first editor.",
+      "tags": [
+        "saas",
+        "tool",
+        "minimal"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-22",
+      "favorite": false
+    },
+    {
+      "id": "ticketonline-pro-37b039",
+      "url": "https://www.ticketonline.pro/",
+      "title": "Ticketpro",
+      "why": "event ticketing over whatsapp; scanning and check-in for door staff.",
+      "tags": [
+        "saas",
+        "tool",
+        "tanzania"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-22",
+      "favorite": false
+    },
+    {
+      "id": "typeform-com-a4949b",
+      "url": "https://www.typeform.com/",
+      "title": "Typeform",
+      "why": "form builder with ai automation; conversational one-question flow.",
+      "tags": [
+        "saas",
+        "tool"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-22",
+      "favorite": false
+    },
+    {
+      "id": "upstart-com-36d856",
+      "url": "https://www.upstart.com/",
+      "title": "Upstart",
+      "why": "ai lending marketplace; credit decisions and partner origination.",
+      "tags": [
+        "fintech",
+        "ai",
+        "global"
+      ],
+      "category": "fintech",
+      "added": "2026-11-22",
+      "favorite": false
+    },
+    {
+      "id": "vesence-com-91e10b",
+      "url": "https://www.vesence.com/",
+      "title": "Vesence",
+      "why": "Agent-native cloud computer; agents work across email, files and terminal while you review.",
+      "tags": [
+        "ai",
+        "saas",
+        "cloud",
+        "tool"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-22",
+      "favorite": false
+    },
+    {
+      "id": "wagtail-org-e3bb16",
+      "url": "https://wagtail.org/",
+      "title": "Wagtail",
+      "why": "open-source django cms; python-based, flexible and well documented.",
+      "tags": [
+        "dev",
+        "oss",
+        "tool"
+      ],
+      "category": "resources",
+      "added": "2026-11-22",
+      "favorite": false
+    },
+    {
+      "id": "blacksandadventures-com-f954d5",
+      "url": "https://blacksandadventures.com/",
+      "title": "Blacksand Adventures",
+      "why": "Tanzanian safari operator; cinematic full-bleed hero, serif display panel and a simba ai concierge.",
+      "tags": [
+        "tanzania",
+        "africa",
+        "travel",
+        "cinematic"
+      ],
+      "category": "local-tanzania",
+      "added": "2026-11-21",
+      "favorite": false
+    },
+    {
+      "id": "bored-com-61a485",
+      "url": "https://www.bored.com/",
+      "title": "Bored.com",
+      "why": "Entertainment portal; games, quizzes and playful time-wasting.",
+      "tags": [
+        "playful",
+        "media",
+        "global"
+      ],
+      "category": "resources",
+      "added": "2026-11-21",
+      "favorite": false
+    },
+    {
+      "id": "finn-no-5bd2a9",
+      "url": "https://www.finn.no/",
+      "title": "Finn.no",
+      "why": "Norwegian classifieds marketplace; dense listings with clear hierarchy.",
+      "tags": [
+        "ecommerce",
+        "global",
+        "minimal"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-21",
+      "favorite": false
+    },
+    {
+      "id": "flaticon-com-0fdb24",
+      "url": "https://www.flaticon.com/",
+      "title": "Flaticon",
+      "why": "Icon library; huge searchable catalogue with colour and style filters.",
+      "tags": [
+        "tool",
+        "reference",
+        "design",
+        "global"
+      ],
+      "category": "resources",
+      "added": "2026-11-21",
+      "favorite": false
+    },
+    {
+      "id": "maliasili-go-tz-d93508",
+      "url": "https://maliasili.go.tz/",
+      "title": "Ministry of Natural Resources and Tourism",
+      "why": "Tanzanian ministry site; official tourism and conservation information.",
+      "tags": [
+        "tanzania",
+        "africa",
+        "gov"
+      ],
+      "category": "local-tanzania",
+      "added": "2026-11-21",
+      "favorite": false
+    },
+    {
+      "id": "portal-maliasili-go-tz-f501ee",
+      "url": "https://portal.maliasili.go.tz/",
+      "title": "MNRT Portal",
+      "why": "Ministry of Natural Resources and Tourism portal; sector services and notices.",
+      "tags": [
+        "tanzania",
+        "africa",
+        "gov"
+      ],
+      "category": "local-tanzania",
+      "added": "2026-11-21",
+      "favorite": false
+    },
+    {
+      "id": "neststudio-netlify-app-162a2f",
+      "url": "https://neststudio.netlify.app",
+      "title": "Nest Studio",
+      "why": "Portfolio site for a design studio; clean grid and calm type.",
+      "tags": [
+        "portfolio",
+        "minimal",
+        "global"
+      ],
+      "category": "portfolios-creative",
+      "added": "2026-11-21",
+      "favorite": false
+    },
+    {
+      "id": "ruby-lang-org-a86133",
+      "url": "https://www.ruby-lang.org/",
+      "title": "Ruby",
+      "why": "The language itself; a programmer's best friend, docs and community in one calm place.",
+      "tags": [
+        "dev",
+        "oss",
+        "reference",
+        "tool"
+      ],
+      "category": "resources",
+      "added": "2026-11-21",
+      "favorite": false
+    },
+    {
+      "id": "en1-savefrom-net-88afa1",
+      "url": "https://en1.savefrom.net",
+      "title": "SaveFrom",
+      "why": "Video downloader; quick save from the web.",
+      "tags": [
+        "tool",
+        "global"
+      ],
+      "category": "resources",
+      "added": "2026-11-21",
+      "favorite": false
+    },
+    {
+      "id": "gumroad-com-ed0376",
+      "url": "https://gumroad.com/",
+      "title": "Gumroad",
+      "why": "Creator commerce platform; playful, confident marketing.",
+      "tags": [
+        "ecommerce",
+        "saas",
+        "playful",
+        "colorful"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-20",
+      "favorite": false
+    },
+    {
+      "id": "palmeiras-com-br-8cabd1",
+      "url": "https://palmeiras.com.br/",
+      "title": "Palmeiras",
+      "why": "Brazilian football club; bold editorial matchday storytelling.",
+      "tags": [
+        "sports",
+        "global",
+        "media",
+        "editorial"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-20",
+      "favorite": false
+    },
+    {
+      "id": "chatdesk-com-12d043",
+      "url": "https://www.chatdesk.com/",
+      "title": "Chatdesk",
+      "why": "Customer support and engagement platform for ecommerce brands.",
+      "tags": [
+        "saas",
+        "ecommerce",
+        "ai"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-19",
+      "favorite": false
+    },
+    {
+      "id": "freecodecamp-org-34986a",
+      "url": "https://www.freecodecamp.org/",
+      "title": "freeCodeCamp",
+      "why": "Free coding curriculum with hands-on projects and certifications.",
+      "tags": [
+        "education",
+        "dev",
+        "oss"
+      ],
+      "category": "education",
+      "added": "2026-11-19",
+      "favorite": false
+    },
+    {
+      "id": "fullstackopen-com-7cb15d",
+      "url": "https://fullstackopen.com/",
+      "title": "Full Stack Open",
+      "why": "University of Helsinki's free modern web development course.",
+      "tags": [
+        "education",
+        "dev",
+        "oss"
+      ],
+      "category": "education",
+      "added": "2026-11-19",
+      "favorite": false
+    },
+    {
+      "id": "grovemade-com-6b43f3",
+      "url": "https://grovemade.com/",
+      "title": "Grovemade",
+      "why": "Premium desk accessories and workspace goods; refined materials and minimal craft.",
+      "tags": [
+        "ecommerce",
+        "hardware",
+        "minimal",
+        "global"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-19",
+      "favorite": false
+    },
+    {
+      "id": "rubyonrails-org-82840a",
+      "url": "https://rubyonrails.org/",
+      "title": "Ruby on Rails",
+      "why": "The framework that made Ruby famous; convention over configuration.",
+      "tags": [
+        "dev",
+        "oss",
+        "tool"
+      ],
+      "category": "resources",
+      "added": "2026-11-19",
+      "favorite": false
+    },
+    {
+      "id": "human-md-ai-585f23",
+      "url": "https://www.human-md.ai/",
+      "title": "HUMAN.md",
+      "why": "Briana May's manifesto on what humans bring to creative work with AI.",
+      "tags": [
+        "ai",
+        "reading"
+      ],
+      "category": "reading",
+      "added": "2026-11-18",
+      "favorite": false
+    },
+    {
+      "id": "ligikuu-co-tz-c32b46",
+      "url": "https://ligikuu.co.tz/",
+      "title": "Ligi Kuu",
+      "why": "Tanzania Premier League Board; fixtures, results, and league news.",
+      "tags": [
+        "tanzania",
+        "africa",
+        "sports"
+      ],
+      "category": "local-tanzania",
+      "added": "2026-11-18",
+      "favorite": false
+    },
+    {
+      "id": "start-me-5423ab",
+      "url": "https://start.me/",
+      "title": "Start.me",
+      "why": "Personal start page and bookmark manager for links, feeds, and tools.",
+      "tags": [
+        "tool",
+        "reference",
+        "global"
+      ],
+      "category": "resources",
+      "added": "2026-11-18",
+      "favorite": false
+    },
+    {
+      "id": "academyart-edu-62fa2f",
+      "url": "https://www.academyart.edu/",
+      "title": "Academy of Art University",
+      "why": "Art and design university site showcasing creative programs, admissions, and student work.",
+      "tags": [
+        "education",
+        "design",
+        "reference"
+      ],
+      "category": "education",
+      "added": "2026-11-17",
+      "favorite": false
+    },
+    {
+      "id": "adelphi-edu-20e654",
+      "url": "https://www.adelphi.edu/",
+      "title": "Adelphi University",
+      "why": "Private university site featuring academics, admissions, research, and campus resources.",
+      "tags": [
+        "education",
+        "reference"
+      ],
+      "category": "education",
+      "added": "2026-11-17",
+      "favorite": false
+    },
+    {
+      "id": "agnesscott-edu-4016b7",
+      "url": "https://www.agnesscott.edu/",
+      "title": "Agnes Scott College",
+      "why": "Women's liberal arts college site covering academics, admissions, and campus life in Atlanta.",
+      "tags": [
+        "education",
+        "reference"
+      ],
+      "category": "education",
+      "added": "2026-11-17",
+      "favorite": false
+    },
+    {
+      "id": "afit-edu-253e1c",
+      "url": "https://www.afit.edu/",
+      "title": "Air Force Institute of Technology",
+      "why": "Graduate school and research institution for the U.S. Air and Space Forces with degree and research programs.",
+      "tags": [
+        "education",
+        "reference"
+      ],
+      "category": "education",
+      "added": "2026-11-17",
+      "favorite": false
+    },
+    {
+      "id": "alasu-edu-b8938c",
+      "url": "https://www.alasu.edu/",
+      "title": "Alabama State University",
+      "why": "Public HBCU site highlighting academics, admissions, student life, and research.",
+      "tags": [
+        "education",
+        "reference"
+      ],
+      "category": "education",
+      "added": "2026-11-17",
+      "favorite": false
+    },
+    {
+      "id": "albertus-edu-f82251",
+      "url": "https://www.albertus.edu/",
+      "title": "Albertus Magnus College",
+      "why": "Catholic liberal arts college site for academics, admissions, and campus life in New Haven.",
+      "tags": [
+        "education",
+        "reference"
+      ],
+      "category": "education",
+      "added": "2026-11-17",
+      "favorite": false
+    },
+    {
+      "id": "alfredstate-edu-ca31db",
+      "url": "https://www.alfredstate.edu/",
+      "title": "Alfred State College",
+      "why": "SUNY college site focused on applied learning programs, admissions, and student life.",
+      "tags": [
+        "education",
+        "reference"
+      ],
+      "category": "education",
+      "added": "2026-11-17",
+      "favorite": false
+    },
+    {
+      "id": "allencollege-edu-2cae11",
+      "url": "https://www.allencollege.edu/",
+      "title": "Allen College",
+      "why": "Healthcare-focused college site for nursing and health sciences programs and admissions.",
+      "tags": [
+        "education",
+        "health",
+        "reference"
+      ],
+      "category": "education",
+      "added": "2026-11-17",
+      "favorite": false
+    },
+    {
+      "id": "alverno-edu-5d68d0",
+      "url": "https://www.alverno.edu/",
+      "title": "Alverno College",
+      "why": "Women's college site highlighting ability-based education, programs, and admissions.",
+      "tags": [
+        "education",
+        "reference"
+      ],
+      "category": "education",
+      "added": "2026-11-17",
+      "favorite": false
+    },
+    {
+      "id": "amberton-edu-2e9df7",
+      "url": "https://amberton.edu/",
+      "title": "Amberton University",
+      "why": "University site offering flexible, affordable degree programs for working adults.",
+      "tags": [
+        "education",
+        "reference"
+      ],
+      "category": "education",
+      "added": "2026-11-17",
+      "favorite": false
+    },
+    {
+      "id": "aquinas-edu-219b5e",
+      "url": "https://www.aquinas.edu/",
+      "title": "Aquinas College",
+      "why": "Liberal arts college site in Grand Rapids covering academics, admissions, and student life.",
+      "tags": [
+        "education",
+        "reference"
+      ],
+      "category": "education",
+      "added": "2026-11-17",
+      "favorite": false
+    },
+    {
+      "id": "arize-com-1d125b",
+      "url": "https://arize.com/",
+      "title": "Arize AI",
+      "why": "Agent observability and evaluation platform; trace, eval, and improve AI systems.",
+      "tags": [
+        "ai",
+        "saas",
+        "dev",
+        "tool"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-17",
+      "favorite": false
+    },
+    {
+      "id": "briq-tz-2d4353",
+      "url": "https://briq.tz/",
+      "title": "BRIQ",
+      "why": "Tanzanian communications platform offering bulk SMS, SMS API, and OTP services for businesses.",
+      "tags": [
+        "tanzania",
+        "saas",
+        "api",
+        "communications"
+      ],
+      "category": "local-tanzania",
+      "added": "2026-11-17",
+      "favorite": false
+    },
+    {
+      "id": "caltech-edu-d8f042",
+      "url": "https://www.caltech.edu/",
+      "title": "Caltech",
+      "why": "California Institute of Technology's site highlighting research, academics, news, and campus resources.",
+      "tags": [
+        "education",
+        "reference",
+        "global"
+      ],
+      "category": "education",
+      "added": "2026-11-17",
+      "favorite": false
+    },
+    {
+      "id": "chowan-edu-0cceba",
+      "url": "https://www.chowan.edu/",
+      "title": "Chowan University",
+      "why": "Faith-centered university site in North Carolina with academics, admissions, and campus life.",
+      "tags": [
+        "education",
+        "reference"
+      ],
+      "category": "education",
+      "added": "2026-11-17",
+      "favorite": false
+    },
+    {
+      "id": "clarke-edu-4c11dc",
+      "url": "https://www.clarke.edu/",
+      "title": "Clarke University",
+      "why": "Liberal arts university site in Dubuque featuring academics, admissions, and student life.",
+      "tags": [
+        "education",
+        "reference"
+      ],
+      "category": "education",
+      "added": "2026-11-17",
+      "favorite": false
+    },
+    {
+      "id": "csuohio-edu-57717f",
+      "url": "https://www.csuohio.edu/",
+      "title": "Cleveland State University",
+      "why": "Cleveland State University's main site for academics, admissions, research, and campus life.",
+      "tags": [
+        "education",
+        "reference",
+        "global"
+      ],
+      "category": "education",
+      "added": "2026-11-17",
+      "favorite": false
+    },
+    {
+      "id": "columbia-edu-5a22b7",
+      "url": "https://www.columbia.edu/",
+      "title": "Columbia University",
+      "why": "Columbia University's main site covering academics, research, admissions, and campus news.",
+      "tags": [
+        "education",
+        "reference",
+        "global"
+      ],
+      "category": "education",
+      "added": "2026-11-17",
+      "favorite": false
+    },
+    {
+      "id": "developpp-de-en-a12891",
+      "url": "https://www.developpp.de/en/",
+      "title": "develoPPP",
+      "why": "German development partnership programme funding sustainable private-sector projects.",
+      "tags": [
+        "global",
+        "reference",
+        "nonprofit"
+      ],
+      "category": "resources",
+      "added": "2026-11-17",
+      "favorite": false
+    },
+    {
+      "id": "fezaschools-org-870056",
+      "url": "https://fezaschools.org/",
+      "title": "Feza Schools",
+      "why": "Tanzanian school network site spanning nursery to A-Level programs across multiple campuses.",
+      "tags": [
+        "tanzania",
+        "education",
+        "africa"
+      ],
+      "category": "local-tanzania",
+      "added": "2026-11-17",
+      "favorite": false
+    },
+    {
+      "id": "funguo-org-ff8039",
+      "url": "https://funguo.org/",
+      "title": "FUNGUO Tanzania",
+      "why": "Tanzania innovation programme funding and supporting startups and MSMEs.",
+      "tags": [
+        "tanzania",
+        "africa",
+        "nonprofit"
+      ],
+      "category": "local-tanzania",
+      "added": "2026-11-17",
+      "favorite": false
+    },
+    {
+      "id": "gov-uk-01f7ac",
+      "url": "https://www.gov.uk/",
+      "title": "GOV.UK",
+      "why": "UK government services and information portal; benchmark for clear public digital design.",
+      "tags": [
+        "reference",
+        "global",
+        "minimal"
+      ],
+      "category": "resources",
+      "added": "2026-11-17",
+      "favorite": false
+    },
+    {
+      "id": "hbs-edu-ba2012",
+      "url": "https://www.hbs.edu/",
+      "title": "Harvard Business School",
+      "why": "Business school site covering programs, faculty research, insights, and alumni resources.",
+      "tags": [
+        "education",
+        "reference",
+        "global"
+      ],
+      "category": "education",
+      "added": "2026-11-17",
+      "favorite": false
+    },
+    {
+      "id": "harvard-edu-f0e322",
+      "url": "https://www.harvard.edu/",
+      "title": "Harvard University",
+      "why": "Harvard's main site showcasing academics, research, campus life, and institutional storytelling.",
+      "tags": [
+        "education",
+        "reference",
+        "global"
+      ],
+      "category": "education",
+      "added": "2026-11-17",
+      "favorite": false
+    },
+    {
+      "id": "hio-ai-0b1b56",
+      "url": "https://hio.ai/",
+      "title": "HiO",
+      "why": "AI business partner for small businesses; handles messages, marketing, and insights.",
+      "tags": [
+        "ai",
+        "saas",
+        "tool"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-17",
+      "favorite": false
+    },
+    {
+      "id": "hungrylion-co-tz-b500bf",
+      "url": "https://hungrylion.co.tz/",
+      "title": "Hungry Lion Tanzania",
+      "why": "Fried chicken chain in Tanzania; menu, store finder, and bold fast-food branding.",
+      "tags": [
+        "food",
+        "ecommerce",
+        "tanzania",
+        "africa"
+      ],
+      "category": "local-tanzania",
+      "added": "2026-11-17",
+      "favorite": false
+    },
+    {
+      "id": "intermiamicf-com-f9b5f1",
+      "url": "https://www.intermiamicf.com/",
+      "title": "Inter Miami CF",
+      "why": "Official club site with news, roster, schedule, tickets, and fan content for Inter Miami CF.",
+      "tags": [
+        "sports",
+        "global",
+        "media"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-17",
+      "favorite": false
+    },
+    {
+      "id": "macrumors-com-d8e189",
+      "url": "https://www.macrumors.com/",
+      "title": "MacRumors",
+      "why": "Apple news, rumors, and product coverage; long-running enthusiast pulse.",
+      "tags": [
+        "editorial",
+        "reference",
+        "global"
+      ],
+      "category": "reading",
+      "added": "2026-11-17",
+      "favorite": false
+    },
+    {
+      "id": "mbu-edu-a1ea69",
+      "url": "https://www.mbu.edu/",
+      "title": "Maranatha Baptist University",
+      "why": "Christian university site covering academics, admissions, online programs, and campus life.",
+      "tags": [
+        "education",
+        "reference"
+      ],
+      "category": "education",
+      "added": "2026-11-17",
+      "favorite": false
+    },
+    {
+      "id": "mastersportal-com-dcb133",
+      "url": "https://www.mastersportal.com/",
+      "title": "MastersPortal",
+      "why": "Search platform for comparing master's programs and universities worldwide.",
+      "tags": [
+        "education",
+        "tool",
+        "reference",
+        "global"
+      ],
+      "category": "education",
+      "added": "2026-11-17",
+      "favorite": false
+    },
+    {
+      "id": "mbi-ufl-edu-96df57",
+      "url": "https://mbi.ufl.edu/",
+      "title": "McKnight Brain Institute",
+      "why": "University of Florida neuroscience institute site with research, training, and news.",
+      "tags": [
+        "education",
+        "reference",
+        "health"
+      ],
+      "category": "education",
+      "added": "2026-11-17",
+      "favorite": false
+    },
+    {
+      "id": "meltwater-org-ca128a",
+      "url": "https://meltwater.org/",
+      "title": "MEST Africa",
+      "why": "Pan-African tech entrepreneurship training, incubation, and seed funding.",
+      "tags": [
+        "education",
+        "africa",
+        "dev",
+        "nonprofit"
+      ],
+      "category": "education",
+      "added": "2026-11-17",
+      "favorite": false
+    },
+    {
+      "id": "web-mit-edu-a4ebc5",
+      "url": "https://web.mit.edu/",
+      "title": "MIT",
+      "why": "Massachusetts Institute of Technology's main site for academics, research, admissions, and campus life.",
+      "tags": [
+        "education",
+        "reference",
+        "global"
+      ],
+      "category": "education",
+      "added": "2026-11-17",
+      "favorite": false
+    },
+    {
+      "id": "app-musiquest-com-welcome-a370b7",
+      "url": "https://app.musiquest.com/welcome",
+      "title": "MusiQuest",
+      "why": "Creative, game-like way to learn music online.",
+      "tags": [
+        "education",
+        "tool",
+        "playful"
+      ],
+      "category": "education",
+      "added": "2026-11-17",
+      "favorite": false
+    },
+    {
+      "id": "njit-edu-1f4089",
+      "url": "https://www.njit.edu/",
+      "title": "NJIT",
+      "why": "New Jersey Institute of Technology's site for STEM academics, research, admissions, and campus life.",
+      "tags": [
+        "education",
+        "reference",
+        "global"
+      ],
+      "category": "education",
+      "added": "2026-11-17",
+      "favorite": false
+    },
+    {
+      "id": "pawa-ai-com-e47c0a",
+      "url": "https://pawa-ai.com/",
+      "title": "Pawa AI",
+      "why": "AI for African languages and voices; chat, agents, and builder platform.",
+      "tags": [
+        "ai",
+        "saas",
+        "dev",
+        "africa"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-17",
+      "favorite": false
+    },
+    {
+      "id": "psu-edu-d9303d",
+      "url": "https://www.psu.edu/",
+      "title": "Penn State",
+      "why": "Pennsylvania State University's main site covering academics, admissions, research, and campus life.",
+      "tags": [
+        "education",
+        "reference",
+        "global"
+      ],
+      "category": "education",
+      "added": "2026-11-17",
+      "favorite": false
+    },
+    {
+      "id": "princeton-edu-e2db67",
+      "url": "https://www.princeton.edu/",
+      "title": "Princeton University",
+      "why": "Princeton's main site featuring academics, research, admissions, and university news.",
+      "tags": [
+        "education",
+        "reference",
+        "global"
+      ],
+      "category": "education",
+      "added": "2026-11-17",
+      "favorite": false
+    },
+    {
+      "id": "trackingmore-com-2bdc50",
+      "url": "https://www.trackingmore.com/",
+      "title": "TrackingMore",
+      "why": "Multi-carrier shipment tracking API and dashboard for ecommerce and logistics.",
+      "tags": [
+        "saas",
+        "dev",
+        "tool",
+        "global"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-17",
+      "favorite": false
+    },
+    {
+      "id": "trae-ai-c2f49a",
+      "url": "https://www.trae.ai/",
+      "title": "Trae AI",
+      "why": "AI coding assistant and IDE for building software faster.",
+      "tags": [
+        "ai",
+        "dev",
+        "tool"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-17",
+      "favorite": false
+    },
+    {
+      "id": "uchicago-edu-c544f2",
+      "url": "https://www.uchicago.edu/",
+      "title": "University of Chicago",
+      "why": "University of Chicago's site for academics, research, admissions, and campus life.",
+      "tags": [
+        "education",
+        "reference",
+        "global"
+      ],
+      "category": "education",
+      "added": "2026-11-17",
+      "favorite": false
+    },
+    {
+      "id": "wazotz-com-10d01b",
+      "url": "https://www.wazotz.com/",
+      "title": "Wazo Tanzania",
+      "why": "Tanzanian maker of teak furniture, toys, and prefab homes with a clean local brand site.",
+      "tags": [
+        "tanzania",
+        "ecommerce",
+        "design",
+        "africa"
+      ],
+      "category": "local-tanzania",
+      "added": "2026-11-17",
+      "favorite": false
+    },
+    {
+      "id": "wwu-edu-e54804",
+      "url": "https://www.wwu.edu/",
+      "title": "Western Washington University",
+      "why": "Public university site in Bellingham with academics, admissions, and campus life.",
+      "tags": [
+        "education",
+        "reference"
+      ],
+      "category": "education",
+      "added": "2026-11-17",
+      "favorite": false
+    },
+    {
+      "id": "westfield-ma-edu-13afd8",
+      "url": "https://www.westfield.ma.edu/",
+      "title": "Westfield State University",
+      "why": "Public university site in Massachusetts with academics, admissions, and campus resources.",
+      "tags": [
+        "education",
+        "reference"
+      ],
+      "category": "education",
+      "added": "2026-11-17",
+      "favorite": false
+    },
+    {
+      "id": "wezatek-pro-8d9f6e",
+      "url": "https://www.wezatek.pro/",
+      "title": "Wezatek",
+      "why": "Tanzanian digital product engineering company offering software development, UX design, and AI solutions.",
+      "tags": [
+        "tanzania",
+        "africa",
+        "agency",
+        "dev"
+      ],
+      "category": "local-tanzania",
+      "added": "2026-11-17",
+      "favorite": false
+    },
+    {
+      "id": "wheatoncollege-edu-1cc03b",
+      "url": "https://wheatoncollege.edu/",
+      "title": "Wheaton College",
+      "why": "Private liberal arts college site in Massachusetts with academics, admissions, and campus life.",
+      "tags": [
+        "education",
+        "reference"
+      ],
+      "category": "education",
+      "added": "2026-11-17",
+      "favorite": false
+    },
+    {
+      "id": "wheeling-edu-d4eb57",
+      "url": "https://wheeling.edu/",
+      "title": "Wheeling University",
+      "why": "Catholic university site in West Virginia with academics, admissions, and student success.",
+      "tags": [
+        "education",
+        "reference"
+      ],
+      "category": "education",
+      "added": "2026-11-17",
+      "favorite": false
+    },
+    {
+      "id": "whittier-edu-0a23e4",
+      "url": "https://www.whittier.edu/",
+      "title": "Whittier College",
+      "why": "Private liberal arts college site in California with academics and admissions.",
+      "tags": [
+        "education",
+        "reference"
+      ],
+      "category": "education",
+      "added": "2026-11-17",
+      "favorite": false
+    },
+    {
+      "id": "wilson-edu-3fe711",
+      "url": "https://www.wilson.edu/",
+      "title": "Wilson College",
+      "why": "Private college site in Pennsylvania with academics, admissions, and student resources.",
+      "tags": [
+        "education",
+        "reference"
+      ],
+      "category": "education",
+      "added": "2026-11-17",
+      "favorite": false
+    },
+    {
+      "id": "winona-edu-7e19d7",
+      "url": "https://www.winona.edu/",
+      "title": "Winona State University",
+      "why": "Public university site in Minnesota with academics, admissions, and campus life.",
+      "tags": [
+        "education",
+        "reference"
+      ],
+      "category": "education",
+      "added": "2026-11-17",
+      "favorite": false
+    },
+    {
+      "id": "wssu-edu-c5c5d7",
+      "url": "https://www.wssu.edu/",
+      "title": "Winston-Salem State University",
+      "why": "Historically Black public university site in North Carolina with academics and student life.",
+      "tags": [
+        "education",
+        "reference"
+      ],
+      "category": "education",
+      "added": "2026-11-17",
+      "favorite": false
+    },
+    {
+      "id": "winthrop-edu-c8efe3",
+      "url": "https://www.winthrop.edu/",
+      "title": "Winthrop University",
+      "why": "Public university site in South Carolina with academics, admissions, and campus resources.",
+      "tags": [
+        "education",
+        "reference"
+      ],
+      "category": "education",
+      "added": "2026-11-17",
+      "favorite": false
+    },
+    {
+      "id": "wlc-edu-22e528",
+      "url": "https://www.wlc.edu/",
+      "title": "Wisconsin Lutheran College",
+      "why": "Christian liberal arts college site in Milwaukee with academics and admissions.",
+      "tags": [
+        "education",
+        "reference"
+      ],
+      "category": "education",
+      "added": "2026-11-17",
+      "favorite": false
+    },
+    {
+      "id": "wittenberg-edu-d3ab08",
+      "url": "https://www.wittenberg.edu/",
+      "title": "Wittenberg University",
+      "why": "Liberal arts university site in Ohio with academics, admissions, and student experience.",
+      "tags": [
+        "education",
+        "reference"
+      ],
+      "category": "education",
+      "added": "2026-11-17",
+      "favorite": false
+    },
+    {
+      "id": "wofford-edu-ef62d7",
+      "url": "https://www.wofford.edu/",
+      "title": "Wofford College",
+      "why": "Liberal arts college site in South Carolina with academics, admissions, and campus life.",
+      "tags": [
+        "education",
+        "reference"
+      ],
+      "category": "education",
+      "added": "2026-11-17",
+      "favorite": false
+    },
+    {
+      "id": "woodbury-edu-877c9c",
+      "url": "https://woodbury.edu/",
+      "title": "Woodbury University",
+      "why": "Private university site in Southern California with design, architecture, and business programs.",
+      "tags": [
+        "education",
+        "reference"
+      ],
+      "category": "education",
+      "added": "2026-11-17",
+      "favorite": false
+    },
+    {
+      "id": "wpi-edu-c252e2",
+      "url": "https://www.wpi.edu/",
+      "title": "Worcester Polytechnic Institute",
+      "why": "STEM-focused university site in Massachusetts highlighting project-based learning and research.",
+      "tags": [
+        "education",
+        "reference"
+      ],
+      "category": "education",
+      "added": "2026-11-17",
+      "favorite": false
+    },
+    {
+      "id": "xavier-edu-26fdf4",
+      "url": "https://www.xavier.edu/",
+      "title": "Xavier University",
+      "why": "Jesuit university site in Cincinnati with academics, admissions, and student life.",
+      "tags": [
+        "education",
+        "reference"
+      ],
+      "category": "education",
+      "added": "2026-11-17",
+      "favorite": false
+    },
+    {
+      "id": "xula-edu-a7af99",
+      "url": "https://www.xula.edu/",
+      "title": "Xavier University of Louisiana",
+      "why": "Historically Black Catholic university site in New Orleans with academics and admissions.",
+      "tags": [
+        "education",
+        "reference"
+      ],
+      "category": "education",
+      "added": "2026-11-17",
+      "favorite": false
+    },
+    {
+      "id": "mi-com-africa-en-bb6817",
+      "url": "https://www.mi.com/africa-en/",
+      "title": "Xiaomi Africa",
+      "why": "Xiaomi's Africa site; phones, wearables, and smart devices showcase.",
+      "tags": [
+        "hardware",
+        "ecommerce",
+        "africa",
+        "global"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-17",
+      "favorite": false
+    },
+    {
+      "id": "yu-edu-9ab370",
+      "url": "https://www.yu.edu/",
+      "title": "Yeshiva University",
+      "why": "Private research university site in New York City with academics, admissions, and campus resources.",
+      "tags": [
+        "education",
+        "reference"
+      ],
+      "category": "education",
+      "added": "2026-11-17",
+      "favorite": false
+    },
+    {
+      "id": "ycp-edu-81e715",
+      "url": "https://www.ycp.edu/",
+      "title": "York College of Pennsylvania",
+      "why": "Private college site in Pennsylvania featuring programs, admissions, and student experience.",
+      "tags": [
+        "education",
+        "reference"
+      ],
+      "category": "education",
+      "added": "2026-11-17",
+      "favorite": false
+    },
+    {
+      "id": "yhc-edu-c8332e",
+      "url": "https://www.yhc.edu/",
+      "title": "Young Harris College",
+      "why": "Private liberal arts college site in the North Georgia mountains with academics and admissions.",
+      "tags": [
+        "education",
+        "reference"
+      ],
+      "category": "education",
+      "added": "2026-11-17",
+      "favorite": false
+    },
+    {
+      "id": "ysu-edu-1b3e1c",
+      "url": "https://ysu.edu/",
+      "title": "Youngstown State University",
+      "why": "Public university site in Ohio with academics, admissions, research, and campus life.",
+      "tags": [
+        "education",
+        "reference"
+      ],
+      "category": "education",
+      "added": "2026-11-17",
+      "favorite": false
+    },
+    {
+      "id": "codecrafters-io-4426d3",
+      "url": "https://codecrafters.io/",
+      "title": "CodeCrafters",
+      "why": "Hands-on programming challenges to build Redis, Git, SQLite, and other systems from scratch in your own language.",
+      "tags": [
+        "dev",
+        "education",
+        "tool"
+      ],
+      "category": "education",
+      "added": "2026-11-16",
+      "favorite": false
+    },
+    {
+      "id": "hackfrontend-com-en-95b026",
+      "url": "https://www.hackfrontend.com/en",
+      "title": "Hack Frontend",
+      "why": "Frontend interview prep platform with JavaScript, React, and TypeScript articles, coding problems, and flashcards.",
+      "tags": [
+        "dev",
+        "education",
+        "tool"
+      ],
+      "category": "education",
+      "added": "2026-11-16",
+      "favorite": false
+    },
+    {
+      "id": "hacker-works-242da3",
+      "url": "https://hacker.works/",
+      "title": "hacker.works",
+      "why": "Digital product and innovation studio building software, growth, and AI solutions for teams and ventures.",
+      "tags": [
+        "agency",
+        "dev",
+        "global"
+      ],
+      "category": "portfolios-creative",
+      "added": "2026-11-16",
+      "favorite": false
+    },
+    {
+      "id": "jenga-com-index-php-d8461a",
+      "url": "https://www.jenga.com/index.php",
+      "title": "Jenga",
+      "why": "Official Jenga site; classic block-stacking game brand with products, videos, and shop links.",
+      "tags": [
+        "playful",
+        "global"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-16",
+      "favorite": false
+    },
+    {
+      "id": "airtanzania-co-tz-9428aa",
+      "url": "https://www.airtanzania.co.tz/",
+      "title": "Air Tanzania",
+      "why": "National airline website for bookings, destinations, fleet, and travel information.",
+      "tags": [
+        "tanzania",
+        "africa",
+        "travel",
+        "global"
+      ],
+      "category": "local-tanzania",
+      "added": "2026-11-15",
+      "favorite": false
+    },
+    {
+      "id": "brela-go-tz-56a6e3",
+      "url": "https://www.brela.go.tz/",
+      "title": "BRELA",
+      "why": "Tanzania’s Business Registrations and Licensing Agency; official portal for company, business, and IP services.",
+      "tags": [
+        "tanzania",
+        "gov",
+        "africa",
+        "reference"
+      ],
+      "category": "local-tanzania",
+      "added": "2026-11-15",
+      "favorite": false
+    },
+    {
+      "id": "chipsikitaa-com-530f97",
+      "url": "https://chipsikitaa.com/",
+      "title": "Chipsi Kitaa",
+      "why": "WhatsApp-based chipsi ordering platform for customers and food vendors in Tanzania.",
+      "tags": [
+        "tanzania",
+        "africa",
+        "food",
+        "ecommerce"
+      ],
+      "category": "local-tanzania",
+      "added": "2026-11-15",
+      "favorite": false
+    },
+    {
+      "id": "daginatsuko-com-39425f",
+      "url": "https://daginatsuko.com/",
+      "title": "DAGINATSUKO",
+      "why": "Personal portfolio showcasing web projects, builds, VRChat worlds, hardware, and photography.",
+      "tags": [
+        "portfolio",
+        "dev",
+        "editorial"
+      ],
+      "category": "portfolios-creative",
+      "added": "2026-11-15",
+      "favorite": false
+    },
+    {
+      "id": "globaledge-msu-edu-f601d5",
+      "url": "https://globaledge.msu.edu/",
+      "title": "globalEDGE",
+      "why": "Michigan State’s international business knowledge hub with country insights, trade data, and learning resources.",
+      "tags": [
+        "education",
+        "reference",
+        "global"
+      ],
+      "category": "education",
+      "added": "2026-11-15",
+      "favorite": false
+    },
+    {
+      "id": "hype-co-tz-8a2373",
+      "url": "https://hype.co.tz/",
+      "title": "Hype Interactive",
+      "why": "Dar es Salaam studio for product strategy, UI/UX, and web/mobile builds for local and regional clients.",
+      "tags": [
+        "tanzania",
+        "africa",
+        "agency",
+        "dev"
+      ],
+      "category": "local-tanzania",
+      "added": "2026-11-15",
+      "favorite": false
+    },
+    {
+      "id": "logitechg-com-f79050",
+      "url": "https://www.logitechg.com/",
+      "title": "Logitech G",
+      "why": "Gaming gear brand site; product lineup and category merchandising for mice, keyboards, and racing setups.",
+      "tags": [
+        "hardware",
+        "ecommerce",
+        "gaming",
+        "global"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-15",
+      "favorite": false
+    },
+    {
+      "id": "mistral-ai-131138",
+      "url": "https://mistral.ai/",
+      "title": "Mistral AI",
+      "why": "Frontier AI company; model, cloud, and enterprise product pages with strong technical branding.",
+      "tags": [
+        "ai",
+        "saas",
+        "dev",
+        "global"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-15",
+      "favorite": false
+    },
+    {
+      "id": "shuledirect-co-tz-77dcb9",
+      "url": "https://www.shuledirect.co.tz/",
+      "title": "Shule Direct",
+      "why": "Tanzanian digital learning platform with curriculum-aligned content, revision tools, and resources for students and teachers.",
+      "tags": [
+        "tanzania",
+        "africa",
+        "education",
+        "edtech"
+      ],
+      "category": "education",
+      "added": "2026-11-15",
+      "favorite": false
+    },
+    {
+      "id": "ubongo-org-21f9ca",
+      "url": "https://www.ubongo.org/",
+      "title": "Ubongo",
+      "why": "Tanzania-founded edutainment organization creating research-led learning media for children across Africa.",
+      "tags": [
+        "tanzania",
+        "africa",
+        "education",
+        "nonprofit",
+        "playful"
+      ],
+      "category": "education",
+      "added": "2026-11-15",
+      "favorite": false
+    },
+    {
+      "id": "1001fonts-com-248ce6",
+      "url": "https://www.1001fonts.com/",
+      "title": "1001 Fonts",
+      "why": "Free font archive; old-school but useful.",
+      "tags": [
+        "reference",
+        "tool",
+        "global"
+      ],
+      "category": "resources",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "302-ai-e699a0",
+      "url": "https://302.ai/",
+      "title": "302.AI",
+      "why": "Pay-as-you-go AI toolbox; utilitarian aggregator.",
+      "tags": [
+        "ai",
+        "cloud",
+        "dev",
+        "saas"
+      ],
+      "category": "resources",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "3cx-com-2a75bd",
+      "url": "https://www.3cx.com/",
+      "title": "3CX",
+      "why": "Self-hosted PBX; utilitarian software marketing.",
+      "tags": [
+        "saas",
+        "tool",
+        "dev"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "99designs-com-930830",
+      "url": "https://99designs.com/",
+      "title": "99designs",
+      "why": "Design marketplace; crowdsourcing at scale.",
+      "tags": [
+        "tool",
+        "global",
+        "ecommerce"
+      ],
+      "category": "resources",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "aap-ph-149c39",
+      "url": "https://www.aap.ph/",
+      "title": "AAP",
+      "why": "unclassified - revisit.",
+      "tags": [
+        "reference"
+      ],
+      "category": "reading",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "abacus-ai-5a8016",
+      "url": "https://abacus.ai/",
+      "title": "Abacus AI",
+      "why": "Enterprise AI platform; dense but confident.",
+      "tags": [
+        "ai",
+        "saas"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "accessagriculture-org-256c96",
+      "url": "https://www.accessagriculture.org/",
+      "title": "Access Agriculture",
+      "why": "Farmer training videos; practical global-south resource.",
+      "tags": [
+        "farm",
+        "nonprofit",
+        "africa",
+        "education"
+      ],
+      "category": "agriculture-farms",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "adalat-ai-8060ed",
+      "url": "https://www.adalat.ai/",
+      "title": "Adalat AI",
+      "why": "AI for legal systems; mission-led startup page.",
+      "tags": [
+        "ai",
+        "saas"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "adec-kenya-com-028841",
+      "url": "https://www.adec-kenya.com/",
+      "title": "ADEC Kenya",
+      "why": "unclassified - revisit.",
+      "tags": [
+        "reference"
+      ],
+      "category": "reading",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "aflcio-org-0d97d5",
+      "url": "https://aflcio.org/",
+      "title": "AFL-CIO",
+      "why": "Labor federation; solid civic storytelling.",
+      "tags": [
+        "nonprofit",
+        "reference",
+        "global"
+      ],
+      "category": "resources",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "ageimmune-com-2d19fb",
+      "url": "https://ageimmune.com/",
+      "title": "AgeImmune",
+      "why": "unclassified - revisit.",
+      "tags": [
+        "reference"
+      ],
+      "category": "reading",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "ai-advent-calendar-replit-app-lesson-models-ade4d2",
+      "url": "https://ai-advent-calendar.replit.app/lesson/models",
+      "title": "AI Advent Calendar",
+      "why": "Bite-size AI lessons; friendly advent format.",
+      "tags": [
+        "ai",
+        "education",
+        "dev"
+      ],
+      "category": "education",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "ajazzstore-com-a09e35",
+      "url": "https://ajazzstore.com/",
+      "title": "Ajazz Store",
+      "why": "Keyboard gear store; enthusiast hardware shop.",
+      "tags": [
+        "ecommerce",
+        "hardware"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "akoya-com-84f86c",
+      "url": "https://akoya.com/",
+      "title": "Akoya",
+      "why": "Financial data network; understated B2B design.",
+      "tags": [
+        "fintech",
+        "saas",
+        "dev"
+      ],
+      "category": "fintech",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "altalogy-com-1a2ef7",
+      "url": "https://www.altalogy.com/",
+      "title": "Altalogy",
+      "why": "unclassified - revisit.",
+      "tags": [
+        "reference"
+      ],
+      "category": "reading",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "andwalsh-com-8da1af",
+      "url": "https://andwalsh.com/",
+      "title": "AND Walsh",
+      "why": "Design studio; bold, colorful identity work.",
+      "tags": [
+        "agency",
+        "colorful",
+        "editorial"
+      ],
+      "category": "portfolios-creative",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "anduril-com-c16741",
+      "url": "https://www.anduril.com/",
+      "title": "Anduril",
+      "why": "Dark cinematic defence UI; great scroll reveals.",
+      "tags": [
+        "defence",
+        "dark",
+        "cinematic",
+        "motion"
+      ],
+      "category": "corporate-defence",
+      "added": "2026-11-12",
+      "favorite": true
+    },
+    {
+      "id": "antaira-com-163b12",
+      "url": "https://www.antaira.com/",
+      "title": "Antaira",
+      "why": "Industrial networking gear; engineering-spec landing.",
+      "tags": [
+        "hardware",
+        "global"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "antera-co-tz-3e2855",
+      "url": "https://antera.co.tz",
+      "title": "Antera",
+      "why": "Tanzanian firm; clean corporate presence.",
+      "tags": [
+        "tanzania",
+        "africa"
+      ],
+      "category": "local-tanzania",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "apify-com-b2cbec",
+      "url": "https://apify.com/",
+      "title": "Apify",
+      "why": "Web scraping platform; playful yet technical brand.",
+      "tags": [
+        "tool",
+        "dev",
+        "saas",
+        "oss"
+      ],
+      "category": "resources",
+      "added": "2026-11-12",
+      "favorite": true
+    },
+    {
+      "id": "apitemplate-io-486c56",
+      "url": "https://apitemplate.io/",
+      "title": "APITemplate.io",
+      "why": "Document templating API; niche tool done simply.",
+      "tags": [
+        "tool",
+        "saas",
+        "dev"
+      ],
+      "category": "resources",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "appflowy-com-4b26b6",
+      "url": "https://appflowy.com/",
+      "title": "AppFlowy",
+      "why": "Open Notion alternative; clean productivity tool.",
+      "tags": [
+        "oss",
+        "tool",
+        "dev",
+        "minimal"
+      ],
+      "category": "resources",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "getartcraft-com-6539ac",
+      "url": "https://getartcraft.com/",
+      "title": "ArtCraft",
+      "why": "Studio portfolio; crafted case-study layouts.",
+      "tags": [
+        "agency",
+        "colorful",
+        "playful"
+      ],
+      "category": "portfolios-creative",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "atfinity-swiss-e410da",
+      "url": "https://www.atfinity.swiss/",
+      "title": "Atfinity",
+      "why": "Swiss regtech; calm, rule-based compliance UI.",
+      "tags": [
+        "fintech",
+        "saas",
+        "minimal"
+      ],
+      "category": "fintech",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "axum-earth-531a64",
+      "url": "https://axum.earth/",
+      "title": "Axum",
+      "why": "unclassified - revisit.",
+      "tags": [
+        "reference"
+      ],
+      "category": "reading",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "azzaman-tz-2b0882",
+      "url": "https://azzaman.tz/",
+      "title": "Azzaman Tanzania",
+      "why": "Tanzanian outfit; unclassified - revisit.",
+      "tags": [
+        "tanzania",
+        "reference"
+      ],
+      "category": "local-tanzania",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "bahariweb-com-1dbbce",
+      "url": "https://bahariweb.com/",
+      "title": "Bahari Web",
+      "why": "Tanzanian web studio; bold local portfolio.",
+      "tags": [
+        "tanzania",
+        "africa",
+        "agency"
+      ],
+      "category": "local-tanzania",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "bankofamerica-com-231b8e",
+      "url": "https://www.bankofamerica.com/",
+      "title": "Bank of America",
+      "why": "Mega-bank; study the scale and accessibility.",
+      "tags": [
+        "fintech",
+        "global"
+      ],
+      "category": "fintech",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "barrick-com-english-home-default-aspx-cec1d8",
+      "url": "https://www.barrick.com/English/home/default.aspx",
+      "title": "Barrick Gold",
+      "why": "Gold miner corporate; investor-grade storytelling.",
+      "tags": [
+        "global",
+        "editorial"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "base44-com-e46b77",
+      "url": "https://base44.com/",
+      "title": "Base44",
+      "why": "AI app builder; colorful vibecoding energy.",
+      "tags": [
+        "ai",
+        "saas",
+        "playful"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "bayesianhealth-com-3402da",
+      "url": "https://www.bayesianhealth.com/",
+      "title": "Bayesian Health",
+      "why": "Clinical AI; trustworthy healthcare enterprise pages.",
+      "tags": [
+        "ai",
+        "saas"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "beakandskiff-com-26a214",
+      "url": "https://beakandskiff.com/",
+      "title": "Beak & Skiff",
+      "why": "Apple orchard brand; warm seasonal marketing.",
+      "tags": [
+        "food",
+        "light",
+        "minimal"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "bearblog-dev-cd2bf6",
+      "url": "https://bearblog.dev/",
+      "title": "Bear Blog",
+      "why": "Minimal blogging; radical lightness done right.",
+      "tags": [
+        "oss",
+        "minimal",
+        "dev",
+        "tool",
+        "privacy"
+      ],
+      "category": "resources",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "beeworthyfarms-com-ad66d7",
+      "url": "https://www.beeworthyfarms.com/",
+      "title": "Bee Worthy Farms",
+      "why": "Bee farm brand; warm local produce story.",
+      "tags": [
+        "farm",
+        "food",
+        "playful"
+      ],
+      "category": "agriculture-farms",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "bloomranchofacton-com-c575c8",
+      "url": "https://bloomranchofacton.com/",
+      "title": "Bloom Ranch of Acton",
+      "why": "Ranch shop; sunny produce-driven commerce.",
+      "tags": [
+        "farm",
+        "food",
+        "colorful"
+      ],
+      "category": "agriculture-farms",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "bonga-co-tz-0730ed",
+      "url": "https://bonga.co.tz/",
+      "title": "Bonga",
+      "why": "Tanzanian platform; one to watch.",
+      "tags": [
+        "tanzania",
+        "africa"
+      ],
+      "category": "local-tanzania",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "bongasms-com-195a82",
+      "url": "https://bongasms.com/",
+      "title": "BongaSMS",
+      "why": "Tanzanian SMS gateway; simple messaging API.",
+      "tags": [
+        "tanzania",
+        "dev",
+        "africa"
+      ],
+      "category": "local-tanzania",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "braintrust-dev-0bd164",
+      "url": "https://www.braintrust.dev/",
+      "title": "Braintrust",
+      "why": "AI eval platform; developer-grade design.",
+      "tags": [
+        "ai",
+        "dev",
+        "saas"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "breet-io-a36df9",
+      "url": "https://breet.io/",
+      "title": "Breet",
+      "why": "Crypto-to-cash for Africa; clean swap flows.",
+      "tags": [
+        "fintech",
+        "africa",
+        "saas"
+      ],
+      "category": "fintech",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "deeplearning-ai-courses-building-multimodal-data-pipelines-b72181",
+      "url": "https://www.deeplearning.ai/courses/building-multimodal-data-pipelines",
+      "title": "Building Multimodal Data Pipelines",
+      "why": "Multimodal pipelines course; practical short format.",
+      "tags": [
+        "ai",
+        "education",
+        "dev"
+      ],
+      "category": "education",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "burnstoves-com-ed6395",
+      "url": "https://www.burnstoves.com/",
+      "title": "Burn Stoves",
+      "why": "Clean cookstoves; mission-driven product pages.",
+      "tags": [
+        "food",
+        "africa",
+        "minimal"
+      ],
+      "category": "food-beverage",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "bygadvantage-com-e819ad",
+      "url": "https://www.bygadvantage.com/",
+      "title": "BYG Advantage",
+      "why": "unclassified - revisit.",
+      "tags": [
+        "reference"
+      ],
+      "category": "reading",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "c3-ai-439d91",
+      "url": "https://c3.ai/",
+      "title": "C3 AI",
+      "why": "Enterprise AI suite; dense but polished B2B.",
+      "tags": [
+        "ai",
+        "saas"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "cal-com-59d989",
+      "url": "https://cal.com/",
+      "title": "Cal.com",
+      "why": "Open scheduling; Calendly's open rival, well branded.",
+      "tags": [
+        "oss",
+        "tool",
+        "dev",
+        "minimal"
+      ],
+      "category": "resources",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "calendly-com-d9511e",
+      "url": "https://calendly.com/",
+      "title": "Calendly",
+      "why": "Scheduling standard; frictionless onboarding flows.",
+      "tags": [
+        "saas",
+        "tool",
+        "minimal"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "cap-so-c99750",
+      "url": "https://cap.so/",
+      "title": "Cap",
+      "why": "Open screen recorder; friendly indie product.",
+      "tags": [
+        "oss",
+        "tool",
+        "minimal",
+        "dev"
+      ],
+      "category": "resources",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "capeunionmart-co-za-06bfe3",
+      "url": "https://www.capeunionmart.co.za/",
+      "title": "Cape Union Mart",
+      "why": "SA outdoor chain; solid retail merchandising.",
+      "tags": [
+        "ecommerce",
+        "africa"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "cardtonic-com-be0c81",
+      "url": "https://cardtonic.com/",
+      "title": "Cardtonic",
+      "why": "Gift card trading; bright African fintech brand.",
+      "tags": [
+        "fintech",
+        "africa",
+        "ecommerce"
+      ],
+      "category": "fintech",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "cartesia-ai-69405c",
+      "url": "https://www.cartesia.ai/",
+      "title": "Cartesia",
+      "why": "Voice AI models; sleek research-flavored landing.",
+      "tags": [
+        "ai",
+        "saas",
+        "dev"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "cerebras-ai-e331b6",
+      "url": "https://www.cerebras.ai/",
+      "title": "Cerebras",
+      "why": "Wafer-scale AI compute; bold technical branding.",
+      "tags": [
+        "ai",
+        "hardware",
+        "saas"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "charm-land-3f8f8c",
+      "url": "https://charm.land/",
+      "title": "Charm",
+      "why": "Terminal tooling with taste; TUIs as brand.",
+      "tags": [
+        "dev",
+        "oss",
+        "tool",
+        "playful"
+      ],
+      "category": "resources",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "cloudflare-com-375fc9",
+      "url": "https://www.cloudflare.com/",
+      "title": "Cloudflare",
+      "why": "Internet infrastructure; the reference for scale.",
+      "tags": [
+        "cloud",
+        "dev",
+        "saas",
+        "global"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "cobit-solutions-com-en-d34db5",
+      "url": "https://cobit-solutions.com/en",
+      "title": "Cobit Solutions",
+      "why": "Business software vendor; practical B2B pages.",
+      "tags": [
+        "saas",
+        "tool",
+        "dev"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "cocowyo-com-8c5a24",
+      "url": "https://cocowyo.com/",
+      "title": "Coco Wyo",
+      "why": "Cozy coloring brand; gentle, playful commerce.",
+      "tags": [
+        "playful",
+        "ecommerce",
+        "colorful"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "codiste-com-711423",
+      "url": "https://www.codiste.com",
+      "title": "Codiste",
+      "why": "Dev agency landing; clear services storytelling.",
+      "tags": [
+        "agency",
+        "ai",
+        "dev"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "cofounder-co-ed14fd",
+      "url": "https://cofounder.co/",
+      "title": "Cofounder",
+      "why": "Startup product pitch; confident, minimal type.",
+      "tags": [
+        "minimal",
+        "saas"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "colin-day-f3a95e",
+      "url": "https://colin.day/",
+      "title": "colin.day",
+      "why": "Personal site; tiny, sharp, ownable.",
+      "tags": [
+        "minimal",
+        "dev"
+      ],
+      "category": "portfolios-creative",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "concept-catering-de-14a826",
+      "url": "https://www.concept-catering.de/",
+      "title": "Concept Catering",
+      "why": "German caterers; refined event presentation.",
+      "tags": [
+        "food",
+        "minimal",
+        "editorial"
+      ],
+      "category": "food-beverage",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "conductor-build-f18dfe",
+      "url": "https://www.conductor.build/",
+      "title": "Conductor",
+      "why": "Claude Code manager; tidy multi-agent UI.",
+      "tags": [
+        "ai",
+        "dev",
+        "tool"
+      ],
+      "category": "resources",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "context-dev-fd7322",
+      "url": "https://www.context.dev/",
+      "title": "Context",
+      "why": "Dev tool; lean, terminal-flavored landing.",
+      "tags": [
+        "dev",
+        "ai",
+        "saas"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "corticallabs-com-5a5f2f",
+      "url": "https://corticallabs.com/",
+      "title": "Cortical Labs",
+      "why": "Biological computers; wild frontier research story.",
+      "tags": [
+        "ai",
+        "hardware"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "system76-com-cosmic-6cc960",
+      "url": "https://system76.com/cosmic",
+      "title": "COSMIC",
+      "why": "System76's Rust desktop; bold open DE design.",
+      "tags": [
+        "oss",
+        "dev",
+        "hardware"
+      ],
+      "category": "resources",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "crabnebula-dev-b5ddb0",
+      "url": "https://crabnebula.dev/",
+      "title": "CrabNebula",
+      "why": "Rust and DX tooling company; sharp open-source branding.",
+      "tags": [
+        "oss",
+        "dev",
+        "tool"
+      ],
+      "category": "resources",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "datamanics-co-tz-86ade0",
+      "url": "https://datamanics.co.tz/",
+      "title": "Datamanics",
+      "why": "Dar data and software shop; practical services.",
+      "tags": [
+        "tanzania",
+        "dev",
+        "africa"
+      ],
+      "category": "local-tanzania",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "daytona-io-6c417f",
+      "url": "https://www.daytona.io/",
+      "title": "Daytona",
+      "why": "Dev environments; fast, dark infra marketing.",
+      "tags": [
+        "dev",
+        "cloud",
+        "oss",
+        "tool"
+      ],
+      "category": "resources",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "deckfamilyfarm-com-d31855",
+      "url": "https://www.deckfamilyfarm.com/",
+      "title": "Deck Family Farm",
+      "why": "Regenerative family farm; honest pastoral layout.",
+      "tags": [
+        "farm",
+        "food",
+        "editorial"
+      ],
+      "category": "agriculture-farms",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "deepinfra-com-a2043b",
+      "url": "https://deepinfra.com/",
+      "title": "DeepInfra",
+      "why": "Model inference API; plain, cheap, developer-first.",
+      "tags": [
+        "ai",
+        "dev",
+        "cloud"
+      ],
+      "category": "resources",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "deepnote-com-9bb652",
+      "url": "https://deepnote.com/",
+      "title": "Deepnote",
+      "why": "Data notebooks; collaborative, polished product tour.",
+      "tags": [
+        "saas",
+        "dev",
+        "tool"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "deepseek-com-en-harness-ef05ae",
+      "url": "https://www.deepseek.com/en/harness/",
+      "title": "DeepSeek Harness",
+      "why": "DeepSeek agent harness writeup; technical reading.",
+      "tags": [
+        "ai",
+        "dev"
+      ],
+      "category": "reading",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "deloitte-com-tz-en-html-986400",
+      "url": "https://www.deloitte.com/tz/en.html",
+      "title": "Deloitte Tanzania",
+      "why": "Big Four, local lens; polished advisory pages.",
+      "tags": [
+        "tanzania",
+        "africa",
+        "global"
+      ],
+      "category": "local-tanzania",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "domyn-com-2c383a",
+      "url": "https://www.domyn.com/",
+      "title": "Domyn",
+      "why": "AI company; sleek enterprise positioning.",
+      "tags": [
+        "ai",
+        "saas"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "dpogroup-com-290220",
+      "url": "https://dpogroup.com/",
+      "title": "DPO Group",
+      "why": "African payment gateway; practical merchant pages.",
+      "tags": [
+        "fintech",
+        "africa",
+        "saas"
+      ],
+      "category": "fintech",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "e2b-dev-57e39f",
+      "url": "https://e2b.dev/",
+      "title": "E2B",
+      "why": "Sandboxes for AI agents; hacker-flavored infra.",
+      "tags": [
+        "dev",
+        "ai",
+        "oss",
+        "cloud"
+      ],
+      "category": "resources",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "eacop-com-64a426",
+      "url": "https://www.eacop.com/",
+      "title": "EACOP",
+      "why": "Pipeline project; corporate infrastructure comms.",
+      "tags": [
+        "tanzania",
+        "africa"
+      ],
+      "category": "local-tanzania",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "earendil-com-f95aec",
+      "url": "https://earendil.com/",
+      "title": "Earendil",
+      "why": "unclassified - revisit.",
+      "tags": [
+        "reference"
+      ],
+      "category": "reading",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "edenmoor-com-b4d47a",
+      "url": "https://www.edenmoor.com/",
+      "title": "Edenmoor",
+      "why": "Farm estate; calm pastoral branding.",
+      "tags": [
+        "farm",
+        "minimal"
+      ],
+      "category": "agriculture-farms",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "egui-rs-9cdca4",
+      "url": "https://www.egui.rs/",
+      "title": "egui",
+      "why": "Immediate-mode GUI in Rust; fast to ship.",
+      "tags": [
+        "dev",
+        "oss",
+        "tool"
+      ],
+      "category": "resources",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "eleuther-ai-b6bb4c",
+      "url": "https://www.eleuther.ai",
+      "title": "EleutherAI",
+      "why": "Open-source AI research collective; plain and honest.",
+      "tags": [
+        "ai",
+        "oss",
+        "dev"
+      ],
+      "category": "resources",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "encodeai-org-890d79",
+      "url": "https://encodeai.org/",
+      "title": "Encode AI",
+      "why": "AI policy org; advocacy with clean civic design.",
+      "tags": [
+        "ai",
+        "nonprofit",
+        "reference"
+      ],
+      "category": "resources",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "ente-com-a8fe71",
+      "url": "https://ente.com/",
+      "title": "Ente",
+      "why": "End-to-end encrypted photos; privacy with polish.",
+      "tags": [
+        "privacy",
+        "oss",
+        "minimal",
+        "tool"
+      ],
+      "category": "resources",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "envestnet-com-10fd2a",
+      "url": "https://www.envestnet.com/",
+      "title": "Envestnet",
+      "why": "Wealth-tech platform; corporate but refined.",
+      "tags": [
+        "fintech",
+        "saas",
+        "global"
+      ],
+      "category": "fintech",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "exida-com-0fefda",
+      "url": "https://www.exida.com/",
+      "title": "exida",
+      "why": "Functional safety firm; dense spec-heavy corporate site.",
+      "tags": [
+        "hardware",
+        "reference"
+      ],
+      "category": "corporate-defence",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "facetinteractive-com-ec0503",
+      "url": "https://facetinteractive.com/",
+      "title": "Facet Interactive",
+      "why": "Interactive studio; refined case-study design.",
+      "tags": [
+        "agency",
+        "minimal",
+        "editorial"
+      ],
+      "category": "portfolios-creative",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "fair-io-5b10b2",
+      "url": "https://fair.io/",
+      "title": "Fair",
+      "why": "unclassified - revisit.",
+      "tags": [
+        "reference"
+      ],
+      "category": "reading",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "fandom-com-188960",
+      "url": "https://www.fandom.com/",
+      "title": "Fandom",
+      "why": "Wiki empire; massive community knowledge base.",
+      "tags": [
+        "reference",
+        "global",
+        "playful"
+      ],
+      "category": "resources",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "farmafrica-org-f12179",
+      "url": "https://www.farmafrica.org/",
+      "title": "Farm Africa",
+      "why": "Agri NGO; credible field programs, clear comms.",
+      "tags": [
+        "farm",
+        "nonprofit",
+        "africa"
+      ],
+      "category": "agriculture-farms",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "fawetanzania-or-tz-921228",
+      "url": "https://fawetanzania.or.tz/",
+      "title": "FAWE Tanzania",
+      "why": "Girls' education NGO; mission-driven local chapter.",
+      "tags": [
+        "tanzania",
+        "nonprofit",
+        "education",
+        "africa"
+      ],
+      "category": "education",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "fe-training-5dff24",
+      "url": "https://www.fe.training/",
+      "title": "FE Training",
+      "why": "Financial engineering training; deep structured learning.",
+      "tags": [
+        "education",
+        "fintech",
+        "reference"
+      ],
+      "category": "education",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "firstbase-io-61be78",
+      "url": "https://www.firstbase.io/",
+      "title": "Firstbase",
+      "why": "Company formation and banking; crisp founder onboarding.",
+      "tags": [
+        "fintech",
+        "saas",
+        "minimal"
+      ],
+      "category": "fintech",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "flashnet-co-tz-exotel-166820",
+      "url": "https://flashnet.co.tz/exotel/",
+      "title": "Flashnet Exotel",
+      "why": "Tanzanian network firm reselling cloud telephony.",
+      "tags": [
+        "tanzania",
+        "cloud",
+        "africa"
+      ],
+      "category": "local-tanzania",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "flexjobs-com-ac8976",
+      "url": "https://www.flexjobs.com/",
+      "title": "FlexJobs",
+      "why": "Remote job board; functional and calm.",
+      "tags": [
+        "reference",
+        "tool",
+        "global"
+      ],
+      "category": "resources",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "flinks-com-daab29",
+      "url": "https://www.flinks.com/",
+      "title": "Flinks",
+      "why": "Open banking data; enterprise API pages.",
+      "tags": [
+        "fintech",
+        "saas",
+        "dev"
+      ],
+      "category": "fintech",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "flint-com-724328",
+      "url": "https://www.flint.com/",
+      "title": "Flint",
+      "why": "unclassified - revisit.",
+      "tags": [
+        "reference"
+      ],
+      "category": "reading",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "fly-io-f38ec5",
+      "url": "https://fly.io/",
+      "title": "Fly.io",
+      "why": "Infra marketing with actual taste; docs-like vibe.",
+      "tags": [
+        "dev",
+        "cloud",
+        "saas",
+        "dark"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "free3d-com-4c4da3",
+      "url": "https://free3d.com/",
+      "title": "Free3D",
+      "why": "Free 3D model archive; useful asset source.",
+      "tags": [
+        "tool",
+        "reference",
+        "global"
+      ],
+      "category": "resources",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "future-processing-com-2456b7",
+      "url": "https://www.future-processing.com/",
+      "title": "Future Processing",
+      "why": "Software house; enterprise-grade agency site.",
+      "tags": [
+        "agency",
+        "dev",
+        "global"
+      ],
+      "category": "portfolios-creative",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "curved-rambutan-a71-notion-site-gci-world-2026-september-student-guide-971cfa7cece78245925781c15c64559b-fedbfd",
+      "url": "https://curved-rambutan-a71.notion.site/GCI-World-2026-September-Student-Guide-971cfa7cece78245925781c15c64559b",
+      "title": "GCI World 2026 Student Guide",
+      "why": "Student guide doc; keep for reference.",
+      "tags": [
+        "education",
+        "reference"
+      ],
+      "category": "reading",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "generalintelligencecompany-com-d63016",
+      "url": "https://www.generalintelligencecompany.com/",
+      "title": "General Intelligence Company",
+      "why": "AI outfit; sharp, modern product landing.",
+      "tags": [
+        "ai",
+        "minimal",
+        "global"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "getmyboat-com-7162fe",
+      "url": "https://www.getmyboat.com/",
+      "title": "GetMyBoat",
+      "why": "Boat rental marketplace; map-first browsing done well.",
+      "tags": [
+        "ecommerce",
+        "global"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "ggcatering-com-7ae8f6",
+      "url": "https://www.ggcatering.com/",
+      "title": "GG Catering",
+      "why": "Catering service; appetizing event galleries.",
+      "tags": [
+        "food",
+        "editorial"
+      ],
+      "category": "food-beverage",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "glovoapp-com-en-8e95de",
+      "url": "https://glovoapp.com/en",
+      "title": "Glovo",
+      "why": "Delivery app marketing; energetic color-blocked sections.",
+      "tags": [
+        "food",
+        "ecommerce",
+        "colorful",
+        "global"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "aistudio-google-com-welcome-ebc169",
+      "url": "https://aistudio.google.com/welcome",
+      "title": "Google AI Studio",
+      "why": "Playground for Gemini; fastest way to test prompts.",
+      "tags": [
+        "ai",
+        "tool",
+        "dev",
+        "global"
+      ],
+      "category": "resources",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "labs-google-c77528",
+      "url": "https://labs.google/",
+      "title": "Google Labs",
+      "why": "Google's experiments hub; playful product grid.",
+      "tags": [
+        "ai",
+        "global",
+        "playful"
+      ],
+      "category": "resources",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "gpui-kit-com-62cac7",
+      "url": "https://gpui-kit.com/",
+      "title": "GPUI Kit",
+      "why": "Zed's GPUI components; native UI kit for Rust.",
+      "tags": [
+        "dev",
+        "oss",
+        "tool",
+        "minimal"
+      ],
+      "category": "resources",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "greatlakesfarms-ca-f7f36a",
+      "url": "https://www.greatlakesfarms.ca/",
+      "title": "Great Lakes Farms",
+      "why": "Orchard farm; cheerful apple-season marketing.",
+      "tags": [
+        "farm",
+        "food",
+        "playful"
+      ],
+      "category": "agriculture-farms",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "gusto-com-e88eee",
+      "url": "https://gusto.com/",
+      "title": "Gusto",
+      "why": "Payroll and HR; friendly, human SaaS marketing.",
+      "tags": [
+        "saas",
+        "fintech",
+        "playful",
+        "light"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "habari-co-tz-01b03d",
+      "url": "https://www.habari.co.tz/",
+      "title": "Habari",
+      "why": "Tanzanian telecom group; corporate but local.",
+      "tags": [
+        "tanzania",
+        "africa"
+      ],
+      "category": "local-tanzania",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "handong-edu-eng-4ec47b",
+      "url": "https://www.handong.edu/eng/",
+      "title": "Handong Global University",
+      "why": "Korean university portal; tidy academic layout.",
+      "tags": [
+        "education",
+        "global"
+      ],
+      "category": "education",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "hbsp-harvard-edu-38557d",
+      "url": "https://hbsp.harvard.edu/",
+      "title": "Harvard Business Publishing",
+      "why": "Harvard case studies; serious academic storefront.",
+      "tags": [
+        "education",
+        "reference",
+        "global"
+      ],
+      "category": "education",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "helpware-com-f1c969",
+      "url": "https://helpware.com/",
+      "title": "Helpware",
+      "why": "Outsourced support; polished BPO marketing.",
+      "tags": [
+        "saas",
+        "agency"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "heyclicky-com-0588a8",
+      "url": "https://www.heyclicky.com/",
+      "title": "Hey Clicky",
+      "why": "Little interactive toy; cursor and click delight.",
+      "tags": [
+        "playful",
+        "cursor"
+      ],
+      "category": "portfolios-creative",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "hubspot-com-b3f292",
+      "url": "https://www.hubspot.com/",
+      "title": "HubSpot",
+      "why": "Marketing suite; orange brand done at scale.",
+      "tags": [
+        "saas",
+        "colorful",
+        "playful",
+        "global"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "hugoinc-com-501402",
+      "url": "https://hugoinc.com/",
+      "title": "Hugo",
+      "why": "unclassified - revisit.",
+      "tags": [
+        "reference"
+      ],
+      "category": "reading",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "theiacp-org-51582d",
+      "url": "https://www.theiacp.org/",
+      "title": "IACP",
+      "why": "Police leadership association; formal institutional site.",
+      "tags": [
+        "gov",
+        "defence",
+        "global"
+      ],
+      "category": "corporate-defence",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "icann-org-en-16c754",
+      "url": "https://www.icann.org/en",
+      "title": "ICANN",
+      "why": "Internet governance body; dry but authoritative.",
+      "tags": [
+        "gov",
+        "reference",
+        "global"
+      ],
+      "category": "resources",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "iced-rs-9a8606",
+      "url": "https://iced.rs/",
+      "title": "Iced",
+      "why": "Rust GUI library; Elm-inspired and tidy.",
+      "tags": [
+        "dev",
+        "oss",
+        "tool"
+      ],
+      "category": "resources",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "book-iced-rs-f9fa75",
+      "url": "https://book.iced.rs/",
+      "title": "Iced Book",
+      "why": "Iced GUI book; Rust UI in chaptered docs.",
+      "tags": [
+        "dev",
+        "oss",
+        "education",
+        "reference"
+      ],
+      "category": "education",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "ideogram-ai-6003dc",
+      "url": "https://ideogram.ai/",
+      "title": "Ideogram",
+      "why": "Image generation that actually nails typography.",
+      "tags": [
+        "ai",
+        "saas",
+        "playful"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "ifsconsulting-co-tz-c1f50f",
+      "url": "https://ifsconsulting.co.tz/",
+      "title": "IFS Consulting",
+      "why": "Dar consulting firm; straightforward corporate pages.",
+      "tags": [
+        "tanzania",
+        "africa"
+      ],
+      "category": "local-tanzania",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "ikea-com-e5153e",
+      "url": "https://www.ikea.com/",
+      "title": "IKEA",
+      "why": "Retail giant; product and wayfinding patterns worth study.",
+      "tags": [
+        "ecommerce",
+        "global",
+        "light"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "eservices-immigration-go-tz-online-web-passport-f997ad",
+      "url": "https://eservices.immigration.go.tz/online/web/passport",
+      "title": "Immigration Passport Services",
+      "why": "Passport application portal; government forms flow.",
+      "tags": [
+        "tanzania",
+        "gov",
+        "africa"
+      ],
+      "category": "local-tanzania",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "inference-net-509aaa",
+      "url": "https://inference.net/",
+      "title": "Inference.net",
+      "why": "GPU inference provider; straightforward dev pricing.",
+      "tags": [
+        "ai",
+        "cloud",
+        "dev",
+        "saas"
+      ],
+      "category": "resources",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "innocentmasuki-me-f67927",
+      "url": "https://innocentmasuki.me/",
+      "title": "Innocent Masuki",
+      "why": "Software engineer from Dar es Salaam, Tanzania, with expertise in front-end development (React, React Native, Swift, Kotlin), TypeScript, and various technologies. Currently working at Jigsol Applied Intelligence in London.",
+      "tags": [
+        "developer",
+        "portfolio",
+        "frontend",
+        "tanzania",
+        "software-engineer"
+      ],
+      "category": "portfolios-creative",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "jpmorgan-com-global-403015",
+      "url": "https://www.jpmorgan.com/global",
+      "title": "J.P. Morgan",
+      "why": "Banking giant; dense, disciplined finance UI.",
+      "tags": [
+        "fintech",
+        "global"
+      ],
+      "category": "fintech",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "jikan-moe-e8a38d",
+      "url": "https://jikan.moe/",
+      "title": "Jikan",
+      "why": "Unofficial MyAnimeList API; clean open data.",
+      "tags": [
+        "dev",
+        "oss",
+        "reference"
+      ],
+      "category": "resources",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "juicepress-com-b6cd0f",
+      "url": "https://www.juicepress.com/",
+      "title": "Juice Press",
+      "why": "Juice brand; loud, confident retail energy.",
+      "tags": [
+        "food",
+        "colorful",
+        "playful"
+      ],
+      "category": "food-beverage",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "justsketch-me-90c19a",
+      "url": "https://justsketch.me/",
+      "title": "JustSketchMe",
+      "why": "Poseable figure tool; handy for artists.",
+      "tags": [
+        "tool",
+        "playful",
+        "dev"
+      ],
+      "category": "resources",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "kilo-ai-02b31d",
+      "url": "https://kilo.ai/",
+      "title": "Kilo",
+      "why": "AI coding platform; agent marketplace energy.",
+      "tags": [
+        "ai",
+        "dev",
+        "saas"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "kilo-ai-cli-b2c98a",
+      "url": "https://kilo.ai/cli",
+      "title": "Kilo CLI",
+      "why": "Kilo's CLI; agents in the terminal.",
+      "tags": [
+        "ai",
+        "dev",
+        "tool"
+      ],
+      "category": "resources",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "kimi-com-code-en-76c9b5",
+      "url": "https://www.kimi.com/code/en",
+      "title": "Kimi Code",
+      "why": "Kimi's coding agent; clean dev-facing landing.",
+      "tags": [
+        "ai",
+        "dev",
+        "saas"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "kobotoolbox-org-2cc67d",
+      "url": "https://www.kobotoolbox.org/",
+      "title": "KoboToolbox",
+      "why": "Field data collection toolkit; humanitarian and free.",
+      "tags": [
+        "tool",
+        "nonprofit",
+        "oss",
+        "reference"
+      ],
+      "category": "resources",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "kpmg-com-xx-en-html-073b83",
+      "url": "https://kpmg.com/xx/en.html",
+      "title": "KPMG",
+      "why": "Big Four global; sober professional identity at scale.",
+      "tags": [
+        "global",
+        "editorial"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "lance-alexander-net-c9ea56",
+      "url": "https://www.lance-alexander.net/",
+      "title": "Lance Alexander",
+      "why": "Recruitment firm; clean executive branding.",
+      "tags": [
+        "agency",
+        "minimal"
+      ],
+      "category": "portfolios-creative",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "land-book-com-dc91d1",
+      "url": "https://land-book.com/",
+      "title": "Land-book",
+      "why": "Landing page gallery; hand-picked design references.",
+      "tags": [
+        "reference",
+        "minimal",
+        "tool"
+      ],
+      "category": "resources",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "learn-anything-xyz-dc0686",
+      "url": "https://learn-anything.xyz",
+      "title": "Learn Anything",
+      "why": "Maps of what to learn; exactly what it says.",
+      "tags": [
+        "education",
+        "oss",
+        "tool",
+        "minimal"
+      ],
+      "category": "education",
+      "added": "2026-11-12",
+      "favorite": true
+    },
+    {
+      "id": "learn-anything-xyz-django-046fbf",
+      "url": "https://learn-anything.xyz/django",
+      "title": "Learn Anything: Django",
+      "why": "Django path; structured learning graph.",
+      "tags": [
+        "education",
+        "dev",
+        "reference"
+      ],
+      "category": "education",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "learning-rust-github-io-890c03",
+      "url": "https://learning-rust.github.io/",
+      "title": "Learning Rust",
+      "why": "Rust from scratch; gentle structured chapters.",
+      "tags": [
+        "dev",
+        "education",
+        "reference"
+      ],
+      "category": "education",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "learning-rust-github-io-labs-building-a-containerized-restful-api-d37483",
+      "url": "https://learning-rust.github.io/labs/building-a-containerized-restful-api/",
+      "title": "Learning Rust Labs",
+      "why": "Containerized Rust API lab; hands-on walkthrough.",
+      "tags": [
+        "dev",
+        "education",
+        "reference"
+      ],
+      "category": "education",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "liners-com-632d1f",
+      "url": "https://liners.com/",
+      "title": "Liners",
+      "why": "AI reading assistant; highlight-and-summarize tool.",
+      "tags": [
+        "ai",
+        "tool",
+        "saas"
+      ],
+      "category": "resources",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "lockheedmartin-com-7faa91",
+      "url": "https://www.lockheedmartin.com/",
+      "title": "Lockheed Martin",
+      "why": "Classic defence contractor; structured and serious.",
+      "tags": [
+        "defence",
+        "gov"
+      ],
+      "category": "corporate-defence",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "lucumr-pocoo-org-f5860b",
+      "url": "https://lucumr.pocoo.org/",
+      "title": "Lucumr",
+      "why": "Armin Ronacher's blog; essential longform on software.",
+      "tags": [
+        "dev",
+        "editorial",
+        "oss"
+      ],
+      "category": "reading",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "lukecombs-com-78379e",
+      "url": "https://www.lukecombs.com/",
+      "title": "Luke Combs",
+      "why": "Country star site; tour-first music marketing.",
+      "tags": [
+        "editorial",
+        "playful"
+      ],
+      "category": "portfolios-creative",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "lummi-ai-a3929c",
+      "url": "https://www.lummi.ai/",
+      "title": "Lummi",
+      "why": "AI stock image library; generous and fast.",
+      "tags": [
+        "ai",
+        "tool"
+      ],
+      "category": "resources",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "ports-macports-org-fd1100",
+      "url": "https://ports.macports.org/",
+      "title": "MacPorts Ports",
+      "why": "Package browser; utilitarian dev reference.",
+      "tags": [
+        "dev",
+        "oss",
+        "reference",
+        "tool"
+      ],
+      "category": "resources",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "webflow-com-made-in-webflow-agriculture-bcc893",
+      "url": "https://webflow.com/made-in-webflow/agriculture",
+      "title": "Made in Webflow: Agriculture",
+      "why": "Hand-picked farm sites built in Webflow.",
+      "tags": [
+        "reference",
+        "farm",
+        "tool"
+      ],
+      "category": "resources",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "magiclandfarms-com-f43983",
+      "url": "https://www.magiclandfarms.com/",
+      "title": "Magicland Farms",
+      "why": "Family farm market; friendly seasonal info.",
+      "tags": [
+        "farm",
+        "food",
+        "playful"
+      ],
+      "category": "agriculture-farms",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "malloftheemirates-com-en-e934d2",
+      "url": "https://www.malloftheemirates.com/en",
+      "title": "Mall of the Emirates",
+      "why": "Mall site; store directories and wayfinding patterns.",
+      "tags": [
+        "ecommerce",
+        "global"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "manka-tz-7a3748",
+      "url": "https://manka.tz/",
+      "title": "Manka",
+      "why": "Tanzanian brand; promising local site.",
+      "tags": [
+        "tanzania",
+        "africa"
+      ],
+      "category": "local-tanzania",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "mariestopes-or-tz-364034",
+      "url": "https://www.mariestopes.or.tz/",
+      "title": "Marie Stopes Tanzania",
+      "why": "Health nonprofit; warm, accessible local site.",
+      "tags": [
+        "tanzania",
+        "nonprofit",
+        "africa"
+      ],
+      "category": "local-tanzania",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "meetkai-com-d7f571",
+      "url": "https://meetkai.com/",
+      "title": "MeetKai",
+      "why": "Conversational AI; friendly product tour.",
+      "tags": [
+        "ai",
+        "saas"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "mentalmodels-co-48ccf0",
+      "url": "https://mentalmodels.co/",
+      "title": "Mental Models",
+      "why": "Mental models reference; clear thinking tool.",
+      "tags": [
+        "reference",
+        "reading"
+      ],
+      "category": "reading",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "mercury-com-48b66f",
+      "url": "https://mercury.com/",
+      "title": "Mercury",
+      "why": "Startup banking; the calm, precise fintech look.",
+      "tags": [
+        "fintech",
+        "saas",
+        "minimal"
+      ],
+      "category": "fintech",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "methodfi-com-42d868",
+      "url": "https://methodfi.com/",
+      "title": "Method",
+      "why": "Debt repayment API; clean modern fintech pitch.",
+      "tags": [
+        "fintech",
+        "saas",
+        "dev"
+      ],
+      "category": "fintech",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "micron-com-e1b7fa",
+      "url": "https://www.micron.com/",
+      "title": "Micron",
+      "why": "Memory chip maker; precise engineering corporate site.",
+      "tags": [
+        "hardware",
+        "global"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "mdx-ac-uk-a58d48",
+      "url": "https://www.mdx.ac.uk/",
+      "title": "Middlesex University",
+      "why": "London university; solid course marketing.",
+      "tags": [
+        "education",
+        "global"
+      ],
+      "category": "education",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "mindcloud-co-3d2516",
+      "url": "https://mindcloud.co/",
+      "title": "MindCloud",
+      "why": "Integration platform; tidy B2B pitch.",
+      "tags": [
+        "saas",
+        "tool",
+        "dev"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "minimax-io-bbc6af",
+      "url": "https://www.minimax.io/",
+      "title": "MiniMax",
+      "why": "Chinese AI lab; slick global product pages.",
+      "tags": [
+        "ai",
+        "saas",
+        "global"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "mirko-in-ua-31b80e",
+      "url": "https://mirko.in.ua/",
+      "title": "mirko.in.ua",
+      "why": "Personal dev page; small and direct.",
+      "tags": [
+        "minimal",
+        "dev"
+      ],
+      "category": "portfolios-creative",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "miro-com-c533f6",
+      "url": "https://miro.com/",
+      "title": "Miro",
+      "why": "Collaboration canvas; friendly colorful SaaS marketing.",
+      "tags": [
+        "saas",
+        "tool",
+        "colorful",
+        "playful"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "morganwallen-com-home-8ddb9e",
+      "url": "https://morganwallen.com/home/",
+      "title": "Morgan Wallen",
+      "why": "Artist site; bold tour and merch push.",
+      "tags": [
+        "editorial",
+        "global"
+      ],
+      "category": "portfolios-creative",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "mx-com-54121c",
+      "url": "https://www.mx.com/",
+      "title": "MX",
+      "why": "Financial data platform; quiet enterprise polish.",
+      "tags": [
+        "fintech",
+        "saas",
+        "dev"
+      ],
+      "category": "fintech",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "neal-fun-f59bf4",
+      "url": "https://neal.fun/",
+      "title": "Neal.fun",
+      "why": "Web toys done right; endless playful experiments.",
+      "tags": [
+        "playful",
+        "dev",
+        "colorful"
+      ],
+      "category": "portfolios-creative",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "nelahealthcare-com-2fd3cb",
+      "url": "https://nelahealthcare.com/",
+      "title": "Nela Healthcare",
+      "why": "unclassified - revisit.",
+      "tags": [
+        "reference"
+      ],
+      "category": "reading",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "netpoa-com-ad874b",
+      "url": "https://netpoa.com/",
+      "title": "NetPoa",
+      "why": "Dar ISP; direct packages and pricing.",
+      "tags": [
+        "tanzania",
+        "africa"
+      ],
+      "category": "local-tanzania",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "selfservice-nhif-or-tz-home-1d314c",
+      "url": "https://selfservice.nhif.or.tz/home",
+      "title": "NHIF Self Service",
+      "why": "Government self-service portal; practical forms.",
+      "tags": [
+        "tanzania",
+        "gov",
+        "africa"
+      ],
+      "category": "local-tanzania",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "nilipe-co-tz-356998",
+      "url": "https://nilipe.co.tz/",
+      "title": "Nilipe",
+      "why": "Swahili-named payments play; watch this space.",
+      "tags": [
+        "tanzania",
+        "africa",
+        "fintech"
+      ],
+      "category": "local-tanzania",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "nixos-org-c5dad3",
+      "url": "https://nixos.org/",
+      "title": "NixOS",
+      "why": "Reproducible OS; docs-driven, principled site.",
+      "tags": [
+        "oss",
+        "dev",
+        "reference",
+        "minimal"
+      ],
+      "category": "resources",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "nmbbank-co-tz-d5323c",
+      "url": "https://www.nmbbank.co.tz/",
+      "title": "NMB Bank",
+      "why": "Tanzania's bank; practical everyday banking UI.",
+      "tags": [
+        "fintech",
+        "tanzania",
+        "africa"
+      ],
+      "category": "fintech",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "nourishcoldpressed-com-220074",
+      "url": "https://nourishcoldpressed.com/",
+      "title": "Nourish Cold Pressed",
+      "why": "Cold-pressed juice; clean wellness branding.",
+      "tags": [
+        "food",
+        "minimal"
+      ],
+      "category": "food-beverage",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "nvchad-com-fd964b",
+      "url": "https://nvchad.com/",
+      "title": "NvChad",
+      "why": "Neovim config; fast, beautiful terminal setup.",
+      "tags": [
+        "dev",
+        "oss",
+        "minimal",
+        "tool",
+        "dark"
+      ],
+      "category": "resources",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "nekterjuicebar-com-37d09d",
+      "url": "https://www.nekterjuicebar.com/",
+      "title": "Nékter Juice Bar",
+      "why": "Juice bar chain; fresh, colorful franchise marketing.",
+      "tags": [
+        "food",
+        "colorful",
+        "playful"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "odoo-com-8dadd6",
+      "url": "https://www.odoo.com/",
+      "title": "Odoo",
+      "why": "Open ERP suite; clean modular product pages.",
+      "tags": [
+        "saas",
+        "oss",
+        "tool"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "onorca-dev-267b72",
+      "url": "https://www.onorca.dev/",
+      "title": "OnOrca",
+      "why": "Agent orchestration workspace; promising dev tool.",
+      "tags": [
+        "dev",
+        "ai",
+        "tool"
+      ],
+      "category": "resources",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "opensourcepledge-com-ea4b56",
+      "url": "https://opensourcepledge.com/",
+      "title": "Open Source Pledge",
+      "why": "Funding pledge for OSS; simple, principled page.",
+      "tags": [
+        "oss",
+        "reference",
+        "minimal"
+      ],
+      "category": "resources",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "openai-com-codex-a4a957",
+      "url": "https://openai.com/codex/",
+      "title": "OpenAI Codex",
+      "why": "OpenAI's coding agent; big-lab product polish.",
+      "tags": [
+        "ai",
+        "dev",
+        "saas"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "opencode-ai-22157c",
+      "url": "https://opencode.ai/",
+      "title": "OpenCode",
+      "why": "Open coding agent; the terminal AI workhorse.",
+      "tags": [
+        "ai",
+        "dev",
+        "oss",
+        "tool"
+      ],
+      "category": "resources",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "palantir-com-4ff322",
+      "url": "https://www.palantir.com",
+      "title": "Palantir",
+      "why": "Dark industrial data platform; the defence aesthetic to beat.",
+      "tags": [
+        "defence",
+        "dark",
+        "ai",
+        "saas"
+      ],
+      "category": "corporate-defence",
+      "added": "2026-11-12",
+      "favorite": true
+    },
+    {
+      "id": "drinkpedals-com-b7bb7d",
+      "url": "https://drinkpedals.com/",
+      "title": "Pedals",
+      "why": "Non-dairy milk; bright fun packaging site.",
+      "tags": [
+        "food",
+        "playful",
+        "colorful"
+      ],
+      "category": "food-beverage",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "pitech-co-tz-81a849",
+      "url": "https://pitech.co.tz/",
+      "title": "PI Tech",
+      "why": "Dar-based IT firm; no-frills services layout.",
+      "tags": [
+        "tanzania",
+        "dev",
+        "africa"
+      ],
+      "category": "local-tanzania",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "picocss-com-88dd2a",
+      "url": "https://picocss.com/",
+      "title": "Pico CSS",
+      "why": "Classless CSS framework; minimalism as a feature.",
+      "tags": [
+        "dev",
+        "oss",
+        "minimal",
+        "tool"
+      ],
+      "category": "resources",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "pinetools-com-invert-image-colors-7332a3",
+      "url": "https://pinetools.com/invert-image-colors",
+      "title": "PineTools: Invert Colors",
+      "why": "Tiny online utilities; utilitarian tool pages.",
+      "tags": [
+        "tool",
+        "reference"
+      ],
+      "category": "resources",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "pingo-ai-fa9f8f",
+      "url": "https://pingo.ai/",
+      "title": "Pingo AI",
+      "why": "AI product; clean, modern pitch page.",
+      "tags": [
+        "ai",
+        "saas"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "pinnacleconsultingroup-co-ke-bb7439",
+      "url": "https://pinnacleconsultingroup.co.ke/",
+      "title": "Pinnacle Consulting Group",
+      "why": "Kenyan consultancy; straightforward corporate identity.",
+      "tags": [
+        "kenya",
+        "africa",
+        "agency"
+      ],
+      "category": "portfolios-creative",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "plaid-com-en-gb-239872",
+      "url": "https://plaid.com/en-gb/",
+      "title": "Plaid",
+      "why": "Bank API standard; developer-first finance design.",
+      "tags": [
+        "fintech",
+        "saas",
+        "dev"
+      ],
+      "category": "fintech",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "planetscale-com-11eae4",
+      "url": "https://planetscale.com/",
+      "title": "PlanetScale",
+      "why": "Serverless MySQL; crisp developer infra brand.",
+      "tags": [
+        "saas",
+        "dev",
+        "cloud"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "platinumcredit-co-tz-d0a19c",
+      "url": "https://platinumcredit.co.tz/",
+      "title": "Platinum Credit",
+      "why": "East African microloans; direct service pages.",
+      "tags": [
+        "fintech",
+        "tanzania",
+        "africa"
+      ],
+      "category": "local-tanzania",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "pmbet-co-tz-sw-home-97b3d6",
+      "url": "https://pmbet.co.tz/sw/home",
+      "title": "PMBet",
+      "why": "Swahili betting portal; quick local flows.",
+      "tags": [
+        "tanzania",
+        "africa",
+        "playful"
+      ],
+      "category": "local-tanzania",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "ponteminnovations-ca-a2b1c5",
+      "url": "https://www.ponteminnovations.ca/",
+      "title": "Pontem Innovations",
+      "why": "unclassified - revisit.",
+      "tags": [
+        "reference"
+      ],
+      "category": "reading",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "poolside-ai-3a0231",
+      "url": "https://poolside.ai",
+      "title": "Poolside",
+      "why": "AI code models; sleek dark landing.",
+      "tags": [
+        "ai",
+        "dark",
+        "saas"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "porkbun-com-ff6515",
+      "url": "https://porkbun.com/",
+      "title": "Porkbun",
+      "why": "Domain registrar with a playful, distinct brand.",
+      "tags": [
+        "tool",
+        "playful",
+        "dev"
+      ],
+      "category": "resources",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "racing-porsche-com-63d3f9",
+      "url": "https://racing.porsche.com/?locale=en",
+      "title": "Porsche Racing",
+      "why": "Motorsport storytelling; cinematic scroll-driven pages.",
+      "tags": [
+        "cinematic",
+        "motion",
+        "scroll-driven",
+        "editorial",
+        "dark"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-12",
+      "favorite": true
+    },
+    {
+      "id": "positivelygrownllc-com-a70075",
+      "url": "https://www.positivelygrownllc.com/",
+      "title": "Positively Grown",
+      "why": "Small grower; simple, sincere farm page.",
+      "tags": [
+        "farm",
+        "food",
+        "minimal"
+      ],
+      "category": "agriculture-farms",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "powerbiconsultingservices-com-2f1ac9",
+      "url": "https://powerbiconsultingservices.com/",
+      "title": "Power BI Consulting Services",
+      "why": "BI consultancy; niche services, dashboards focus.",
+      "tags": [
+        "saas",
+        "agency",
+        "tool"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "powercomputers-co-tz-30999a",
+      "url": "https://powercomputers.co.tz/",
+      "title": "Power Computers",
+      "why": "Local tech retailer; dense product catalogue.",
+      "tags": [
+        "tanzania",
+        "hardware",
+        "ecommerce",
+        "africa"
+      ],
+      "category": "local-tanzania",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "primefold-ai-418f3e",
+      "url": "https://primefold.ai/",
+      "title": "Primefold",
+      "why": "AI tool; compact modern launch page.",
+      "tags": [
+        "ai",
+        "saas"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "protopie-io-07afab",
+      "url": "https://www.protopie.io/",
+      "title": "ProtoPie",
+      "why": "Prototyping tool; motion-first product story.",
+      "tags": [
+        "tool",
+        "motion",
+        "saas"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "purelandorganic-com-6413d0",
+      "url": "https://www.purelandorganic.com/",
+      "title": "Pure Land Organic",
+      "why": "Organic farm; earthy, straightforward offering.",
+      "tags": [
+        "farm",
+        "food"
+      ],
+      "category": "agriculture-farms",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "pygments-org-bb9ed6",
+      "url": "https://pygments.org/",
+      "title": "Pygments",
+      "why": "Syntax highlighter; workhorse of code colors.",
+      "tags": [
+        "dev",
+        "oss",
+        "reference",
+        "tool"
+      ],
+      "category": "resources",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "quasar-dev-290a59",
+      "url": "https://quasar.dev/",
+      "title": "Quasar",
+      "why": "Vue framework; thorough docs and component kit.",
+      "tags": [
+        "dev",
+        "oss",
+        "tool"
+      ],
+      "category": "resources",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "qwen-ai-home-42c801",
+      "url": "https://qwen.ai/home",
+      "title": "Qwen",
+      "why": "Alibaba's open models; research-brand landing.",
+      "tags": [
+        "ai",
+        "saas",
+        "global"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "myradish-com-b6c79e",
+      "url": "https://www.myradish.com/",
+      "title": "Radish",
+      "why": "unclassified - revisit.",
+      "tags": [
+        "reference"
+      ],
+      "category": "reading",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "realtor-ca-ec9fe8",
+      "url": "https://www.realtor.ca/",
+      "title": "Realtor.ca",
+      "why": "Canadian listings; map-driven search UX reference.",
+      "tags": [
+        "ecommerce",
+        "global"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "reenbit-com-c2c809",
+      "url": "https://reenbit.com/",
+      "title": "Reenbit",
+      "why": "Software house; modern studio landing.",
+      "tags": [
+        "agency",
+        "dev"
+      ],
+      "category": "portfolios-creative",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "reflex-dev-21d328",
+      "url": "https://reflex.dev/",
+      "title": "Reflex",
+      "why": "Pure-Python web apps; framework done cleanly.",
+      "tags": [
+        "dev",
+        "oss",
+        "tool"
+      ],
+      "category": "resources",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "relayfi-com-60098c",
+      "url": "https://relayfi.com/",
+      "title": "Relay",
+      "why": "Business banking; friendly, clear money UI.",
+      "tags": [
+        "fintech",
+        "saas",
+        "minimal"
+      ],
+      "category": "fintech",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "relayevals-com-a3ebb9",
+      "url": "https://relayevals.com/",
+      "title": "Relay Evals",
+      "why": "LLM eval tooling; pragmatic testing reference.",
+      "tags": [
+        "ai",
+        "dev",
+        "tool",
+        "reference"
+      ],
+      "category": "resources",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "restova-co-tz-1e3551",
+      "url": "https://www.restova.co.tz/",
+      "title": "Restova",
+      "why": "Tanzanian brand; promising local product.",
+      "tags": [
+        "tanzania",
+        "africa"
+      ],
+      "category": "local-tanzania",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "rezi-ai-2400c8",
+      "url": "https://www.rezi.ai/",
+      "title": "Rezi",
+      "why": "AI resume builder; sharp conversion-focused pages.",
+      "tags": [
+        "ai",
+        "tool",
+        "saas"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "robinai-com-a72fae",
+      "url": "https://robinai.com/",
+      "title": "Robin AI",
+      "why": "Legal AI copilot; confident enterprise pitch.",
+      "tags": [
+        "ai",
+        "saas"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "rocket-new-cd2417",
+      "url": "https://www.rocket.new/",
+      "title": "Rocket",
+      "why": "AI app builder; bold launch-style landing.",
+      "tags": [
+        "ai",
+        "saas",
+        "tool"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "rtx-com-3f58fb",
+      "url": "https://www.rtx.com/",
+      "title": "RTX",
+      "why": "Aerospace defence giant; clean engineering grids.",
+      "tags": [
+        "defence",
+        "gov",
+        "global"
+      ],
+      "category": "corporate-defence",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "rustify-rs-d3ba37",
+      "url": "https://rustify.rs/",
+      "title": "Rustify",
+      "why": "unclassified - revisit.",
+      "tags": [
+        "reference"
+      ],
+      "category": "reading",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "saaspo-com-0581e8",
+      "url": "https://saaspo.com",
+      "title": "SaaSpo",
+      "why": "SaaS design inspiration gallery; hand-picked selection.",
+      "tags": [
+        "reference",
+        "saas",
+        "minimal",
+        "tool"
+      ],
+      "category": "resources",
+      "added": "2026-11-12",
+      "favorite": true
+    },
+    {
+      "id": "sabertoothmarketing-co-ke-ae854a",
+      "url": "https://sabertoothmarketing.co.ke/",
+      "title": "Sabertooth Marketing",
+      "why": "Kenyan marketing agency; bold local branding.",
+      "tags": [
+        "agency",
+        "kenya",
+        "africa"
+      ],
+      "category": "portfolios-creative",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "samsara-com-fb5e2a",
+      "url": "https://www.samsara.com/",
+      "title": "Samsara",
+      "why": "Fleet IoT platform; crisp enterprise SaaS site.",
+      "tags": [
+        "saas",
+        "hardware"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "sarvam-ai-632b9d",
+      "url": "https://www.sarvam.ai/",
+      "title": "Sarvam AI",
+      "why": "India-first AI models; confident research brand.",
+      "tags": [
+        "ai",
+        "saas",
+        "global"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "scaleway-com-en-888c93",
+      "url": "https://www.scaleway.com/en/",
+      "title": "Scaleway",
+      "why": "French cloud; playful violet infra marketing.",
+      "tags": [
+        "cloud",
+        "saas",
+        "dev"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "developers-selcommobile-com-658a95",
+      "url": "https://developers.selcommobile.com/#introduction",
+      "title": "Selcom Developers",
+      "why": "Tanzanian payment API docs; local fintech in the open.",
+      "tags": [
+        "fintech",
+        "tanzania",
+        "dev",
+        "africa"
+      ],
+      "category": "fintech",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "sensiq-co-b7acea",
+      "url": "https://sensiq.co/",
+      "title": "Sensiq",
+      "why": "unclassified - revisit.",
+      "tags": [
+        "reference"
+      ],
+      "category": "reading",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "sentry-io-welcome-99ccc5",
+      "url": "https://sentry.io/welcome/",
+      "title": "Sentry",
+      "why": "Error tracking; great developer DX branding.",
+      "tags": [
+        "dev",
+        "saas",
+        "tool"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "sequoiacap-com-482c64",
+      "url": "https://sequoiacap.com/",
+      "title": "Sequoia Capital",
+      "why": "VC site with editorial calm; type-driven pages.",
+      "tags": [
+        "editorial",
+        "minimal",
+        "fintech"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "serhant-com-484c6e",
+      "url": "https://serhant.com",
+      "title": "SERHANT.",
+      "why": "Real estate as showbiz; loud cinematic listings.",
+      "tags": [
+        "editorial",
+        "motion",
+        "colorful"
+      ],
+      "category": "portfolios-creative",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "zuck30-github-io-zuck30-71bfa0",
+      "url": "https://zuck30.github.io/zuck30",
+      "title": "shadrackovsky",
+      "why": "AI/ML & Software Engineer from Tanzania, obsessed with Chinese open-source AI (DeepSeek, Qwen, etc.). Builds web applications, ML systems, RAG pipelines, and has pre-trained Swahili-GPT. Self-taught with a focus on Chinese AI tools.",
+      "tags": [
+        "ai",
+        "ml",
+        "software-engineer",
+        "portfolio",
+        "tanzania",
+        "chinese-ai",
+        "open-source"
+      ],
+      "category": "portfolios-creative",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "drive-google-com-drive-folders-14cujtwcwvavj3yaxumexby0dckzfwmxj-81e557",
+      "url": "https://drive.google.com/drive/folders/14cuJTWCwVaVJ3yaxUMExBY0dCkZFwMXj",
+      "title": "Shared Drive Folder",
+      "why": "Shared folder; contents unclassified - revisit.",
+      "tags": [
+        "reference"
+      ],
+      "category": "reading",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "sido-go-tz-c2c2fa",
+      "url": "https://www.sido.go.tz/",
+      "title": "SIDO",
+      "why": "Small-industry support; useful local programs.",
+      "tags": [
+        "tanzania",
+        "gov",
+        "africa"
+      ],
+      "category": "local-tanzania",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "siren-io-91880b",
+      "url": "https://siren.io/",
+      "title": "Siren",
+      "why": "unclassified - revisit.",
+      "tags": [
+        "reference"
+      ],
+      "category": "reading",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "sixfeetup-com-70e257",
+      "url": "https://sixfeetup.com/",
+      "title": "Six Feet Up",
+      "why": "Python dev shop; confident, colorful agency site.",
+      "tags": [
+        "agency",
+        "dev"
+      ],
+      "category": "portfolios-creative",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "skillshare-com-en-d9f78e",
+      "url": "https://www.skillshare.com/en/",
+      "title": "Skillshare",
+      "why": "Creative classes; friendly course marketplace.",
+      "tags": [
+        "education",
+        "playful",
+        "global"
+      ],
+      "category": "education",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "demo-slate-app-online-app-demo-49e6ee",
+      "url": "https://demo.slate-app.online/app/demo",
+      "title": "Slate Demo",
+      "why": "unclassified - revisit.",
+      "tags": [
+        "reference"
+      ],
+      "category": "reading",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "slint-dev-43488a",
+      "url": "https://slint.dev/",
+      "title": "Slint",
+      "why": "Rust and embedded UI toolkit; declarative and lean.",
+      "tags": [
+        "dev",
+        "oss",
+        "tool"
+      ],
+      "category": "resources",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "smile-id-69a704",
+      "url": "https://smile.id/",
+      "title": "Smile ID",
+      "why": "African identity verification; bold, confident brand.",
+      "tags": [
+        "fintech",
+        "africa",
+        "saas"
+      ],
+      "category": "fintech",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "sniffnet-app-72a879",
+      "url": "https://sniffnet.app/",
+      "title": "Sniffnet",
+      "why": "Rust network monitor; gorgeous open-source GUI.",
+      "tags": [
+        "oss",
+        "dev",
+        "tool"
+      ],
+      "category": "resources",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "soulfoodfarm-com-b5b743",
+      "url": "https://www.soulfoodfarm.com/",
+      "title": "Soul Food Farm",
+      "why": "Family farm; rustic personal storytelling.",
+      "tags": [
+        "farm",
+        "food",
+        "editorial"
+      ],
+      "category": "agriculture-farms",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "ollama-com-maternion-spark-x2-5-heretic-ab6ecf",
+      "url": "https://ollama.com/maternion/spark-x2.5-heretic",
+      "title": "Spark X2.5 Heretic",
+      "why": "Uncensored model experiment on Ollama; worth a poke.",
+      "tags": [
+        "ai",
+        "dev",
+        "oss"
+      ],
+      "category": "reading",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "sphinx-doc-org-en-master-index-html-b61022",
+      "url": "https://sphinx-doc.org/en/master/index.html",
+      "title": "Sphinx",
+      "why": "Docs generator; quietly powers half the ecosystem.",
+      "tags": [
+        "dev",
+        "oss",
+        "reference",
+        "tool"
+      ],
+      "category": "resources",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "strawberrybrowser-com-4a51e4",
+      "url": "https://strawberrybrowser.com/",
+      "title": "Strawberry Browser",
+      "why": "Indie browser; fresh take on browsing tools.",
+      "tags": [
+        "tool",
+        "dev",
+        "playful"
+      ],
+      "category": "resources",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "home-streamlinehq-com-b664a6",
+      "url": "https://home.streamlinehq.com/",
+      "title": "Streamline",
+      "why": "Icon and illustration sets; fast design resources.",
+      "tags": [
+        "tool",
+        "reference",
+        "dev"
+      ],
+      "category": "resources",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "stripe-com-06a231",
+      "url": "https://stripe.com/",
+      "title": "Stripe",
+      "why": "The reference for developer-first finance design.",
+      "tags": [
+        "fintech",
+        "saas",
+        "dev",
+        "minimal"
+      ],
+      "category": "fintech",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "stripe-com-financial-connections-228bfe",
+      "url": "https://stripe.com/financial-connections",
+      "title": "Stripe Financial Connections",
+      "why": "Bank-linking product; great feature page anatomy.",
+      "tags": [
+        "fintech",
+        "saas",
+        "dev"
+      ],
+      "category": "fintech",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "supportyourapp-com-fdef26",
+      "url": "https://supportyourapp.com/",
+      "title": "SupportYourApp",
+      "why": "Support-as-a-service; bold, loud agency branding.",
+      "tags": [
+        "saas",
+        "agency"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "t3-codes-ed16fb",
+      "url": "https://t3.codes/",
+      "title": "T3 Code",
+      "why": "Open AI code editor; terminal-first tooling.",
+      "tags": [
+        "ai",
+        "dev",
+        "tool"
+      ],
+      "category": "resources",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "tailadmin-com-6efe93",
+      "url": "https://tailadmin.com/",
+      "title": "TailAdmin",
+      "why": "Free Tailwind dashboard templates; handy starting kit.",
+      "tags": [
+        "template",
+        "saas",
+        "tool",
+        "dev"
+      ],
+      "category": "resources",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "tanzajob-com-0868b5",
+      "url": "https://www.tanzajob.com/",
+      "title": "TanzaJob",
+      "why": "Local job board; functional listing UX.",
+      "tags": [
+        "tanzania",
+        "africa",
+        "tool"
+      ],
+      "category": "local-tanzania",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "tbs-go-tz-4cc652",
+      "url": "https://www.tbs.go.tz/",
+      "title": "Tanzania Bureau of Standards",
+      "why": "Standards bureau; institutional and formal.",
+      "tags": [
+        "tanzania",
+        "gov",
+        "africa"
+      ],
+      "category": "local-tanzania",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "tausi-tamisemi-go-tz-b05aac",
+      "url": "https://tausi.tamisemi.go.tz",
+      "title": "Tausi",
+      "why": "Government jobs portal; dense but functional.",
+      "tags": [
+        "tanzania",
+        "gov",
+        "africa"
+      ],
+      "category": "local-tanzania",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "technobraingroup-com-8020b7",
+      "url": "https://www.technobraingroup.com/",
+      "title": "Technobrain Group",
+      "why": "unclassified - revisit.",
+      "tags": [
+        "reference"
+      ],
+      "category": "reading",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "teguar-com-763b1f",
+      "url": "https://teguar.com/",
+      "title": "Teguar",
+      "why": "Industrial computers; spec-driven hardware catalogue.",
+      "tags": [
+        "hardware",
+        "global"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "tekatekistudios-com-739cec",
+      "url": "https://www.tekatekistudios.com/",
+      "title": "Tekateki Studios",
+      "why": "unclassified - revisit.",
+      "tags": [
+        "reference"
+      ],
+      "category": "reading",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "teller-io-def666",
+      "url": "https://teller.io/",
+      "title": "Teller",
+      "why": "Bank API startup; sparse, precise developer story.",
+      "tags": [
+        "fintech",
+        "dev",
+        "minimal"
+      ],
+      "category": "fintech",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "thedroptimes-com-521f6c",
+      "url": "https://www.thedroptimes.com/",
+      "title": "The Drop Times",
+      "why": "Web and dev news outlet; daily industry pulse.",
+      "tags": [
+        "editorial",
+        "dev"
+      ],
+      "category": "reading",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "thelittlesicilian-net-e9f9a8",
+      "url": "https://thelittlesicilian.net/",
+      "title": "The Little Sicilian",
+      "why": "Family pizzeria; warm, homely menu site.",
+      "tags": [
+        "food",
+        "playful"
+      ],
+      "category": "food-beverage",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "theodinproject-com-4acf9e",
+      "url": "https://www.theodinproject.com/",
+      "title": "The Odin Project",
+      "why": "Free full-stack curriculum; the gold standard path.",
+      "tags": [
+        "education",
+        "dev",
+        "oss"
+      ],
+      "category": "education",
+      "added": "2026-11-12",
+      "favorite": true
+    },
+    {
+      "id": "doc-rust-lang-org-book-e24b22",
+      "url": "https://doc.rust-lang.org/book/",
+      "title": "The Rust Book",
+      "why": "The canonical free Rust text.",
+      "tags": [
+        "dev",
+        "oss",
+        "education",
+        "reference"
+      ],
+      "category": "education",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "thewebkitchen-co-uk-9f2f9c",
+      "url": "https://www.thewebkitchen.co.uk/",
+      "title": "The Web Kitchen",
+      "why": "UK studio; restrained, typographic agency site.",
+      "tags": [
+        "agency",
+        "minimal",
+        "editorial"
+      ],
+      "category": "portfolios-creative",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "weblab-t-u-tokyo-ac-jp-en-a419d0",
+      "url": "https://weblab.t.u-tokyo.ac.jp/en/",
+      "title": "Todai WebLab",
+      "why": "Tokyo web lab; academic but sharp portfolio.",
+      "tags": [
+        "education",
+        "dev"
+      ],
+      "category": "education",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "toolboxcreative-com-302d66",
+      "url": "https://toolboxcreative.com/",
+      "title": "Toolbox Creative",
+      "why": "Creative agency; bold work showcase.",
+      "tags": [
+        "agency",
+        "colorful"
+      ],
+      "category": "portfolios-creative",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "toonbee-ai-1cf1c2",
+      "url": "https://toonbee.ai/",
+      "title": "Toonbee",
+      "why": "AI cartoon maker; playful toy-like landing.",
+      "tags": [
+        "ai",
+        "playful",
+        "saas"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "traccar-org-7ae22c",
+      "url": "https://www.traccar.org/",
+      "title": "Traccar",
+      "why": "Open GPS tracking platform; honest docs-first site.",
+      "tags": [
+        "oss",
+        "tool",
+        "reference",
+        "dev"
+      ],
+      "category": "resources",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "trappers-co-za-551d19",
+      "url": "https://www.trappers.co.za/",
+      "title": "Trappers",
+      "why": "South African outdoor retailer; rugged catalogue pages.",
+      "tags": [
+        "ecommerce",
+        "africa"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "truelayer-com-2ae1bc",
+      "url": "https://truelayer.com/",
+      "title": "TrueLayer",
+      "why": "Open banking APIs; bold, confident fintech brand.",
+      "tags": [
+        "fintech",
+        "saas",
+        "dev"
+      ],
+      "category": "fintech",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "tvmaze-com-e5fe4f",
+      "url": "https://www.tvmaze.com/",
+      "title": "TVmaze",
+      "why": "TV database and API; no-nonsense data reference.",
+      "tags": [
+        "reference",
+        "tool",
+        "global"
+      ],
+      "category": "resources",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "ubereats-com-6da8a8",
+      "url": "https://www.ubereats.com/",
+      "title": "Uber Eats",
+      "why": "Delivery giant; appetite-first commerce patterns.",
+      "tags": [
+        "food",
+        "ecommerce",
+        "colorful",
+        "global"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "unkey-com-8e0dad",
+      "url": "https://www.unkey.com/",
+      "title": "Unkey",
+      "why": "API infra; dark, fast, developer-credible.",
+      "tags": [
+        "dev",
+        "oss",
+        "tool",
+        "dark"
+      ],
+      "category": "resources",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "figma-com-design-zucrg2w3959zw2lwhojhge-untitled-684373",
+      "url": "https://www.figma.com/design/zuCrG2w3959zW2lWhojHge/Untitled?node-id=0-1",
+      "title": "Untitled Figma File",
+      "why": "Own Figma canvas; working reference file.",
+      "tags": [
+        "tool",
+        "reference"
+      ],
+      "category": "reading",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "untitledui-com-react-components-66faf9",
+      "url": "https://www.untitledui.com/react/components",
+      "title": "Untitled UI",
+      "why": "Best-in-class UI kit reference; every pattern solved.",
+      "tags": [
+        "template",
+        "reference",
+        "minimal",
+        "saas"
+      ],
+      "category": "resources",
+      "added": "2026-11-12",
+      "favorite": true
+    },
+    {
+      "id": "utel-co-tz-8ef13e",
+      "url": "https://utel.co.tz/",
+      "title": "UTEL",
+      "why": "Tanzanian ISP; straightforward telecom services.",
+      "tags": [
+        "tanzania",
+        "africa"
+      ],
+      "category": "local-tanzania",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "valoris-ro-3bee58",
+      "url": "https://www.valoris.ro/",
+      "title": "Valoris",
+      "why": "Romanian BPO; clean corporate services presence.",
+      "tags": [
+        "agency",
+        "global"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "ved-net-com-en-68436d",
+      "url": "https://www.ved-net.com/en/",
+      "title": "Ved-Net",
+      "why": "unclassified - revisit.",
+      "tags": [
+        "reference"
+      ],
+      "category": "reading",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "vftz-co-tz-69039b",
+      "url": "https://www.vftz.co.tz/",
+      "title": "VF Tanzania",
+      "why": "Tanzanian outfit; unclassified - revisit.",
+      "tags": [
+        "tanzania",
+        "reference"
+      ],
+      "category": "local-tanzania",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "vidi-corp-com-908761",
+      "url": "https://vidi-corp.com/",
+      "title": "VIDI Corp",
+      "why": "unclassified - revisit.",
+      "tags": [
+        "reference"
+      ],
+      "category": "reading",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "virtual-sales-com-f0c003",
+      "url": "https://www.virtual-sales.com/",
+      "title": "Virtual Sales",
+      "why": "Virtual sales outsourcing; legacy B2B presence.",
+      "tags": [
+        "saas",
+        "agency"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "voiceflow-com-91f787",
+      "url": "https://www.voiceflow.com/",
+      "title": "Voiceflow",
+      "why": "Conversational agent builder; clean chat-first UX.",
+      "tags": [
+        "ai",
+        "saas",
+        "tool"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "walmart-com-c8869e",
+      "url": "https://www.walmart.com/",
+      "title": "Walmart",
+      "why": "Commerce at scale; checkout and listing patterns.",
+      "tags": [
+        "ecommerce",
+        "global"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "wojsko-polskie-pl-wat-en-a33be7",
+      "url": "https://www.wojsko-polskie.pl/wat/en/",
+      "title": "WAT English",
+      "why": "Polish military tech academy; institutional English page.",
+      "tags": [
+        "education",
+        "gov",
+        "defence"
+      ],
+      "category": "education",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "thewebkitchen-co-uk-web-design-wavemaker-85bdcb",
+      "url": "https://www.thewebkitchen.co.uk/web-design/wavemaker/",
+      "title": "Wavemaker by The Web Kitchen",
+      "why": "Case study; nice scroll-driven work.",
+      "tags": [
+        "agency",
+        "motion",
+        "scroll-driven",
+        "editorial"
+      ],
+      "category": "portfolios-creative",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "wazohost-co-tz-fe80e2",
+      "url": "https://wazohost.co.tz/",
+      "title": "Wazo Host",
+      "why": "Tanzanian hosting; no-frills local infrastructure.",
+      "tags": [
+        "tanzania",
+        "dev",
+        "africa"
+      ],
+      "category": "local-tanzania",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "wazoefu-com-3cf251",
+      "url": "https://www.wazoefu.com/",
+      "title": "Wazoefu",
+      "why": "Tanzanian business; worth a closer look.",
+      "tags": [
+        "tanzania",
+        "africa"
+      ],
+      "category": "local-tanzania",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "webflow-com-42eb21",
+      "url": "https://webflow.com/",
+      "title": "Webflow",
+      "why": "No-code builder; the marketing bar for SaaS sites.",
+      "tags": [
+        "saas",
+        "tool",
+        "dev",
+        "motion"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "westpoint-edu-2b3739",
+      "url": "https://www.westpoint.edu/",
+      "title": "West Point",
+      "why": "US Military Academy; disciplined institutional design.",
+      "tags": [
+        "education",
+        "gov",
+        "defence"
+      ],
+      "category": "education",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "winterspringcsa-com-a2cd9b",
+      "url": "https://www.winterspringcsa.com/",
+      "title": "Winter Spring CSA",
+      "why": "CSA farm; honest seasonal simplicity.",
+      "tags": [
+        "farm",
+        "food",
+        "minimal"
+      ],
+      "category": "agriculture-farms",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "csacoalition-org-farms-winterspring-farm-885e5c",
+      "url": "https://www.csacoalition.org/farms/winterspring-farm",
+      "title": "Winter Spring Farm on CSA Coalition",
+      "why": "Farm directory listing; how CSAs get discovered.",
+      "tags": [
+        "farm",
+        "reference"
+      ],
+      "category": "agriculture-farms",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "woodstocksanctuary-org-c2dc0c",
+      "url": "https://woodstocksanctuary.org/",
+      "title": "Woodstock Farm Sanctuary",
+      "why": "Farm sanctuary; compassionate, story-led design.",
+      "tags": [
+        "farm",
+        "nonprofit",
+        "editorial"
+      ],
+      "category": "agriculture-farms",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "worldlabs-ai-47a5a3",
+      "url": "https://www.worldlabs.ai/",
+      "title": "World Labs",
+      "why": "Spatial AI lab; research-forward landing.",
+      "tags": [
+        "ai",
+        "saas",
+        "global"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "worldlabs-ai-blog-atlas-e6922e",
+      "url": "https://www.worldlabs.ai/blog/atlas",
+      "title": "World Labs: Atlas",
+      "why": "Spatial AI writeup; worth a slow read.",
+      "tags": [
+        "ai",
+        "reading"
+      ],
+      "category": "reading",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "yahoo-co-jp-6d2dc7",
+      "url": "https://www.yahoo.co.jp/",
+      "title": "Yahoo! JAPAN",
+      "why": "Japanese portal; dense info hierarchy worth studying.",
+      "tags": [
+        "global",
+        "colorful"
+      ],
+      "category": "resources",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "yango-com-d802f1",
+      "url": "https://yango.com/",
+      "title": "Yango",
+      "why": "Ride and delivery superapp; bold global brand pages.",
+      "tags": [
+        "global",
+        "playful"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "yodlee-com-12b94b",
+      "url": "https://www.yodlee.com/",
+      "title": "Yodlee",
+      "why": "OG data aggregation; enterprise finance veteran.",
+      "tags": [
+        "fintech",
+        "saas",
+        "global"
+      ],
+      "category": "fintech",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "morluto-bearblog-dev-you-could-have-trained-the-kimi-k1-5-9ab8ba",
+      "url": "https://morluto.bearblog.dev/you-could-have-trained-the-kimi-k1-5/",
+      "title": "You Could Have Trained the Kimi K1.5",
+      "why": "Essay on training Kimi; worth the read.",
+      "tags": [
+        "ai",
+        "reading"
+      ],
+      "category": "reading",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "youthemployment-org-uk-80c96e",
+      "url": "https://www.youthemployment.org.uk/",
+      "title": "Youth Employment UK",
+      "why": "Youth careers nonprofit; friendly, clear guidance.",
+      "tags": [
+        "nonprofit",
+        "education"
+      ],
+      "category": "education",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "zcode-z-ai-en-174b21",
+      "url": "https://zcode.z.ai/en",
+      "title": "Z Code",
+      "why": "Z.ai coding product; GLM-powered IDE play.",
+      "tags": [
+        "ai",
+        "dev",
+        "saas"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "zod-dev-37e603",
+      "url": "https://zod.dev/",
+      "title": "Zod",
+      "why": "TypeScript schema validation; tiny, essential, beloved.",
+      "tags": [
+        "dev",
+        "oss",
+        "tool",
+        "minimal"
+      ],
+      "category": "resources",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "zoho-com-b5efd2",
+      "url": "https://www.zoho.com/",
+      "title": "Zoho",
+      "why": "App suite empire; sprawling but consistent branding.",
+      "tags": [
+        "saas",
+        "tool",
+        "global"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-12",
+      "favorite": false
+    },
+    {
+      "id": "zoominfo-com-90cfe7",
+      "url": "https://zoominfo.com/",
+      "title": "ZoomInfo",
+      "why": "B2B data platform; assertive enterprise sales site.",
+      "tags": [
+        "saas",
+        "tool",
+        "global"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-12",
+      "favorite": false
+    }
+  ]
+}

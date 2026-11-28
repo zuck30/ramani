@@ -5,6 +5,10 @@ on:
     branches: [main]
     paths:
       - data/links.json
+      - data/links.schema.json
+      - tags.md
+      - scripts/**
+      - _config.yml
   workflow_dispatch:
 
 permissions:
@@ -20,16 +24,24 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 20
-      - name: Generate README
-        run: node scripts/build-readme.js
-      - name: Commit README if changed
+      - name: Validate data
+        run: node scripts/validate.js
+      - name: Check search and mcp
+        run: |
+          node scripts/test-search.js
+          node scripts/test-mcp.js
+      - name: Generate README and API
+        run: |
+          node scripts/build-api.js
+          node scripts/build-readme.js
+      - name: Commit generated files if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md
+          git add README.md llms.txt llms-full.txt api
           if git diff --cached --quiet; then
-            echo "README.md unchanged; nothing to commit."
+            echo "generated files unchanged; nothing to commit."
           else
-            git commit -m "chore: regenerate README from links.json"
+            git commit -m "chore: regenerate readme and api from links.json"
             git push
           fi

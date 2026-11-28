@@ -33,7 +33,7 @@ see [coding style](CODINGSTYLE.md) for the design language and code conventions.
 
 # getting started
 
-ramani is a static [jekyll](https://jekyllrb.com/) site backed by a single json data file. there is no database, no api and no client-side framework: the browser only loads html, one stylesheet and a few small vanilla-js scripts for search, filtering and the command palette.
+ramani is a static [jekyll](https://jekyllrb.com/) site backed by a single json data file. there is no database and no application server: the browser only loads html, one stylesheet and a few small vanilla-js scripts for search, filtering and the command palette. the same data is published as static json and plain text for agents.
 
 # why jekyll and ruby?
 
@@ -45,7 +45,7 @@ ramani is a static [jekyll](https://jekyllrb.com/) site backed by a single json 
 # requirements
 
 - ruby 3.0+ and bundler (`gem install bundler`). ruby 4 works through the included compatibility shim.
-- node.js 20+, only needed to regenerate this readme.
+- node.js 20+ for the cli, mcp server, validation and generation. there are no npm dependencies.
 
 # run it locally
 
@@ -85,15 +85,45 @@ python3 -m http.server 4000 --directory _site
 }
 ```
 
-2. regenerate the link tables in this readme:
+2. validate the data and regenerate the readme and static api:
 
 ```bash
+node scripts/validate.js
+node scripts/build-api.js
 node scripts/build-readme.js
 ```
 
-3. commit both files and push to `main`. github actions builds and deploys the site automatically.
+3. commit the data and every regenerated file, then push to `main`. github actions builds and deploys the site automatically.
 
 for a one-off suggestion, the [submit a link form](https://github.com/zuck30/ramani/issues/new?template=submit-a-link.yml) is enough.
+
+# for agents
+
+the map is also a machine-readable dataset. every surface is static, versioned in git and free of auth:
+
+- [llms.txt](https://zuck30.github.io/ramani/llms.txt): a short index for language models, with the data pointers, favourites and vocabulary.
+- [llms-full.txt](https://zuck30.github.io/ramani/llms-full.txt): every link with its note, tags and date.
+- [api/links.json](https://zuck30.github.io/ramani/api/links.json): the full dataset as json, newest first, with a stable id per link.
+- [api/tags.json](https://zuck30.github.io/ramani/api/tags.json) and [api/categories.json](https://zuck30.github.io/ramani/api/categories.json): counts and vocabulary.
+- [api/search-index.json](https://zuck30.github.io/ramani/api/search-index.json): compact arrays for local search.
+- [api/feed.json](https://zuck30.github.io/ramani/api/feed.json): the 30 newest links as json feed.
+- [data/links.schema.json](data/links.schema.json): the json schema for the source data.
+
+coding agents should start with [AGENTS.md](AGENTS.md), which lists the commands and invariants. run `node scripts/validate.js` before committing.
+
+# cli and mcp
+
+the repo ships a dependency-free cli and a local stdio mcp server. both read `data/links.json` directly.
+
+```bash
+node bin/ramani search "fintech dashboard" --limit 5
+node bin/ramani random --tag minimal
+node bin/ramani brief "onboarding for farmers"
+node bin/ramani add https://example.com
+node mcp/server.js
+```
+
+`add` is a dry run by default. add `--write` to append the entry and regenerate the api and readme. `mcp/server.js` exposes search, get, similar, random, brief, stats, validation and add to any mcp client. see [mcp](mcp/README.md) for the config.
 
 # project layout
 
@@ -105,6 +135,10 @@ for a one-off suggestion, the [submit a link form](https://github.com/zuck30/ram
   </thead>
   <tbody>
     <tr><td><code>data/links.json</code></td><td>source of truth for every site, tag and note.</td></tr>
+    <tr><td><code>data/links.schema.json</code></td><td>json schema for the source data.</td></tr>
+    <tr><td><code>api/</code></td><td>generated read-only json for agents and other programs.</td></tr>
+    <tr><td><code>llms.txt</code></td><td>generated short index for language models; <code>llms-full.txt</code> has every link.</td></tr>
+    <tr><td><code>AGENTS.md</code></td><td>the contract and commands for coding agents.</td></tr>
     <tr><td><code>index.html</code></td><td>home page: hero, search, tag filters, command palette and the link grid.</td></tr>
     <tr><td><code>tags.md</code></td><td>controlled tag vocabulary and live counts.</td></tr>
     <tr><td><code>_layouts/</code></td><td>jekyll layout (head, theme boot, page frame).</td></tr>
@@ -117,12 +151,21 @@ for a one-off suggestion, the [submit a link form](https://github.com/zuck30/ram
     <tr><td><code>assets/js/palette.js</code></td><td>the command palette behind `⌘K` and `ctrl K`.</td></tr>
     <tr><td><code>assets/js/scroll-jump.js</code></td><td>the jump-to-top and jump-to-footer buttons.</td></tr>
     <tr><td><code>feed.xml</code></td><td>atom feed of the 30 newest links.</td></tr>
+    <tr><td><code>bin/ramani</code></td><td>dependency-free cli for search, random, brief and add.</td></tr>
+    <tr><td><code>mcp/server.js</code></td><td>local stdio mcp server; config in <code>mcp/README.md</code>.</td></tr>
+    <tr><td><code>scripts/lib/search.js</code></td><td>shared ranking and filters.</td></tr>
+    <tr><td><code>scripts/lib/add.js</code></td><td>url capture and candidate entries.</td></tr>
+    <tr><td><code>scripts/test-search.js</code></td><td>search and filter checks.</td></tr>
+    <tr><td><code>scripts/test-mcp.js</code></td><td>mcp handshake, tools and resource checks.</td></tr>
     <tr><td><code>privacy.md</code></td><td>plain-language note on analytics and the chat.</td></tr>
     <tr><td><code>.github/</code></td><td>build workflows and the submit a link issue form.</td></tr>
     <tr><td><a href="supabase/README.md">supabase</a></td><td>the edge function that answers the chat panel.</td></tr>
     <tr><td><code>supabase/sql/rate-limit.sql</code></td><td>the shared rate limit table and function.</td></tr>
     <tr><td><a href="CODINGSTYLE.md">coding style</a></td><td>design language and code conventions.</td></tr>
+    <tr><td><code>scripts/validate.js</code></td><td>checks fields, tags, duplicates and dates against the contract.</td></tr>
     <tr><td><code>scripts/build-readme.js</code></td><td>rebuilds this readme from the json data.</td></tr>
+    <tr><td><code>scripts/build-api.js</code></td><td>writes the static json api and the llms.txt files.</td></tr>
+    <tr><td><code>scripts/lib/</code></td><td>shared taxonomy, site config and data helpers.</td></tr>
     <tr><td><code>scripts/env.js</code></td><td>turns the gitignored .env into a local jekyll override.</td></tr>
     <tr><td><code>.env.example</code></td><td>the shape of .env, without the values.</td></tr>
     <tr><td><code>scripts/ruby4-compat.rb</code></td><td>local shim for jekyll 3.9 on ruby 4.</td></tr>
@@ -260,7 +303,7 @@ beautifully made with love by [shadrackovsky](https://github.com/zuck30).
 | [mindmarket](https://mindmarket.com/) | global qualitative research agency; one-partner positioning and clean sector navigation. | `agency` `global` |
 | [moma](https://www.moma.org/) | museum of modern art; exhibition-led editorial layout. | `editorial` `global` |
 | [nékter juice bar](https://www.nekterjuicebar.com/) | juice bar chain; fresh, colorful franchise marketing. | `food` `colorful` `playful` |
-| [netflix](http://netflix.com/tz/) | streaming landing page; poster-led rows and a dark canvas. | `media` `cinematic` `dark` |
+| [netflix](https://www.netflix.com/tz/) | streaming landing page; poster-led rows and a dark canvas. | `media` `cinematic` `dark` |
 | [outlier](https://outlier.ai/) | expert marketplace from scale ai; humans writing and grading the prompts that train models. | `ai` `saas` `global` |
 | [palmeiras](https://palmeiras.com.br/) | brazilian football club; bold editorial matchday storytelling. | `sports` `global` `media` `editorial` |
 | [pingo ai](https://pingo.ai/) | ai product; clean, modern pitch page. | `ai` `saas` |
@@ -271,7 +314,7 @@ beautifully made with love by [shadrackovsky](https://github.com/zuck30).
 | [sequoia capital](https://sequoiacap.com/) | vc site with editorial calm; type-driven pages. | `editorial` `minimal` `fintech` |
 | [slush](https://slush.org/) | founder-focused startup event; dense editorial grid and a bold countdown. | `editorial` `global` |
 | [somewhere](https://somewhere.com/) | remote talent hiring platform; confident saas marketing. | `saas` `global` `marketing` |
-| [sydney new year's eve](http://sydneynewyearseve.com/) | event site; cinematic countdown and a bold typographic lockup. | `cinematic` `colorful` `global` |
+| [sydney new year's eve](https://www.sydneynewyearseve.com/) | event site; cinematic countdown and a bold typographic lockup. | `cinematic` `colorful` `global` |
 | [teguar](https://teguar.com/) | industrial computers; spec-driven hardware catalogue. | `hardware` `global` |
 | [trappers](https://www.trappers.co.za/) | south african outdoor retailer; rugged catalogue pages. | `ecommerce` `africa` |
 | [twitchcon](https://www.twitchcon.com/) | creator convention site; loud, event-first energy. | `playful` `colorful` `global` |

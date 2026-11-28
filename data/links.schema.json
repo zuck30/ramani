@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://zuck30.github.io/ramani/data/links.schema.json",
+  "title": "ramani links",
+  "description": "the source of truth for every link on ramani. edit this file through data/links.json, then run scripts/build-api.js and scripts/build-readme.js.",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["url", "title", "why", "tags", "category", "added", "favorite"],
+    "properties": {
+      "url": {
+        "type": "string",
+        "format": "uri",
+        "pattern": "^https://",
+        "description": "the canonical https url."
+      },
+      "title": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 120,
+        "description": "the name shown on the card."
+      },
+      "why": {
+        "type": "string",
+        "minLength": 10,
+        "maxLength": 400,
+        "description": "one line on what makes the site worth keeping."
+      },
+      "tags": {
+        "type": "array",
+        "minItems": 1,
+        "maxItems": 8,
+        "uniqueItems": true,
+        "items": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+        },
+        "description": "lowercase, hyphenated tags from tags.md."
+      },
+      "category": {
+        "type": "string",
+        "enum": [
+          "landing-pages",
+          "saas-dashboards",
+          "fintech",
+          "corporate-defence",
+          "agriculture-farms",
+          "food-beverage",
+          "education",
+          "portfolios-creative",
+          "local-tanzania",
+          "resources",
+          "reading"
+        ]
+      },
+      "added": {
+        "type": "string",
+        "format": "date",
+        "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+        "description": "the date the link was added, in yyyy-mm-dd format."
+      },
+      "favorite": {
+        "type": "boolean",
+        "description": "true only for standout start-here picks."
+      }
+    }
+  }
+}

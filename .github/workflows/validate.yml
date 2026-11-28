@@ -1,0 +1,40 @@
+name: Validate
+
+on:
+  pull_request:
+    paths:
+      - data/links.json
+      - data/links.schema.json
+      - tags.md
+      - scripts/**
+      - _config.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Validate data
+        run: node scripts/validate.js
+      - name: Check search and mcp
+        run: |
+          node scripts/test-search.js
+          node scripts/test-mcp.js
+      - name: Check generated files are current
+        run: |
+          node scripts/build-api.js
+          node scripts/build-readme.js
+          if [ -n "$(git status --porcelain -- README.md llms.txt llms-full.txt api)" ]; then
+            git status --short -- README.md llms.txt llms-full.txt api
+            echo "generated files are out of date. run validate, build-api and build-readme, then commit every output."
+            exit 1
+          fi

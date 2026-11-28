@@ -1,0 +1,6682 @@
+{
+  "version": 1,
+  "generated_by": "scripts/build-api.js",
+  "updated": "2026-11-28",
+  "fields": [
+    "id",
+    "title",
+    "url",
+    "why",
+    "tags",
+    "category",
+    "favorite"
+  ],
+  "links": [
+    [
+      "craft-do-9c3364",
+      "Craft",
+      "https://www.craft.do/",
+      "Notes and docs app; soft product-led storytelling with a disciplined visual system.",
+      [
+        "saas",
+        "design",
+        "minimal"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "duolingo-com-e6b17f",
+      "Duolingo",
+      "https://www.duolingo.com/",
+      "Language learning at consumer scale; mascot-led onboarding that never feels like homework.",
+      [
+        "education",
+        "playful",
+        "global"
+      ],
+      "education",
+      false
+    ],
+    [
+      "kira-learning-com-543d09",
+      "Kira Learning",
+      "https://www.kira-learning.com/",
+      "AI operating system for schools; instruction, assessment and intervention as one loop.",
+      [
+        "education",
+        "ai",
+        "saas"
+      ],
+      "education",
+      false
+    ],
+    [
+      "kyoto-travel-en-e0dee3",
+      "Kyoto Travel",
+      "https://kyoto.travel/en/",
+      "Kyoto City official guide; deep wayfinding across areas, seasons and itineraries.",
+      [
+        "travel",
+        "reference",
+        "global"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "lalal-ai-560b15",
+      "LALAL.AI",
+      "https://www.lalal.ai/",
+      "Stem splitter and vocal remover; one upload, one job, no clutter.",
+      [
+        "ai",
+        "tool"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "mindmarket-com-57a08d",
+      "MindMarket",
+      "https://mindmarket.com/",
+      "Global qualitative research agency; one-partner positioning and clean sector navigation.",
+      [
+        "agency",
+        "global"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "outlier-ai-e01c47",
+      "Outlier",
+      "https://outlier.ai/",
+      "Expert marketplace from Scale AI; humans writing and grading the prompts that train models.",
+      [
+        "ai",
+        "saas",
+        "global"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "refero-design-cec594",
+      "Refero",
+      "https://refero.design/",
+      "Curated UI and UX screenshot library; searchable patterns from shipped products.",
+      [
+        "design",
+        "reference",
+        "tool"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "scoutforschools-com-5da404",
+      "Scout",
+      "https://www.scoutforschools.com/",
+      "Agentic student information system; enrollment, compliance and reporting in one record.",
+      [
+        "education",
+        "saas",
+        "ai"
+      ],
+      "education",
+      false
+    ],
+    [
+      "scoutco-ai-509d0a",
+      "Scout AI",
+      "https://scoutco.ai/",
+      "Defence robotics foundation model; dark mission-console framing for autonomous vehicles.",
+      [
+        "defence",
+        "ai",
+        "hardware"
+      ],
+      "corporate-defence",
+      false
+    ],
+    [
+      "slush-org-714fc1",
+      "Slush",
+      "https://slush.org/",
+      "Founder-focused startup event; dense editorial grid and a bold countdown.",
+      [
+        "editorial",
+        "global"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "vansita-design-6d7086",
+      "Vansita Addanki",
+      "https://vansita.design/",
+      "Product designer portfolio; AI and B2B case studies beside a playful experiments shelf.",
+      [
+        "design",
+        "minimal"
+      ],
+      "portfolios-creative",
+      false
+    ],
+    [
+      "apiframe-ai-f0b21d",
+      "Apiframe",
+      "https://apiframe.ai/",
+      "Generative media API; one endpoint for image, video, and music models.",
+      [
+        "ai",
+        "api",
+        "dev",
+        "saas"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "cyanite-ai-4e869c",
+      "Cyanite",
+      "https://cyanite.ai/",
+      "AI music tagging and similarity search; clear product framing for a technical api.",
+      [
+        "ai",
+        "api",
+        "dev",
+        "media"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "feed-fm-a8dbb7",
+      "Feed.fm",
+      "https://www.feed.fm/",
+      "Licensed music api and sdks for apps; clear b2b pitch with live player demos.",
+      [
+        "api",
+        "saas",
+        "media",
+        "dev"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "joycetower-ie-4864dd",
+      "James Joyce Tower",
+      "https://joycetower.ie/",
+      "Literary museum; collection-led storytelling with confident editorial pacing.",
+      [
+        "editorial",
+        "global",
+        "reference"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "aws-amazon-com-db2f91",
+      "Amazon Web Services",
+      "https://aws.amazon.com/?nc2=h_home",
+      "Amazon's cloud platform; the default breadth of infrastructure and AI services.",
+      [
+        "cloud",
+        "dev",
+        "tool",
+        "global"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "bloomreach-com-en-5530f0",
+      "Bloomreach",
+      "https://www.bloomreach.com/en",
+      "AI personalization platform; real-time customer experiences across channels.",
+      [
+        "ai",
+        "saas",
+        "ecommerce"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "comma-surf-82f8bd",
+      "Comma",
+      "https://comma.surf/",
+      "Open-source 24/7 personal AI agent; always-on and self-hostable.",
+      [
+        "ai",
+        "oss",
+        "tool"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "elevenlabs-io-db294b",
+      "ElevenLabs",
+      "https://elevenlabs.io",
+      "AI voice generator and voice agents; lifelike speech in 90+ languages.",
+      [
+        "ai",
+        "saas",
+        "tool"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "helloenjoy-itch-io-hellorun-4a1f97",
+      "Hello Run",
+      "https://helloenjoy.itch.io/hellorun",
+      "Hypnotic 3D runner game built around speed and rhythm.",
+      [
+        "playful",
+        "motion",
+        "design"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "heraclosgame-com-7d1cf6",
+      "Heraclos",
+      "https://heraclosgame.com/",
+      "WebGL adventure game; Gobelins student project with cinematic atmosphere.",
+      [
+        "playful",
+        "motion",
+        "design"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "itrust-co-tz-e8c617",
+      "iTrust Finance",
+      "https://itrust.co.tz/",
+      "Tanzanian investment, brokerage, loans and payments platform; one-stop finance marketing.",
+      [
+        "fintech",
+        "tanzania",
+        "africa"
+      ],
+      "fintech",
+      false
+    ],
+    [
+      "kiddisco-asmallgame-com-0aaae1",
+      "Kid Disco",
+      "https://kiddisco.asmallgame.com/",
+      "WebGL browser game with a Boy vs Bacteria soundtrack; playful arcade energy.",
+      [
+        "playful",
+        "colorful",
+        "motion"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "ludo-ai-a25d3c",
+      "Ludo.ai",
+      "https://ludo.ai/",
+      "AI game asset pipeline; sprites, icons, textures, music and 3D in one place.",
+      [
+        "ai",
+        "tool",
+        "dev"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "monks-com-e73755",
+      "Monks",
+      "https://www.monks.com/",
+      "Global content, data, media and tech agency; bold digital brand work.",
+      [
+        "agency",
+        "global",
+        "design"
+      ],
+      "portfolios-creative",
+      false
+    ],
+    [
+      "neural4d-com-home-519e64",
+      "Neural4D",
+      "https://www.neural4d.com/home",
+      "Text and image to 3D generator; fast, production-ready assets.",
+      [
+        "ai",
+        "tool",
+        "design"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "note-com-4b8894",
+      "Note",
+      "https://note.com/",
+      "Japanese platform for essays, manga, photos and audio; creator-first publishing.",
+      [
+        "reading",
+        "editorial",
+        "global"
+      ],
+      "reading",
+      false
+    ],
+    [
+      "pablotheflamingo-com-213362",
+      "Pablo the Flamingo",
+      "https://pablotheflamingo.com/",
+      "Music-driven illustrated toy; Matter.js and Three.js mischief.",
+      [
+        "playful",
+        "colorful",
+        "motion"
+      ],
+      "portfolios-creative",
+      false
+    ],
+    [
+      "rabbit-tech-4fde7e",
+      "Rabbit",
+      "https://www.rabbit.tech/",
+      "rabbit OS3 and r1; pocket AI hardware with an agentic web interface.",
+      [
+        "hardware",
+        "ai",
+        "minimal"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "render-com-d9dad3",
+      "Render",
+      "https://render.com/",
+      "Cloud platform for deploying and scaling apps; developer-first infrastructure.",
+      [
+        "cloud",
+        "dev",
+        "saas"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "rome-mrdoob-com-79267f",
+      "ROME",
+      "https://rome.mrdoob.com/",
+      "Interactive 3D film for Danger Mouse's Rome; scrolling cinematic WebGL.",
+      [
+        "motion",
+        "cinematic",
+        "design"
+      ],
+      "portfolios-creative",
+      false
+    ],
+    [
+      "rubygems-org-f13572",
+      "RubyGems",
+      "https://rubygems.org/",
+      "Official ruby gem registry; the default package source for bundler and most rails projects.",
+      [
+        "dev",
+        "oss",
+        "tool",
+        "global"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "scaler-com-5923f9",
+      "Scaler",
+      "https://www.scaler.com/",
+      "Tech upskilling academy; structured engineering and AI curriculum.",
+      [
+        "education",
+        "dev",
+        "ai"
+      ],
+      "education",
+      false
+    ],
+    [
+      "sloyd-ai-d1a805",
+      "Sloyd",
+      "https://www.sloyd.ai/",
+      "AI 3D model generator; controllable assets for games, design and 3D printing.",
+      [
+        "ai",
+        "tool",
+        "dev"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "tinyhumans-ai-f5faab",
+      "TinyHumans",
+      "https://tinyhumans.ai/",
+      "Open-source AI agents for desktop and coding; OpenHuman and Medulla.",
+      [
+        "ai",
+        "oss",
+        "dev",
+        "tool"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "uberviz-io-be79bb",
+      "Uberviz",
+      "https://www.uberviz.io/",
+      "Creative data visualization studio; code-driven motion experiments.",
+      [
+        "design",
+        "motion",
+        "agency"
+      ],
+      "portfolios-creative",
+      false
+    ],
+    [
+      "vaalentin-github-io-2015-45f219",
+      "Vaalentin 2015",
+      "https://vaalentin.github.io/2015/",
+      "French creative developer's WebGL experiments; playful browser visuals.",
+      [
+        "motion",
+        "dev",
+        "playful"
+      ],
+      "portfolios-creative",
+      false
+    ],
+    [
+      "vestra-ai-f5e302",
+      "Vestra",
+      "https://vestra.ai/",
+      "AI teammates for your own AI office; proactive agent-led workflows.",
+      [
+        "ai",
+        "saas",
+        "tool"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "africastalking-com-39c25a",
+      "Africa's Talking",
+      "https://africastalking.com",
+      "African communications platform; sms, voice, ussd and payments apis for developers.",
+      [
+        "saas",
+        "dev",
+        "africa",
+        "tool"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "chatbot-com-0a5b97",
+      "Chatbot",
+      "https://www.chatbot.com/",
+      "Live chat and customer support platform; clean SaaS marketing.",
+      [
+        "saas",
+        "tool",
+        "global"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "senjaropay-com-15b9ab",
+      "SenjaRoPay",
+      "https://senjaropay.com/",
+      "Payment platform; simple transaction flows.",
+      [
+        "fintech",
+        "saas"
+      ],
+      "fintech",
+      false
+    ],
+    [
+      "auth0-com-bfddb4",
+      "Auth0",
+      "https://auth0.com/",
+      "authentication platform; developer-first docs and product pages.",
+      [
+        "dev",
+        "api",
+        "saas"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "awana-digital-b6236e",
+      "Awana Digital",
+      "https://awana.digital/",
+      "non-profit studio; co-developing technology for social justice.",
+      [
+        "nonprofit",
+        "design",
+        "global"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "beta-gouv-fr-ba3d3e",
+      "beta.gouv.fr",
+      "https://beta.gouv.fr/",
+      "french public services incubator; plain, civic design.",
+      [
+        "gov",
+        "design",
+        "global"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "bitcoin-org-en-2ad676",
+      "Bitcoin",
+      "https://bitcoin.org/en/",
+      "reference site for bitcoin; plain explainers and downloads.",
+      [
+        "reference",
+        "reading"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "chain-com-049c0c",
+      "Chain",
+      "https://chain.com/",
+      "stablecoin infrastructure; cards, wallets and payouts over one api.",
+      [
+        "fintech",
+        "api",
+        "global"
+      ],
+      "fintech",
+      false
+    ],
+    [
+      "cityofsydney-nsw-gov-au-c91b5e",
+      "City of Sydney",
+      "https://www.cityofsydney.nsw.gov.au/",
+      "council site; service-first navigation at scale.",
+      [
+        "gov",
+        "reference",
+        "global"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "cloudcannon-com-cc1807",
+      "CloudCannon",
+      "https://cloudcannon.com/",
+      "git-backed cms; visual editing for static sites.",
+      [
+        "dev",
+        "saas",
+        "tool"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "wearecollins-com-777fbc",
+      "COLLINS",
+      "https://wearecollins.com/",
+      "brand agency; confident type-driven case studies.",
+      [
+        "agency",
+        "design",
+        "editorial"
+      ],
+      "portfolios-creative",
+      false
+    ],
+    [
+      "customer-io-11967c",
+      "Customer.io",
+      "https://customer.io/",
+      "Customer engagement platform; messaging automation for SaaS.",
+      [
+        "saas",
+        "tool",
+        "marketing"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "doordash-com-96c6dc",
+      "DoorDash",
+      "https://www.doordash.com/",
+      "Food delivery marketplace; polished consumer app and brand.",
+      [
+        "saas",
+        "global"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "getfernand-com-6b443b",
+      "Fernand",
+      "https://getfernand.com/",
+      "Shared inbox and customer support tool; clean support UX.",
+      [
+        "saas",
+        "tool"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "foia-gov-471953",
+      "FOIA.gov",
+      "https://www.foia.gov/",
+      "public records portal; plain language and clear steps.",
+      [
+        "gov",
+        "reference",
+        "global"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "giga-ai-ac5b6f",
+      "Giga",
+      "https://giga.ai/",
+      "AI platform; modern agent and automation tooling.",
+      [
+        "ai",
+        "saas",
+        "tool"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "glideapps-com-9f81e8",
+      "Glide",
+      "https://www.glideapps.com/",
+      "No-code app builder; turn spreadsheets into apps.",
+      [
+        "saas",
+        "tool",
+        "dev"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "griffin-com-aa433b",
+      "Griffin",
+      "https://www.griffin.com/",
+      "Banking-as-a-service platform; embedded finance APIs.",
+      [
+        "saas",
+        "dev",
+        "cloud"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "gumloop-com-7bf3d1",
+      "Gumloop",
+      "https://www.gumloop.com/",
+      "No-code AI workflow builder; automate tasks with LLMs.",
+      [
+        "ai",
+        "saas",
+        "tool",
+        "dev"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "lattice-com-3240a0",
+      "Lattice",
+      "https://lattice.com/",
+      "hr platform; structured, people-first marketing.",
+      [
+        "saas",
+        "tool",
+        "global"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "localcan-com-318e1b",
+      "LocalCan",
+      "https://www.localcan.com/",
+      "Local tunneling tool; expose localhost to the internet.",
+      [
+        "dev",
+        "tool"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "mailta-pe-4d234f",
+      "MailTape",
+      "https://www.mailta.pe/",
+      "music discovery; illustrated weekly playlists.",
+      [
+        "media",
+        "colorful",
+        "playful"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "markdownguide-org-8898af",
+      "Markdown Guide",
+      "https://www.markdownguide.org/",
+      "reference guide for markdown; plain, searchable docs.",
+      [
+        "reference",
+        "reading",
+        "tool"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "himatt-com-02ab6f",
+      "Matt Grey",
+      "https://himatt.com/",
+      "product design consultant; restrained case studies and clear writing.",
+      [
+        "portfolio",
+        "design",
+        "minimal"
+      ],
+      "portfolios-creative",
+      false
+    ],
+    [
+      "moma-org-cce098",
+      "MoMA",
+      "https://www.moma.org/",
+      "museum of modern art; exhibition-led editorial layout.",
+      [
+        "editorial",
+        "global"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "release-mozilla-org-bc78b8",
+      "Mozilla Release Management",
+      "https://release.mozilla.org/",
+      "engineering blog; shipping notes from the firefox team.",
+      [
+        "dev",
+        "editorial"
+      ],
+      "reading",
+      false
+    ],
+    [
+      "netflix-com-tz-e65dac",
+      "Netflix",
+      "https://www.netflix.com/tz/",
+      "streaming landing page; poster-led rows and a dark canvas.",
+      [
+        "media",
+        "cinematic",
+        "dark"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "papermark-com-1a9cf1",
+      "Papermark",
+      "https://www.papermark.com/",
+      "Secure virtual data room and document sharing for M&A and fundraising.",
+      [
+        "saas",
+        "tool",
+        "security"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "rehanbutt-com-0ecfa9",
+      "Rehan Butt",
+      "https://rehanbutt.com/",
+      "ui and ux portfolio; wide-ranging work and speaking archive.",
+      [
+        "portfolio",
+        "design"
+      ],
+      "portfolios-creative",
+      false
+    ],
+    [
+      "relume-ai-2cee85",
+      "Relume",
+      "https://www.relume.ai/",
+      "AI website builder; assembles marketing sites from human-built components.",
+      [
+        "ai",
+        "saas",
+        "tool"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "roommaster-com-d13c70",
+      "roommaster",
+      "https://www.roommaster.com/",
+      "All-in-one hotel management software; PMS, booking, and revenue tools.",
+      [
+        "saas",
+        "tool"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "siteleaf-com-9a24b5",
+      "Siteleaf",
+      "https://www.siteleaf.com/",
+      "friendly cms for static sites; jekyll-first publishing.",
+      [
+        "dev",
+        "tool",
+        "saas"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "sketch-com-ba384f",
+      "Sketch",
+      "https://www.sketch.com/",
+      "design and prototyping app; a calm, work-first interface.",
+      [
+        "design",
+        "tool",
+        "saas"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "somewhere-com-f1c9bf",
+      "Somewhere",
+      "https://somewhere.com/",
+      "Remote talent hiring platform; confident saas marketing.",
+      [
+        "saas",
+        "global",
+        "marketing"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "developer-spotify-com-58d623",
+      "Spotify for Developers",
+      "https://developer.spotify.com/",
+      "developer portal; clear api docs and a strong dark theme.",
+      [
+        "dev",
+        "media",
+        "api"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "sydneynewyearseve-com-3eade1",
+      "Sydney New Year's Eve",
+      "https://www.sydneynewyearseve.com/",
+      "event site; cinematic countdown and a bold typographic lockup.",
+      [
+        "cinematic",
+        "colorful",
+        "global"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "twin-so-4949b4",
+      "Twin",
+      "https://twin.so/",
+      "AI agent platform; build and run autonomous agents.",
+      [
+        "ai",
+        "saas",
+        "tool"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "dev-twitch-tv-12df99",
+      "Twitch Developers",
+      "https://dev.twitch.tv/",
+      "developer portal; api docs for live streaming.",
+      [
+        "dev",
+        "media",
+        "api"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "twitchcon-com-c47bc0",
+      "TwitchCon",
+      "https://www.twitchcon.com/",
+      "creator convention site; loud, event-first energy.",
+      [
+        "playful",
+        "colorful",
+        "global"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "vesterheim-org-b747eb",
+      "Vesterheim",
+      "https://vesterheim.org/",
+      "norwegian-american museum; collection-led storytelling.",
+      [
+        "editorial",
+        "global"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "unstats-un-org-unsd-wsd-2025-index-html-365334",
+      "World Statistics Day",
+      "https://unstats.un.org/unsd/wsd/2025/index.html",
+      "un campaign microsite; editorial data storytelling.",
+      [
+        "gov",
+        "editorial",
+        "global"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "yeoman-io-e437b2",
+      "Yeoman",
+      "https://yeoman.io/",
+      "scaffolding tool for modern web apps; docs that get to the point.",
+      [
+        "dev",
+        "oss",
+        "tool"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "careers-7-eleven-com-dddec0",
+      "7-Eleven Careers",
+      "https://careers.7-eleven.com/",
+      "retail careers site; plain listing pages and a strong brand block.",
+      [
+        "editorial",
+        "global"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "airisnet-com-443a08",
+      "airis:net",
+      "https://airisnet.com/",
+      "computer vision company; restrained technical presentation.",
+      [
+        "ai",
+        "global"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "amazon-jobs-en-b1a8e8",
+      "Amazon Careers",
+      "https://www.amazon.jobs/en",
+      "large-scale job board; search-first header and three clear pathways.",
+      [
+        "editorial",
+        "global"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "animenewsnetwork-com-2165c2",
+      "Anime News Network",
+      "https://www.animenewsnetwork.com/",
+      "anime news and encyclopedia; dense, long-running editorial archive.",
+      [
+        "media",
+        "editorial",
+        "global"
+      ],
+      "reading",
+      false
+    ],
+    [
+      "appsumo-com-3e7f0d",
+      "AppSumo",
+      "https://appsumo.com/",
+      "lifetime software deals; a marketplace of tools sold without monthly fees.",
+      [
+        "saas",
+        "ecommerce",
+        "tool",
+        "global"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "api-artic-edu-docs-4d0e4b",
+      "Art Institute of Chicago API",
+      "https://api.artic.edu/docs/",
+      "museum rest api; documented endpoints for collection data.",
+      [
+        "api",
+        "design",
+        "reference"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "artsearch-io-2f1e15",
+      "Art Search",
+      "https://artsearch.io/",
+      "semantic art search api; a million works filterable by epoch and material.",
+      [
+        "api",
+        "design",
+        "tool"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "ashbyhq-com-91f921",
+      "Ashby",
+      "https://www.ashbyhq.com/",
+      "all-in-one recruiting suite; ats, scheduling and analytics in one place.",
+      [
+        "saas",
+        "tool",
+        "global"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "chrisstapleton-com-dcb09c",
+      "Chris Stapleton",
+      "https://chrisstapleton.com/",
+      "artist site; compressed type, muted photography and a stark tour list.",
+      [
+        "editorial",
+        "dark",
+        "global"
+      ],
+      "portfolios-creative",
+      false
+    ],
+    [
+      "clickpesa-com-bd2d04",
+      "ClickPesa",
+      "https://clickpesa.com/",
+      "Tanzanian payment platform; collections, payouts and risk management for smes and microfinance.",
+      [
+        "fintech",
+        "tanzania",
+        "africa",
+        "api"
+      ],
+      "fintech",
+      false
+    ],
+    [
+      "cloudmersive-com-77717b",
+      "Cloudmersive",
+      "https://www.cloudmersive.com/",
+      "api suite; document conversion, validation and security endpoints.",
+      [
+        "api",
+        "tool",
+        "dev"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "deeplead-io-9a3c06",
+      "DeepLead",
+      "https://www.deeplead.io/",
+      "lead timeline predictor; one input, one blunt promise.",
+      [
+        "saas",
+        "tool"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "edenai-co-b4eb4f",
+      "Eden AI",
+      "https://www.edenai.co/",
+      "ai gateway and llm router; one api across roughly a thousand models.",
+      [
+        "ai",
+        "api",
+        "tool"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "fayen-co-tz-fd863c",
+      "Fayen",
+      "https://fayen.co.tz/",
+      "tanzanian travel booking; flights and trip planning in one flow.",
+      [
+        "tanzania",
+        "africa",
+        "travel"
+      ],
+      "local-tanzania",
+      false
+    ],
+    [
+      "fintie-com-9daa77",
+      "Fintie",
+      "https://www.fintie.com/",
+      "device case store; clear category merchandising and a light product grid.",
+      [
+        "ecommerce",
+        "colorful",
+        "global"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "firstorion-com-3e47be",
+      "First Orion",
+      "https://firstorion.com/",
+      "branded calling and caller id; a dense b2b product site.",
+      [
+        "saas",
+        "global"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "gandr-ai-b67450",
+      "Gandr",
+      "https://gandr.ai/",
+      "text-to-speech and voice cloning; flat per-stream pricing across 23 languages.",
+      [
+        "ai",
+        "tool",
+        "saas"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "geekflare-com-340e0e",
+      "Geekflare",
+      "https://geekflare.com/",
+      "scraping, search and screenshot apis; one key across three endpoints.",
+      [
+        "dev",
+        "api",
+        "tool"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "gitapp-dancodes-online-f05e78",
+      "GitApp",
+      "https://gitapp.dancodes.online/",
+      "desktop github client; notifications and quick review outside the browser.",
+      [
+        "dev",
+        "tool",
+        "global"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "goodweb-com-au-56d73e",
+      "Good Web Solutions",
+      "https://goodweb.com.au/",
+      "australian wordpress studio; straightforward small-business site design.",
+      [
+        "agency",
+        "design",
+        "global"
+      ],
+      "portfolios-creative",
+      false
+    ],
+    [
+      "greenhouse-com-c72215",
+      "Greenhouse",
+      "https://www.greenhouse.com/",
+      "hiring platform; structured interviews and pipeline tracking.",
+      [
+        "saas",
+        "tool",
+        "global"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "imagga-com-f01b87",
+      "Imagga",
+      "https://imagga.com/",
+      "image and video recognition apis; tagging, moderation and visual search.",
+      [
+        "ai",
+        "api",
+        "tool"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "about-instagram-com-71a614",
+      "Instagram, about",
+      "https://about.instagram.com/",
+      "corporate about site; oversized editorial type and a gradient-outlined cta.",
+      [
+        "editorial",
+        "minimal",
+        "global"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "about-instagram-com-about-us-careers-98027e",
+      "Instagram, careers",
+      "https://about.instagram.com/about-us/careers",
+      "careers page in the same system; eyebrow labels and a photo collage.",
+      [
+        "editorial",
+        "minimal",
+        "global"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "jacksondeanmusic-com-b5a73f",
+      "Jackson Dean",
+      "https://www.jacksondeanmusic.com/",
+      "artist site; tour dates and records for a country act.",
+      [
+        "editorial",
+        "global"
+      ],
+      "portfolios-creative",
+      false
+    ],
+    [
+      "gojarrett-com-c072e3",
+      "Jarrett",
+      "https://www.gojarrett.com/",
+      "logistics and supply chain site; dense corporate storytelling.",
+      [
+        "global"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "keen-io-9d3e59",
+      "Keen",
+      "https://keen.io/",
+      "event streaming platform on apache kafka; managed and quick to start.",
+      [
+        "dev",
+        "api",
+        "cloud",
+        "tool"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "kittl-com-4be524",
+      "Kittl",
+      "https://www.kittl.com/",
+      "ai design platform; image generation, mockups and curated type in one editor.",
+      [
+        "design",
+        "ai",
+        "tool",
+        "saas"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "landoffer-ai-cdeee6",
+      "LandOffer",
+      "https://landoffer.ai/",
+      "ai job search; resume-based alerts and autofilled applications.",
+      [
+        "ai",
+        "saas",
+        "tool"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "lever-co-8d3a28",
+      "Lever",
+      "https://www.lever.co/",
+      "recruiting software; ats and crm in a calm, readable interface.",
+      [
+        "saas",
+        "tool",
+        "global"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "luxurytoursandsafaris-com-77c8af",
+      "Luxury Tours and Safaris",
+      "https://www.luxurytoursandsafaris.com/",
+      "tanzanian safari operator; serengeti, zanzibar and kilimanjaro itineraries.",
+      [
+        "tanzania",
+        "africa",
+        "travel"
+      ],
+      "local-tanzania",
+      false
+    ],
+    [
+      "machinetutors-com-37f013",
+      "Machinetutors",
+      "https://machinetutors.com/",
+      "ai consultancy; quiet, engineering-led presentation.",
+      [
+        "ai",
+        "agency",
+        "global"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "careers-mckesson-com-en-f381d5",
+      "McKesson Careers",
+      "https://careers.mckesson.com/en",
+      "healthcare careers site; search-led hero and clear role categories.",
+      [
+        "editorial",
+        "global"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "mobbin-com-8347b0",
+      "Mobbin",
+      "https://mobbin.com/",
+      "ui and ux reference library; searchable mobile and web app screenshots.",
+      [
+        "design",
+        "reference",
+        "tool",
+        "global"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "nekosapi-com-10b06b",
+      "Nekos API",
+      "https://nekosapi.com/",
+      "open-source anime image api; reference for small api docs done well.",
+      [
+        "api",
+        "tool",
+        "open-source"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "notify-africa-91ff36",
+      "Notify Africa",
+      "https://notify.africa/",
+      "tanzanian messaging platform; bulk sms, whatsapp api and chatbots.",
+      [
+        "tanzania",
+        "africa",
+        "dev",
+        "saas"
+      ],
+      "local-tanzania",
+      false
+    ],
+    [
+      "notion-com-4bad20",
+      "Notion",
+      "https://www.notion.com/",
+      "ai workspace; documents, databases and agents on one surface.",
+      [
+        "saas",
+        "tool"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "obsidian-md-77fa62",
+      "Obsidian",
+      "https://obsidian.md/",
+      "local-first markdown notes; calm typography and a deep plugin ecosystem.",
+      [
+        "tool",
+        "minimal"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "picsart-com-575069",
+      "Picsart",
+      "https://picsart.com/",
+      "image and video editor; a full creative suite inside the browser.",
+      [
+        "design",
+        "tool",
+        "saas"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "rpcs3-net-7cdcf2",
+      "RPCS3",
+      "https://rpcs3.net/",
+      "open-source playstation 3 emulator; builds, compatibility lists and progress reports.",
+      [
+        "gaming",
+        "oss",
+        "tool"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "screensdesign-com-63e861",
+      "ScreensDesign",
+      "https://screensdesign.com/",
+      "app design library; onboarding flows and paywalls with revenue context.",
+      [
+        "design",
+        "reference",
+        "tool",
+        "global"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "setapp-com-9e0bb0",
+      "Setapp",
+      "https://setapp.com/",
+      "mac app subscription; a curated catalogue of tools for one monthly fee.",
+      [
+        "tool",
+        "saas",
+        "global"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "tally-so-8e6a68",
+      "Tally",
+      "https://tally.so/",
+      "free form builder; unlimited forms and a typing-first editor.",
+      [
+        "saas",
+        "tool",
+        "minimal"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "ticketonline-pro-37b039",
+      "Ticketpro",
+      "https://www.ticketonline.pro/",
+      "event ticketing over whatsapp; scanning and check-in for door staff.",
+      [
+        "saas",
+        "tool",
+        "tanzania"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "typeform-com-a4949b",
+      "Typeform",
+      "https://www.typeform.com/",
+      "form builder with ai automation; conversational one-question flow.",
+      [
+        "saas",
+        "tool"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "upstart-com-36d856",
+      "Upstart",
+      "https://www.upstart.com/",
+      "ai lending marketplace; credit decisions and partner origination.",
+      [
+        "fintech",
+        "ai",
+        "global"
+      ],
+      "fintech",
+      false
+    ],
+    [
+      "vesence-com-91e10b",
+      "Vesence",
+      "https://www.vesence.com/",
+      "Agent-native cloud computer; agents work across email, files and terminal while you review.",
+      [
+        "ai",
+        "saas",
+        "cloud",
+        "tool"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "wagtail-org-e3bb16",
+      "Wagtail",
+      "https://wagtail.org/",
+      "open-source django cms; python-based, flexible and well documented.",
+      [
+        "dev",
+        "oss",
+        "tool"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "blacksandadventures-com-f954d5",
+      "Blacksand Adventures",
+      "https://blacksandadventures.com/",
+      "Tanzanian safari operator; cinematic full-bleed hero, serif display panel and a simba ai concierge.",
+      [
+        "tanzania",
+        "africa",
+        "travel",
+        "cinematic"
+      ],
+      "local-tanzania",
+      false
+    ],
+    [
+      "bored-com-61a485",
+      "Bored.com",
+      "https://www.bored.com/",
+      "Entertainment portal; games, quizzes and playful time-wasting.",
+      [
+        "playful",
+        "media",
+        "global"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "finn-no-5bd2a9",
+      "Finn.no",
+      "https://www.finn.no/",
+      "Norwegian classifieds marketplace; dense listings with clear hierarchy.",
+      [
+        "ecommerce",
+        "global",
+        "minimal"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "flaticon-com-0fdb24",
+      "Flaticon",
+      "https://www.flaticon.com/",
+      "Icon library; huge searchable catalogue with colour and style filters.",
+      [
+        "tool",
+        "reference",
+        "design",
+        "global"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "maliasili-go-tz-d93508",
+      "Ministry of Natural Resources and Tourism",
+      "https://maliasili.go.tz/",
+      "Tanzanian ministry site; official tourism and conservation information.",
+      [
+        "tanzania",
+        "africa",
+        "gov"
+      ],
+      "local-tanzania",
+      false
+    ],
+    [
+      "portal-maliasili-go-tz-f501ee",
+      "MNRT Portal",
+      "https://portal.maliasili.go.tz/",
+      "Ministry of Natural Resources and Tourism portal; sector services and notices.",
+      [
+        "tanzania",
+        "africa",
+        "gov"
+      ],
+      "local-tanzania",
+      false
+    ],
+    [
+      "neststudio-netlify-app-162a2f",
+      "Nest Studio",
+      "https://neststudio.netlify.app",
+      "Portfolio site for a design studio; clean grid and calm type.",
+      [
+        "portfolio",
+        "minimal",
+        "global"
+      ],
+      "portfolios-creative",
+      false
+    ],
+    [
+      "ruby-lang-org-a86133",
+      "Ruby",
+      "https://www.ruby-lang.org/",
+      "The language itself; a programmer's best friend, docs and community in one calm place.",
+      [
+        "dev",
+        "oss",
+        "reference",
+        "tool"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "en1-savefrom-net-88afa1",
+      "SaveFrom",
+      "https://en1.savefrom.net",
+      "Video downloader; quick save from the web.",
+      [
+        "tool",
+        "global"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "gumroad-com-ed0376",
+      "Gumroad",
+      "https://gumroad.com/",
+      "Creator commerce platform; playful, confident marketing.",
+      [
+        "ecommerce",
+        "saas",
+        "playful",
+        "colorful"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "palmeiras-com-br-8cabd1",
+      "Palmeiras",
+      "https://palmeiras.com.br/",
+      "Brazilian football club; bold editorial matchday storytelling.",
+      [
+        "sports",
+        "global",
+        "media",
+        "editorial"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "chatdesk-com-12d043",
+      "Chatdesk",
+      "https://www.chatdesk.com/",
+      "Customer support and engagement platform for ecommerce brands.",
+      [
+        "saas",
+        "ecommerce",
+        "ai"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "freecodecamp-org-34986a",
+      "freeCodeCamp",
+      "https://www.freecodecamp.org/",
+      "Free coding curriculum with hands-on projects and certifications.",
+      [
+        "education",
+        "dev",
+        "oss"
+      ],
+      "education",
+      false
+    ],
+    [
+      "fullstackopen-com-7cb15d",
+      "Full Stack Open",
+      "https://fullstackopen.com/",
+      "University of Helsinki's free modern web development course.",
+      [
+        "education",
+        "dev",
+        "oss"
+      ],
+      "education",
+      false
+    ],
+    [
+      "grovemade-com-6b43f3",
+      "Grovemade",
+      "https://grovemade.com/",
+      "Premium desk accessories and workspace goods; refined materials and minimal craft.",
+      [
+        "ecommerce",
+        "hardware",
+        "minimal",
+        "global"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "rubyonrails-org-82840a",
+      "Ruby on Rails",
+      "https://rubyonrails.org/",
+      "The framework that made Ruby famous; convention over configuration.",
+      [
+        "dev",
+        "oss",
+        "tool"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "human-md-ai-585f23",
+      "HUMAN.md",
+      "https://www.human-md.ai/",
+      "Briana May's manifesto on what humans bring to creative work with AI.",
+      [
+        "ai",
+        "reading"
+      ],
+      "reading",
+      false
+    ],
+    [
+      "ligikuu-co-tz-c32b46",
+      "Ligi Kuu",
+      "https://ligikuu.co.tz/",
+      "Tanzania Premier League Board; fixtures, results, and league news.",
+      [
+        "tanzania",
+        "africa",
+        "sports"
+      ],
+      "local-tanzania",
+      false
+    ],
+    [
+      "start-me-5423ab",
+      "Start.me",
+      "https://start.me/",
+      "Personal start page and bookmark manager for links, feeds, and tools.",
+      [
+        "tool",
+        "reference",
+        "global"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "academyart-edu-62fa2f",
+      "Academy of Art University",
+      "https://www.academyart.edu/",
+      "Art and design university site showcasing creative programs, admissions, and student work.",
+      [
+        "education",
+        "design",
+        "reference"
+      ],
+      "education",
+      false
+    ],
+    [
+      "adelphi-edu-20e654",
+      "Adelphi University",
+      "https://www.adelphi.edu/",
+      "Private university site featuring academics, admissions, research, and campus resources.",
+      [
+        "education",
+        "reference"
+      ],
+      "education",
+      false
+    ],
+    [
+      "agnesscott-edu-4016b7",
+      "Agnes Scott College",
+      "https://www.agnesscott.edu/",
+      "Women's liberal arts college site covering academics, admissions, and campus life in Atlanta.",
+      [
+        "education",
+        "reference"
+      ],
+      "education",
+      false
+    ],
+    [
+      "afit-edu-253e1c",
+      "Air Force Institute of Technology",
+      "https://www.afit.edu/",
+      "Graduate school and research institution for the U.S. Air and Space Forces with degree and research programs.",
+      [
+        "education",
+        "reference"
+      ],
+      "education",
+      false
+    ],
+    [
+      "alasu-edu-b8938c",
+      "Alabama State University",
+      "https://www.alasu.edu/",
+      "Public HBCU site highlighting academics, admissions, student life, and research.",
+      [
+        "education",
+        "reference"
+      ],
+      "education",
+      false
+    ],
+    [
+      "albertus-edu-f82251",
+      "Albertus Magnus College",
+      "https://www.albertus.edu/",
+      "Catholic liberal arts college site for academics, admissions, and campus life in New Haven.",
+      [
+        "education",
+        "reference"
+      ],
+      "education",
+      false
+    ],
+    [
+      "alfredstate-edu-ca31db",
+      "Alfred State College",
+      "https://www.alfredstate.edu/",
+      "SUNY college site focused on applied learning programs, admissions, and student life.",
+      [
+        "education",
+        "reference"
+      ],
+      "education",
+      false
+    ],
+    [
+      "allencollege-edu-2cae11",
+      "Allen College",
+      "https://www.allencollege.edu/",
+      "Healthcare-focused college site for nursing and health sciences programs and admissions.",
+      [
+        "education",
+        "health",
+        "reference"
+      ],
+      "education",
+      false
+    ],
+    [
+      "alverno-edu-5d68d0",
+      "Alverno College",
+      "https://www.alverno.edu/",
+      "Women's college site highlighting ability-based education, programs, and admissions.",
+      [
+        "education",
+        "reference"
+      ],
+      "education",
+      false
+    ],
+    [
+      "amberton-edu-2e9df7",
+      "Amberton University",
+      "https://amberton.edu/",
+      "University site offering flexible, affordable degree programs for working adults.",
+      [
+        "education",
+        "reference"
+      ],
+      "education",
+      false
+    ],
+    [
+      "aquinas-edu-219b5e",
+      "Aquinas College",
+      "https://www.aquinas.edu/",
+      "Liberal arts college site in Grand Rapids covering academics, admissions, and student life.",
+      [
+        "education",
+        "reference"
+      ],
+      "education",
+      false
+    ],
+    [
+      "arize-com-1d125b",
+      "Arize AI",
+      "https://arize.com/",
+      "Agent observability and evaluation platform; trace, eval, and improve AI systems.",
+      [
+        "ai",
+        "saas",
+        "dev",
+        "tool"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "briq-tz-2d4353",
+      "BRIQ",
+      "https://briq.tz/",
+      "Tanzanian communications platform offering bulk SMS, SMS API, and OTP services for businesses.",
+      [
+        "tanzania",
+        "saas",
+        "api",
+        "communications"
+      ],
+      "local-tanzania",
+      false
+    ],
+    [
+      "caltech-edu-d8f042",
+      "Caltech",
+      "https://www.caltech.edu/",
+      "California Institute of Technology's site highlighting research, academics, news, and campus resources.",
+      [
+        "education",
+        "reference",
+        "global"
+      ],
+      "education",
+      false
+    ],
+    [
+      "chowan-edu-0cceba",
+      "Chowan University",
+      "https://www.chowan.edu/",
+      "Faith-centered university site in North Carolina with academics, admissions, and campus life.",
+      [
+        "education",
+        "reference"
+      ],
+      "education",
+      false
+    ],
+    [
+      "clarke-edu-4c11dc",
+      "Clarke University",
+      "https://www.clarke.edu/",
+      "Liberal arts university site in Dubuque featuring academics, admissions, and student life.",
+      [
+        "education",
+        "reference"
+      ],
+      "education",
+      false
+    ],
+    [
+      "csuohio-edu-57717f",
+      "Cleveland State University",
+      "https://www.csuohio.edu/",
+      "Cleveland State University's main site for academics, admissions, research, and campus life.",
+      [
+        "education",
+        "reference",
+        "global"
+      ],
+      "education",
+      false
+    ],
+    [
+      "columbia-edu-5a22b7",
+      "Columbia University",
+      "https://www.columbia.edu/",
+      "Columbia University's main site covering academics, research, admissions, and campus news.",
+      [
+        "education",
+        "reference",
+        "global"
+      ],
+      "education",
+      false
+    ],
+    [
+      "developpp-de-en-a12891",
+      "develoPPP",
+      "https://www.developpp.de/en/",
+      "German development partnership programme funding sustainable private-sector projects.",
+      [
+        "global",
+        "reference",
+        "nonprofit"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "fezaschools-org-870056",
+      "Feza Schools",
+      "https://fezaschools.org/",
+      "Tanzanian school network site spanning nursery to A-Level programs across multiple campuses.",
+      [
+        "tanzania",
+        "education",
+        "africa"
+      ],
+      "local-tanzania",
+      false
+    ],
+    [
+      "funguo-org-ff8039",
+      "FUNGUO Tanzania",
+      "https://funguo.org/",
+      "Tanzania innovation programme funding and supporting startups and MSMEs.",
+      [
+        "tanzania",
+        "africa",
+        "nonprofit"
+      ],
+      "local-tanzania",
+      false
+    ],
+    [
+      "gov-uk-01f7ac",
+      "GOV.UK",
+      "https://www.gov.uk/",
+      "UK government services and information portal; benchmark for clear public digital design.",
+      [
+        "reference",
+        "global",
+        "minimal"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "hbs-edu-ba2012",
+      "Harvard Business School",
+      "https://www.hbs.edu/",
+      "Business school site covering programs, faculty research, insights, and alumni resources.",
+      [
+        "education",
+        "reference",
+        "global"
+      ],
+      "education",
+      false
+    ],
+    [
+      "harvard-edu-f0e322",
+      "Harvard University",
+      "https://www.harvard.edu/",
+      "Harvard's main site showcasing academics, research, campus life, and institutional storytelling.",
+      [
+        "education",
+        "reference",
+        "global"
+      ],
+      "education",
+      false
+    ],
+    [
+      "hio-ai-0b1b56",
+      "HiO",
+      "https://hio.ai/",
+      "AI business partner for small businesses; handles messages, marketing, and insights.",
+      [
+        "ai",
+        "saas",
+        "tool"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "hungrylion-co-tz-b500bf",
+      "Hungry Lion Tanzania",
+      "https://hungrylion.co.tz/",
+      "Fried chicken chain in Tanzania; menu, store finder, and bold fast-food branding.",
+      [
+        "food",
+        "ecommerce",
+        "tanzania",
+        "africa"
+      ],
+      "local-tanzania",
+      false
+    ],
+    [
+      "intermiamicf-com-f9b5f1",
+      "Inter Miami CF",
+      "https://www.intermiamicf.com/",
+      "Official club site with news, roster, schedule, tickets, and fan content for Inter Miami CF.",
+      [
+        "sports",
+        "global",
+        "media"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "macrumors-com-d8e189",
+      "MacRumors",
+      "https://www.macrumors.com/",
+      "Apple news, rumors, and product coverage; long-running enthusiast pulse.",
+      [
+        "editorial",
+        "reference",
+        "global"
+      ],
+      "reading",
+      false
+    ],
+    [
+      "mbu-edu-a1ea69",
+      "Maranatha Baptist University",
+      "https://www.mbu.edu/",
+      "Christian university site covering academics, admissions, online programs, and campus life.",
+      [
+        "education",
+        "reference"
+      ],
+      "education",
+      false
+    ],
+    [
+      "mastersportal-com-dcb133",
+      "MastersPortal",
+      "https://www.mastersportal.com/",
+      "Search platform for comparing master's programs and universities worldwide.",
+      [
+        "education",
+        "tool",
+        "reference",
+        "global"
+      ],
+      "education",
+      false
+    ],
+    [
+      "mbi-ufl-edu-96df57",
+      "McKnight Brain Institute",
+      "https://mbi.ufl.edu/",
+      "University of Florida neuroscience institute site with research, training, and news.",
+      [
+        "education",
+        "reference",
+        "health"
+      ],
+      "education",
+      false
+    ],
+    [
+      "meltwater-org-ca128a",
+      "MEST Africa",
+      "https://meltwater.org/",
+      "Pan-African tech entrepreneurship training, incubation, and seed funding.",
+      [
+        "education",
+        "africa",
+        "dev",
+        "nonprofit"
+      ],
+      "education",
+      false
+    ],
+    [
+      "web-mit-edu-a4ebc5",
+      "MIT",
+      "https://web.mit.edu/",
+      "Massachusetts Institute of Technology's main site for academics, research, admissions, and campus life.",
+      [
+        "education",
+        "reference",
+        "global"
+      ],
+      "education",
+      false
+    ],
+    [
+      "app-musiquest-com-welcome-a370b7",
+      "MusiQuest",
+      "https://app.musiquest.com/welcome",
+      "Creative, game-like way to learn music online.",
+      [
+        "education",
+        "tool",
+        "playful"
+      ],
+      "education",
+      false
+    ],
+    [
+      "njit-edu-1f4089",
+      "NJIT",
+      "https://www.njit.edu/",
+      "New Jersey Institute of Technology's site for STEM academics, research, admissions, and campus life.",
+      [
+        "education",
+        "reference",
+        "global"
+      ],
+      "education",
+      false
+    ],
+    [
+      "pawa-ai-com-e47c0a",
+      "Pawa AI",
+      "https://pawa-ai.com/",
+      "AI for African languages and voices; chat, agents, and builder platform.",
+      [
+        "ai",
+        "saas",
+        "dev",
+        "africa"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "psu-edu-d9303d",
+      "Penn State",
+      "https://www.psu.edu/",
+      "Pennsylvania State University's main site covering academics, admissions, research, and campus life.",
+      [
+        "education",
+        "reference",
+        "global"
+      ],
+      "education",
+      false
+    ],
+    [
+      "princeton-edu-e2db67",
+      "Princeton University",
+      "https://www.princeton.edu/",
+      "Princeton's main site featuring academics, research, admissions, and university news.",
+      [
+        "education",
+        "reference",
+        "global"
+      ],
+      "education",
+      false
+    ],
+    [
+      "trackingmore-com-2bdc50",
+      "TrackingMore",
+      "https://www.trackingmore.com/",
+      "Multi-carrier shipment tracking API and dashboard for ecommerce and logistics.",
+      [
+        "saas",
+        "dev",
+        "tool",
+        "global"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "trae-ai-c2f49a",
+      "Trae AI",
+      "https://www.trae.ai/",
+      "AI coding assistant and IDE for building software faster.",
+      [
+        "ai",
+        "dev",
+        "tool"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "uchicago-edu-c544f2",
+      "University of Chicago",
+      "https://www.uchicago.edu/",
+      "University of Chicago's site for academics, research, admissions, and campus life.",
+      [
+        "education",
+        "reference",
+        "global"
+      ],
+      "education",
+      false
+    ],
+    [
+      "wazotz-com-10d01b",
+      "Wazo Tanzania",
+      "https://www.wazotz.com/",
+      "Tanzanian maker of teak furniture, toys, and prefab homes with a clean local brand site.",
+      [
+        "tanzania",
+        "ecommerce",
+        "design",
+        "africa"
+      ],
+      "local-tanzania",
+      false
+    ],
+    [
+      "wwu-edu-e54804",
+      "Western Washington University",
+      "https://www.wwu.edu/",
+      "Public university site in Bellingham with academics, admissions, and campus life.",
+      [
+        "education",
+        "reference"
+      ],
+      "education",
+      false
+    ],
+    [
+      "westfield-ma-edu-13afd8",
+      "Westfield State University",
+      "https://www.westfield.ma.edu/",
+      "Public university site in Massachusetts with academics, admissions, and campus resources.",
+      [
+        "education",
+        "reference"
+      ],
+      "education",
+      false
+    ],
+    [
+      "wezatek-pro-8d9f6e",
+      "Wezatek",
+      "https://www.wezatek.pro/",
+      "Tanzanian digital product engineering company offering software development, UX design, and AI solutions.",
+      [
+        "tanzania",
+        "africa",
+        "agency",
+        "dev"
+      ],
+      "local-tanzania",
+      false
+    ],
+    [
+      "wheatoncollege-edu-1cc03b",
+      "Wheaton College",
+      "https://wheatoncollege.edu/",
+      "Private liberal arts college site in Massachusetts with academics, admissions, and campus life.",
+      [
+        "education",
+        "reference"
+      ],
+      "education",
+      false
+    ],
+    [
+      "wheeling-edu-d4eb57",
+      "Wheeling University",
+      "https://wheeling.edu/",
+      "Catholic university site in West Virginia with academics, admissions, and student success.",
+      [
+        "education",
+        "reference"
+      ],
+      "education",
+      false
+    ],
+    [
+      "whittier-edu-0a23e4",
+      "Whittier College",
+      "https://www.whittier.edu/",
+      "Private liberal arts college site in California with academics and admissions.",
+      [
+        "education",
+        "reference"
+      ],
+      "education",
+      false
+    ],
+    [
+      "wilson-edu-3fe711",
+      "Wilson College",
+      "https://www.wilson.edu/",
+      "Private college site in Pennsylvania with academics, admissions, and student resources.",
+      [
+        "education",
+        "reference"
+      ],
+      "education",
+      false
+    ],
+    [
+      "winona-edu-7e19d7",
+      "Winona State University",
+      "https://www.winona.edu/",
+      "Public university site in Minnesota with academics, admissions, and campus life.",
+      [
+        "education",
+        "reference"
+      ],
+      "education",
+      false
+    ],
+    [
+      "wssu-edu-c5c5d7",
+      "Winston-Salem State University",
+      "https://www.wssu.edu/",
+      "Historically Black public university site in North Carolina with academics and student life.",
+      [
+        "education",
+        "reference"
+      ],
+      "education",
+      false
+    ],
+    [
+      "winthrop-edu-c8efe3",
+      "Winthrop University",
+      "https://www.winthrop.edu/",
+      "Public university site in South Carolina with academics, admissions, and campus resources.",
+      [
+        "education",
+        "reference"
+      ],
+      "education",
+      false
+    ],
+    [
+      "wlc-edu-22e528",
+      "Wisconsin Lutheran College",
+      "https://www.wlc.edu/",
+      "Christian liberal arts college site in Milwaukee with academics and admissions.",
+      [
+        "education",
+        "reference"
+      ],
+      "education",
+      false
+    ],
+    [
+      "wittenberg-edu-d3ab08",
+      "Wittenberg University",
+      "https://www.wittenberg.edu/",
+      "Liberal arts university site in Ohio with academics, admissions, and student experience.",
+      [
+        "education",
+        "reference"
+      ],
+      "education",
+      false
+    ],
+    [
+      "wofford-edu-ef62d7",
+      "Wofford College",
+      "https://www.wofford.edu/",
+      "Liberal arts college site in South Carolina with academics, admissions, and campus life.",
+      [
+        "education",
+        "reference"
+      ],
+      "education",
+      false
+    ],
+    [
+      "woodbury-edu-877c9c",
+      "Woodbury University",
+      "https://woodbury.edu/",
+      "Private university site in Southern California with design, architecture, and business programs.",
+      [
+        "education",
+        "reference"
+      ],
+      "education",
+      false
+    ],
+    [
+      "wpi-edu-c252e2",
+      "Worcester Polytechnic Institute",
+      "https://www.wpi.edu/",
+      "STEM-focused university site in Massachusetts highlighting project-based learning and research.",
+      [
+        "education",
+        "reference"
+      ],
+      "education",
+      false
+    ],
+    [
+      "xavier-edu-26fdf4",
+      "Xavier University",
+      "https://www.xavier.edu/",
+      "Jesuit university site in Cincinnati with academics, admissions, and student life.",
+      [
+        "education",
+        "reference"
+      ],
+      "education",
+      false
+    ],
+    [
+      "xula-edu-a7af99",
+      "Xavier University of Louisiana",
+      "https://www.xula.edu/",
+      "Historically Black Catholic university site in New Orleans with academics and admissions.",
+      [
+        "education",
+        "reference"
+      ],
+      "education",
+      false
+    ],
+    [
+      "mi-com-africa-en-bb6817",
+      "Xiaomi Africa",
+      "https://www.mi.com/africa-en/",
+      "Xiaomi's Africa site; phones, wearables, and smart devices showcase.",
+      [
+        "hardware",
+        "ecommerce",
+        "africa",
+        "global"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "yu-edu-9ab370",
+      "Yeshiva University",
+      "https://www.yu.edu/",
+      "Private research university site in New York City with academics, admissions, and campus resources.",
+      [
+        "education",
+        "reference"
+      ],
+      "education",
+      false
+    ],
+    [
+      "ycp-edu-81e715",
+      "York College of Pennsylvania",
+      "https://www.ycp.edu/",
+      "Private college site in Pennsylvania featuring programs, admissions, and student experience.",
+      [
+        "education",
+        "reference"
+      ],
+      "education",
+      false
+    ],
+    [
+      "yhc-edu-c8332e",
+      "Young Harris College",
+      "https://www.yhc.edu/",
+      "Private liberal arts college site in the North Georgia mountains with academics and admissions.",
+      [
+        "education",
+        "reference"
+      ],
+      "education",
+      false
+    ],
+    [
+      "ysu-edu-1b3e1c",
+      "Youngstown State University",
+      "https://ysu.edu/",
+      "Public university site in Ohio with academics, admissions, research, and campus life.",
+      [
+        "education",
+        "reference"
+      ],
+      "education",
+      false
+    ],
+    [
+      "codecrafters-io-4426d3",
+      "CodeCrafters",
+      "https://codecrafters.io/",
+      "Hands-on programming challenges to build Redis, Git, SQLite, and other systems from scratch in your own language.",
+      [
+        "dev",
+        "education",
+        "tool"
+      ],
+      "education",
+      false
+    ],
+    [
+      "hackfrontend-com-en-95b026",
+      "Hack Frontend",
+      "https://www.hackfrontend.com/en",
+      "Frontend interview prep platform with JavaScript, React, and TypeScript articles, coding problems, and flashcards.",
+      [
+        "dev",
+        "education",
+        "tool"
+      ],
+      "education",
+      false
+    ],
+    [
+      "hacker-works-242da3",
+      "hacker.works",
+      "https://hacker.works/",
+      "Digital product and innovation studio building software, growth, and AI solutions for teams and ventures.",
+      [
+        "agency",
+        "dev",
+        "global"
+      ],
+      "portfolios-creative",
+      false
+    ],
+    [
+      "jenga-com-index-php-d8461a",
+      "Jenga",
+      "https://www.jenga.com/index.php",
+      "Official Jenga site; classic block-stacking game brand with products, videos, and shop links.",
+      [
+        "playful",
+        "global"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "airtanzania-co-tz-9428aa",
+      "Air Tanzania",
+      "https://www.airtanzania.co.tz/",
+      "National airline website for bookings, destinations, fleet, and travel information.",
+      [
+        "tanzania",
+        "africa",
+        "travel",
+        "global"
+      ],
+      "local-tanzania",
+      false
+    ],
+    [
+      "brela-go-tz-56a6e3",
+      "BRELA",
+      "https://www.brela.go.tz/",
+      "Tanzania’s Business Registrations and Licensing Agency; official portal for company, business, and IP services.",
+      [
+        "tanzania",
+        "gov",
+        "africa",
+        "reference"
+      ],
+      "local-tanzania",
+      false
+    ],
+    [
+      "chipsikitaa-com-530f97",
+      "Chipsi Kitaa",
+      "https://chipsikitaa.com/",
+      "WhatsApp-based chipsi ordering platform for customers and food vendors in Tanzania.",
+      [
+        "tanzania",
+        "africa",
+        "food",
+        "ecommerce"
+      ],
+      "local-tanzania",
+      false
+    ],
+    [
+      "daginatsuko-com-39425f",
+      "DAGINATSUKO",
+      "https://daginatsuko.com/",
+      "Personal portfolio showcasing web projects, builds, VRChat worlds, hardware, and photography.",
+      [
+        "portfolio",
+        "dev",
+        "editorial"
+      ],
+      "portfolios-creative",
+      false
+    ],
+    [
+      "globaledge-msu-edu-f601d5",
+      "globalEDGE",
+      "https://globaledge.msu.edu/",
+      "Michigan State’s international business knowledge hub with country insights, trade data, and learning resources.",
+      [
+        "education",
+        "reference",
+        "global"
+      ],
+      "education",
+      false
+    ],
+    [
+      "hype-co-tz-8a2373",
+      "Hype Interactive",
+      "https://hype.co.tz/",
+      "Dar es Salaam studio for product strategy, UI/UX, and web/mobile builds for local and regional clients.",
+      [
+        "tanzania",
+        "africa",
+        "agency",
+        "dev"
+      ],
+      "local-tanzania",
+      false
+    ],
+    [
+      "logitechg-com-f79050",
+      "Logitech G",
+      "https://www.logitechg.com/",
+      "Gaming gear brand site; product lineup and category merchandising for mice, keyboards, and racing setups.",
+      [
+        "hardware",
+        "ecommerce",
+        "gaming",
+        "global"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "mistral-ai-131138",
+      "Mistral AI",
+      "https://mistral.ai/",
+      "Frontier AI company; model, cloud, and enterprise product pages with strong technical branding.",
+      [
+        "ai",
+        "saas",
+        "dev",
+        "global"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "shuledirect-co-tz-77dcb9",
+      "Shule Direct",
+      "https://www.shuledirect.co.tz/",
+      "Tanzanian digital learning platform with curriculum-aligned content, revision tools, and resources for students and teachers.",
+      [
+        "tanzania",
+        "africa",
+        "education",
+        "edtech"
+      ],
+      "education",
+      false
+    ],
+    [
+      "ubongo-org-21f9ca",
+      "Ubongo",
+      "https://www.ubongo.org/",
+      "Tanzania-founded edutainment organization creating research-led learning media for children across Africa.",
+      [
+        "tanzania",
+        "africa",
+        "education",
+        "nonprofit",
+        "playful"
+      ],
+      "education",
+      false
+    ],
+    [
+      "1001fonts-com-248ce6",
+      "1001 Fonts",
+      "https://www.1001fonts.com/",
+      "Free font archive; old-school but useful.",
+      [
+        "reference",
+        "tool",
+        "global"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "302-ai-e699a0",
+      "302.AI",
+      "https://302.ai/",
+      "Pay-as-you-go AI toolbox; utilitarian aggregator.",
+      [
+        "ai",
+        "cloud",
+        "dev",
+        "saas"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "3cx-com-2a75bd",
+      "3CX",
+      "https://www.3cx.com/",
+      "Self-hosted PBX; utilitarian software marketing.",
+      [
+        "saas",
+        "tool",
+        "dev"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "99designs-com-930830",
+      "99designs",
+      "https://99designs.com/",
+      "Design marketplace; crowdsourcing at scale.",
+      [
+        "tool",
+        "global",
+        "ecommerce"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "aap-ph-149c39",
+      "AAP",
+      "https://www.aap.ph/",
+      "unclassified - revisit.",
+      [
+        "reference"
+      ],
+      "reading",
+      false
+    ],
+    [
+      "abacus-ai-5a8016",
+      "Abacus AI",
+      "https://abacus.ai/",
+      "Enterprise AI platform; dense but confident.",
+      [
+        "ai",
+        "saas"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "accessagriculture-org-256c96",
+      "Access Agriculture",
+      "https://www.accessagriculture.org/",
+      "Farmer training videos; practical global-south resource.",
+      [
+        "farm",
+        "nonprofit",
+        "africa",
+        "education"
+      ],
+      "agriculture-farms",
+      false
+    ],
+    [
+      "adalat-ai-8060ed",
+      "Adalat AI",
+      "https://www.adalat.ai/",
+      "AI for legal systems; mission-led startup page.",
+      [
+        "ai",
+        "saas"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "adec-kenya-com-028841",
+      "ADEC Kenya",
+      "https://www.adec-kenya.com/",
+      "unclassified - revisit.",
+      [
+        "reference"
+      ],
+      "reading",
+      false
+    ],
+    [
+      "aflcio-org-0d97d5",
+      "AFL-CIO",
+      "https://aflcio.org/",
+      "Labor federation; solid civic storytelling.",
+      [
+        "nonprofit",
+        "reference",
+        "global"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "ageimmune-com-2d19fb",
+      "AgeImmune",
+      "https://ageimmune.com/",
+      "unclassified - revisit.",
+      [
+        "reference"
+      ],
+      "reading",
+      false
+    ],
+    [
+      "ai-advent-calendar-replit-app-lesson-models-ade4d2",
+      "AI Advent Calendar",
+      "https://ai-advent-calendar.replit.app/lesson/models",
+      "Bite-size AI lessons; friendly advent format.",
+      [
+        "ai",
+        "education",
+        "dev"
+      ],
+      "education",
+      false
+    ],
+    [
+      "ajazzstore-com-a09e35",
+      "Ajazz Store",
+      "https://ajazzstore.com/",
+      "Keyboard gear store; enthusiast hardware shop.",
+      [
+        "ecommerce",
+        "hardware"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "akoya-com-84f86c",
+      "Akoya",
+      "https://akoya.com/",
+      "Financial data network; understated B2B design.",
+      [
+        "fintech",
+        "saas",
+        "dev"
+      ],
+      "fintech",
+      false
+    ],
+    [
+      "altalogy-com-1a2ef7",
+      "Altalogy",
+      "https://www.altalogy.com/",
+      "unclassified - revisit.",
+      [
+        "reference"
+      ],
+      "reading",
+      false
+    ],
+    [
+      "andwalsh-com-8da1af",
+      "AND Walsh",
+      "https://andwalsh.com/",
+      "Design studio; bold, colorful identity work.",
+      [
+        "agency",
+        "colorful",
+        "editorial"
+      ],
+      "portfolios-creative",
+      false
+    ],
+    [
+      "anduril-com-c16741",
+      "Anduril",
+      "https://www.anduril.com/",
+      "Dark cinematic defence UI; great scroll reveals.",
+      [
+        "defence",
+        "dark",
+        "cinematic",
+        "motion"
+      ],
+      "corporate-defence",
+      true
+    ],
+    [
+      "antaira-com-163b12",
+      "Antaira",
+      "https://www.antaira.com/",
+      "Industrial networking gear; engineering-spec landing.",
+      [
+        "hardware",
+        "global"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "antera-co-tz-3e2855",
+      "Antera",
+      "https://antera.co.tz",
+      "Tanzanian firm; clean corporate presence.",
+      [
+        "tanzania",
+        "africa"
+      ],
+      "local-tanzania",
+      false
+    ],
+    [
+      "apify-com-b2cbec",
+      "Apify",
+      "https://apify.com/",
+      "Web scraping platform; playful yet technical brand.",
+      [
+        "tool",
+        "dev",
+        "saas",
+        "oss"
+      ],
+      "resources",
+      true
+    ],
+    [
+      "apitemplate-io-486c56",
+      "APITemplate.io",
+      "https://apitemplate.io/",
+      "Document templating API; niche tool done simply.",
+      [
+        "tool",
+        "saas",
+        "dev"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "appflowy-com-4b26b6",
+      "AppFlowy",
+      "https://appflowy.com/",
+      "Open Notion alternative; clean productivity tool.",
+      [
+        "oss",
+        "tool",
+        "dev",
+        "minimal"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "getartcraft-com-6539ac",
+      "ArtCraft",
+      "https://getartcraft.com/",
+      "Studio portfolio; crafted case-study layouts.",
+      [
+        "agency",
+        "colorful",
+        "playful"
+      ],
+      "portfolios-creative",
+      false
+    ],
+    [
+      "atfinity-swiss-e410da",
+      "Atfinity",
+      "https://www.atfinity.swiss/",
+      "Swiss regtech; calm, rule-based compliance UI.",
+      [
+        "fintech",
+        "saas",
+        "minimal"
+      ],
+      "fintech",
+      false
+    ],
+    [
+      "axum-earth-531a64",
+      "Axum",
+      "https://axum.earth/",
+      "unclassified - revisit.",
+      [
+        "reference"
+      ],
+      "reading",
+      false
+    ],
+    [
+      "azzaman-tz-2b0882",
+      "Azzaman Tanzania",
+      "https://azzaman.tz/",
+      "Tanzanian outfit; unclassified - revisit.",
+      [
+        "tanzania",
+        "reference"
+      ],
+      "local-tanzania",
+      false
+    ],
+    [
+      "bahariweb-com-1dbbce",
+      "Bahari Web",
+      "https://bahariweb.com/",
+      "Tanzanian web studio; bold local portfolio.",
+      [
+        "tanzania",
+        "africa",
+        "agency"
+      ],
+      "local-tanzania",
+      false
+    ],
+    [
+      "bankofamerica-com-231b8e",
+      "Bank of America",
+      "https://www.bankofamerica.com/",
+      "Mega-bank; study the scale and accessibility.",
+      [
+        "fintech",
+        "global"
+      ],
+      "fintech",
+      false
+    ],
+    [
+      "barrick-com-english-home-default-aspx-cec1d8",
+      "Barrick Gold",
+      "https://www.barrick.com/English/home/default.aspx",
+      "Gold miner corporate; investor-grade storytelling.",
+      [
+        "global",
+        "editorial"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "base44-com-e46b77",
+      "Base44",
+      "https://base44.com/",
+      "AI app builder; colorful vibecoding energy.",
+      [
+        "ai",
+        "saas",
+        "playful"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "bayesianhealth-com-3402da",
+      "Bayesian Health",
+      "https://www.bayesianhealth.com/",
+      "Clinical AI; trustworthy healthcare enterprise pages.",
+      [
+        "ai",
+        "saas"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "beakandskiff-com-26a214",
+      "Beak & Skiff",
+      "https://beakandskiff.com/",
+      "Apple orchard brand; warm seasonal marketing.",
+      [
+        "food",
+        "light",
+        "minimal"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "bearblog-dev-cd2bf6",
+      "Bear Blog",
+      "https://bearblog.dev/",
+      "Minimal blogging; radical lightness done right.",
+      [
+        "oss",
+        "minimal",
+        "dev",
+        "tool",
+        "privacy"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "beeworthyfarms-com-ad66d7",
+      "Bee Worthy Farms",
+      "https://www.beeworthyfarms.com/",
+      "Bee farm brand; warm local produce story.",
+      [
+        "farm",
+        "food",
+        "playful"
+      ],
+      "agriculture-farms",
+      false
+    ],
+    [
+      "bloomranchofacton-com-c575c8",
+      "Bloom Ranch of Acton",
+      "https://bloomranchofacton.com/",
+      "Ranch shop; sunny produce-driven commerce.",
+      [
+        "farm",
+        "food",
+        "colorful"
+      ],
+      "agriculture-farms",
+      false
+    ],
+    [
+      "bonga-co-tz-0730ed",
+      "Bonga",
+      "https://bonga.co.tz/",
+      "Tanzanian platform; one to watch.",
+      [
+        "tanzania",
+        "africa"
+      ],
+      "local-tanzania",
+      false
+    ],
+    [
+      "bongasms-com-195a82",
+      "BongaSMS",
+      "https://bongasms.com/",
+      "Tanzanian SMS gateway; simple messaging API.",
+      [
+        "tanzania",
+        "dev",
+        "africa"
+      ],
+      "local-tanzania",
+      false
+    ],
+    [
+      "braintrust-dev-0bd164",
+      "Braintrust",
+      "https://www.braintrust.dev/",
+      "AI eval platform; developer-grade design.",
+      [
+        "ai",
+        "dev",
+        "saas"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "breet-io-a36df9",
+      "Breet",
+      "https://breet.io/",
+      "Crypto-to-cash for Africa; clean swap flows.",
+      [
+        "fintech",
+        "africa",
+        "saas"
+      ],
+      "fintech",
+      false
+    ],
+    [
+      "deeplearning-ai-courses-building-multimodal-data-pipelines-b72181",
+      "Building Multimodal Data Pipelines",
+      "https://www.deeplearning.ai/courses/building-multimodal-data-pipelines",
+      "Multimodal pipelines course; practical short format.",
+      [
+        "ai",
+        "education",
+        "dev"
+      ],
+      "education",
+      false
+    ],
+    [
+      "burnstoves-com-ed6395",
+      "Burn Stoves",
+      "https://www.burnstoves.com/",
+      "Clean cookstoves; mission-driven product pages.",
+      [
+        "food",
+        "africa",
+        "minimal"
+      ],
+      "food-beverage",
+      false
+    ],
+    [
+      "bygadvantage-com-e819ad",
+      "BYG Advantage",
+      "https://www.bygadvantage.com/",
+      "unclassified - revisit.",
+      [
+        "reference"
+      ],
+      "reading",
+      false
+    ],
+    [
+      "c3-ai-439d91",
+      "C3 AI",
+      "https://c3.ai/",
+      "Enterprise AI suite; dense but polished B2B.",
+      [
+        "ai",
+        "saas"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "cal-com-59d989",
+      "Cal.com",
+      "https://cal.com/",
+      "Open scheduling; Calendly's open rival, well branded.",
+      [
+        "oss",
+        "tool",
+        "dev",
+        "minimal"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "calendly-com-d9511e",
+      "Calendly",
+      "https://calendly.com/",
+      "Scheduling standard; frictionless onboarding flows.",
+      [
+        "saas",
+        "tool",
+        "minimal"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "cap-so-c99750",
+      "Cap",
+      "https://cap.so/",
+      "Open screen recorder; friendly indie product.",
+      [
+        "oss",
+        "tool",
+        "minimal",
+        "dev"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "capeunionmart-co-za-06bfe3",
+      "Cape Union Mart",
+      "https://www.capeunionmart.co.za/",
+      "SA outdoor chain; solid retail merchandising.",
+      [
+        "ecommerce",
+        "africa"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "cardtonic-com-be0c81",
+      "Cardtonic",
+      "https://cardtonic.com/",
+      "Gift card trading; bright African fintech brand.",
+      [
+        "fintech",
+        "africa",
+        "ecommerce"
+      ],
+      "fintech",
+      false
+    ],
+    [
+      "cartesia-ai-69405c",
+      "Cartesia",
+      "https://www.cartesia.ai/",
+      "Voice AI models; sleek research-flavored landing.",
+      [
+        "ai",
+        "saas",
+        "dev"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "cerebras-ai-e331b6",
+      "Cerebras",
+      "https://www.cerebras.ai/",
+      "Wafer-scale AI compute; bold technical branding.",
+      [
+        "ai",
+        "hardware",
+        "saas"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "charm-land-3f8f8c",
+      "Charm",
+      "https://charm.land/",
+      "Terminal tooling with taste; TUIs as brand.",
+      [
+        "dev",
+        "oss",
+        "tool",
+        "playful"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "cloudflare-com-375fc9",
+      "Cloudflare",
+      "https://www.cloudflare.com/",
+      "Internet infrastructure; the reference for scale.",
+      [
+        "cloud",
+        "dev",
+        "saas",
+        "global"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "cobit-solutions-com-en-d34db5",
+      "Cobit Solutions",
+      "https://cobit-solutions.com/en",
+      "Business software vendor; practical B2B pages.",
+      [
+        "saas",
+        "tool",
+        "dev"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "cocowyo-com-8c5a24",
+      "Coco Wyo",
+      "https://cocowyo.com/",
+      "Cozy coloring brand; gentle, playful commerce.",
+      [
+        "playful",
+        "ecommerce",
+        "colorful"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "codiste-com-711423",
+      "Codiste",
+      "https://www.codiste.com",
+      "Dev agency landing; clear services storytelling.",
+      [
+        "agency",
+        "ai",
+        "dev"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "cofounder-co-ed14fd",
+      "Cofounder",
+      "https://cofounder.co/",
+      "Startup product pitch; confident, minimal type.",
+      [
+        "minimal",
+        "saas"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "colin-day-f3a95e",
+      "colin.day",
+      "https://colin.day/",
+      "Personal site; tiny, sharp, ownable.",
+      [
+        "minimal",
+        "dev"
+      ],
+      "portfolios-creative",
+      false
+    ],
+    [
+      "concept-catering-de-14a826",
+      "Concept Catering",
+      "https://www.concept-catering.de/",
+      "German caterers; refined event presentation.",
+      [
+        "food",
+        "minimal",
+        "editorial"
+      ],
+      "food-beverage",
+      false
+    ],
+    [
+      "conductor-build-f18dfe",
+      "Conductor",
+      "https://www.conductor.build/",
+      "Claude Code manager; tidy multi-agent UI.",
+      [
+        "ai",
+        "dev",
+        "tool"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "context-dev-fd7322",
+      "Context",
+      "https://www.context.dev/",
+      "Dev tool; lean, terminal-flavored landing.",
+      [
+        "dev",
+        "ai",
+        "saas"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "corticallabs-com-5a5f2f",
+      "Cortical Labs",
+      "https://corticallabs.com/",
+      "Biological computers; wild frontier research story.",
+      [
+        "ai",
+        "hardware"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "system76-com-cosmic-6cc960",
+      "COSMIC",
+      "https://system76.com/cosmic",
+      "System76's Rust desktop; bold open DE design.",
+      [
+        "oss",
+        "dev",
+        "hardware"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "crabnebula-dev-b5ddb0",
+      "CrabNebula",
+      "https://crabnebula.dev/",
+      "Rust and DX tooling company; sharp open-source branding.",
+      [
+        "oss",
+        "dev",
+        "tool"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "datamanics-co-tz-86ade0",
+      "Datamanics",
+      "https://datamanics.co.tz/",
+      "Dar data and software shop; practical services.",
+      [
+        "tanzania",
+        "dev",
+        "africa"
+      ],
+      "local-tanzania",
+      false
+    ],
+    [
+      "daytona-io-6c417f",
+      "Daytona",
+      "https://www.daytona.io/",
+      "Dev environments; fast, dark infra marketing.",
+      [
+        "dev",
+        "cloud",
+        "oss",
+        "tool"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "deckfamilyfarm-com-d31855",
+      "Deck Family Farm",
+      "https://www.deckfamilyfarm.com/",
+      "Regenerative family farm; honest pastoral layout.",
+      [
+        "farm",
+        "food",
+        "editorial"
+      ],
+      "agriculture-farms",
+      false
+    ],
+    [
+      "deepinfra-com-a2043b",
+      "DeepInfra",
+      "https://deepinfra.com/",
+      "Model inference API; plain, cheap, developer-first.",
+      [
+        "ai",
+        "dev",
+        "cloud"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "deepnote-com-9bb652",
+      "Deepnote",
+      "https://deepnote.com/",
+      "Data notebooks; collaborative, polished product tour.",
+      [
+        "saas",
+        "dev",
+        "tool"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "deepseek-com-en-harness-ef05ae",
+      "DeepSeek Harness",
+      "https://www.deepseek.com/en/harness/",
+      "DeepSeek agent harness writeup; technical reading.",
+      [
+        "ai",
+        "dev"
+      ],
+      "reading",
+      false
+    ],
+    [
+      "deloitte-com-tz-en-html-986400",
+      "Deloitte Tanzania",
+      "https://www.deloitte.com/tz/en.html",
+      "Big Four, local lens; polished advisory pages.",
+      [
+        "tanzania",
+        "africa",
+        "global"
+      ],
+      "local-tanzania",
+      false
+    ],
+    [
+      "domyn-com-2c383a",
+      "Domyn",
+      "https://www.domyn.com/",
+      "AI company; sleek enterprise positioning.",
+      [
+        "ai",
+        "saas"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "dpogroup-com-290220",
+      "DPO Group",
+      "https://dpogroup.com/",
+      "African payment gateway; practical merchant pages.",
+      [
+        "fintech",
+        "africa",
+        "saas"
+      ],
+      "fintech",
+      false
+    ],
+    [
+      "e2b-dev-57e39f",
+      "E2B",
+      "https://e2b.dev/",
+      "Sandboxes for AI agents; hacker-flavored infra.",
+      [
+        "dev",
+        "ai",
+        "oss",
+        "cloud"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "eacop-com-64a426",
+      "EACOP",
+      "https://www.eacop.com/",
+      "Pipeline project; corporate infrastructure comms.",
+      [
+        "tanzania",
+        "africa"
+      ],
+      "local-tanzania",
+      false
+    ],
+    [
+      "earendil-com-f95aec",
+      "Earendil",
+      "https://earendil.com/",
+      "unclassified - revisit.",
+      [
+        "reference"
+      ],
+      "reading",
+      false
+    ],
+    [
+      "edenmoor-com-b4d47a",
+      "Edenmoor",
+      "https://www.edenmoor.com/",
+      "Farm estate; calm pastoral branding.",
+      [
+        "farm",
+        "minimal"
+      ],
+      "agriculture-farms",
+      false
+    ],
+    [
+      "egui-rs-9cdca4",
+      "egui",
+      "https://www.egui.rs/",
+      "Immediate-mode GUI in Rust; fast to ship.",
+      [
+        "dev",
+        "oss",
+        "tool"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "eleuther-ai-b6bb4c",
+      "EleutherAI",
+      "https://www.eleuther.ai",
+      "Open-source AI research collective; plain and honest.",
+      [
+        "ai",
+        "oss",
+        "dev"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "encodeai-org-890d79",
+      "Encode AI",
+      "https://encodeai.org/",
+      "AI policy org; advocacy with clean civic design.",
+      [
+        "ai",
+        "nonprofit",
+        "reference"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "ente-com-a8fe71",
+      "Ente",
+      "https://ente.com/",
+      "End-to-end encrypted photos; privacy with polish.",
+      [
+        "privacy",
+        "oss",
+        "minimal",
+        "tool"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "envestnet-com-10fd2a",
+      "Envestnet",
+      "https://www.envestnet.com/",
+      "Wealth-tech platform; corporate but refined.",
+      [
+        "fintech",
+        "saas",
+        "global"
+      ],
+      "fintech",
+      false
+    ],
+    [
+      "exida-com-0fefda",
+      "exida",
+      "https://www.exida.com/",
+      "Functional safety firm; dense spec-heavy corporate site.",
+      [
+        "hardware",
+        "reference"
+      ],
+      "corporate-defence",
+      false
+    ],
+    [
+      "facetinteractive-com-ec0503",
+      "Facet Interactive",
+      "https://facetinteractive.com/",
+      "Interactive studio; refined case-study design.",
+      [
+        "agency",
+        "minimal",
+        "editorial"
+      ],
+      "portfolios-creative",
+      false
+    ],
+    [
+      "fair-io-5b10b2",
+      "Fair",
+      "https://fair.io/",
+      "unclassified - revisit.",
+      [
+        "reference"
+      ],
+      "reading",
+      false
+    ],
+    [
+      "fandom-com-188960",
+      "Fandom",
+      "https://www.fandom.com/",
+      "Wiki empire; massive community knowledge base.",
+      [
+        "reference",
+        "global",
+        "playful"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "farmafrica-org-f12179",
+      "Farm Africa",
+      "https://www.farmafrica.org/",
+      "Agri NGO; credible field programs, clear comms.",
+      [
+        "farm",
+        "nonprofit",
+        "africa"
+      ],
+      "agriculture-farms",
+      false
+    ],
+    [
+      "fawetanzania-or-tz-921228",
+      "FAWE Tanzania",
+      "https://fawetanzania.or.tz/",
+      "Girls' education NGO; mission-driven local chapter.",
+      [
+        "tanzania",
+        "nonprofit",
+        "education",
+        "africa"
+      ],
+      "education",
+      false
+    ],
+    [
+      "fe-training-5dff24",
+      "FE Training",
+      "https://www.fe.training/",
+      "Financial engineering training; deep structured learning.",
+      [
+        "education",
+        "fintech",
+        "reference"
+      ],
+      "education",
+      false
+    ],
+    [
+      "firstbase-io-61be78",
+      "Firstbase",
+      "https://www.firstbase.io/",
+      "Company formation and banking; crisp founder onboarding.",
+      [
+        "fintech",
+        "saas",
+        "minimal"
+      ],
+      "fintech",
+      false
+    ],
+    [
+      "flashnet-co-tz-exotel-166820",
+      "Flashnet Exotel",
+      "https://flashnet.co.tz/exotel/",
+      "Tanzanian network firm reselling cloud telephony.",
+      [
+        "tanzania",
+        "cloud",
+        "africa"
+      ],
+      "local-tanzania",
+      false
+    ],
+    [
+      "flexjobs-com-ac8976",
+      "FlexJobs",
+      "https://www.flexjobs.com/",
+      "Remote job board; functional and calm.",
+      [
+        "reference",
+        "tool",
+        "global"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "flinks-com-daab29",
+      "Flinks",
+      "https://www.flinks.com/",
+      "Open banking data; enterprise API pages.",
+      [
+        "fintech",
+        "saas",
+        "dev"
+      ],
+      "fintech",
+      false
+    ],
+    [
+      "flint-com-724328",
+      "Flint",
+      "https://www.flint.com/",
+      "unclassified - revisit.",
+      [
+        "reference"
+      ],
+      "reading",
+      false
+    ],
+    [
+      "fly-io-f38ec5",
+      "Fly.io",
+      "https://fly.io/",
+      "Infra marketing with actual taste; docs-like vibe.",
+      [
+        "dev",
+        "cloud",
+        "saas",
+        "dark"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "free3d-com-4c4da3",
+      "Free3D",
+      "https://free3d.com/",
+      "Free 3D model archive; useful asset source.",
+      [
+        "tool",
+        "reference",
+        "global"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "future-processing-com-2456b7",
+      "Future Processing",
+      "https://www.future-processing.com/",
+      "Software house; enterprise-grade agency site.",
+      [
+        "agency",
+        "dev",
+        "global"
+      ],
+      "portfolios-creative",
+      false
+    ],
+    [
+      "curved-rambutan-a71-notion-site-gci-world-2026-september-student-guide-971cfa7cece78245925781c15c64559b-fedbfd",
+      "GCI World 2026 Student Guide",
+      "https://curved-rambutan-a71.notion.site/GCI-World-2026-September-Student-Guide-971cfa7cece78245925781c15c64559b",
+      "Student guide doc; keep for reference.",
+      [
+        "education",
+        "reference"
+      ],
+      "reading",
+      false
+    ],
+    [
+      "generalintelligencecompany-com-d63016",
+      "General Intelligence Company",
+      "https://www.generalintelligencecompany.com/",
+      "AI outfit; sharp, modern product landing.",
+      [
+        "ai",
+        "minimal",
+        "global"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "getmyboat-com-7162fe",
+      "GetMyBoat",
+      "https://www.getmyboat.com/",
+      "Boat rental marketplace; map-first browsing done well.",
+      [
+        "ecommerce",
+        "global"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "ggcatering-com-7ae8f6",
+      "GG Catering",
+      "https://www.ggcatering.com/",
+      "Catering service; appetizing event galleries.",
+      [
+        "food",
+        "editorial"
+      ],
+      "food-beverage",
+      false
+    ],
+    [
+      "glovoapp-com-en-8e95de",
+      "Glovo",
+      "https://glovoapp.com/en",
+      "Delivery app marketing; energetic color-blocked sections.",
+      [
+        "food",
+        "ecommerce",
+        "colorful",
+        "global"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "aistudio-google-com-welcome-ebc169",
+      "Google AI Studio",
+      "https://aistudio.google.com/welcome",
+      "Playground for Gemini; fastest way to test prompts.",
+      [
+        "ai",
+        "tool",
+        "dev",
+        "global"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "labs-google-c77528",
+      "Google Labs",
+      "https://labs.google/",
+      "Google's experiments hub; playful product grid.",
+      [
+        "ai",
+        "global",
+        "playful"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "gpui-kit-com-62cac7",
+      "GPUI Kit",
+      "https://gpui-kit.com/",
+      "Zed's GPUI components; native UI kit for Rust.",
+      [
+        "dev",
+        "oss",
+        "tool",
+        "minimal"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "greatlakesfarms-ca-f7f36a",
+      "Great Lakes Farms",
+      "https://www.greatlakesfarms.ca/",
+      "Orchard farm; cheerful apple-season marketing.",
+      [
+        "farm",
+        "food",
+        "playful"
+      ],
+      "agriculture-farms",
+      false
+    ],
+    [
+      "gusto-com-e88eee",
+      "Gusto",
+      "https://gusto.com/",
+      "Payroll and HR; friendly, human SaaS marketing.",
+      [
+        "saas",
+        "fintech",
+        "playful",
+        "light"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "habari-co-tz-01b03d",
+      "Habari",
+      "https://www.habari.co.tz/",
+      "Tanzanian telecom group; corporate but local.",
+      [
+        "tanzania",
+        "africa"
+      ],
+      "local-tanzania",
+      false
+    ],
+    [
+      "handong-edu-eng-4ec47b",
+      "Handong Global University",
+      "https://www.handong.edu/eng/",
+      "Korean university portal; tidy academic layout.",
+      [
+        "education",
+        "global"
+      ],
+      "education",
+      false
+    ],
+    [
+      "hbsp-harvard-edu-38557d",
+      "Harvard Business Publishing",
+      "https://hbsp.harvard.edu/",
+      "Harvard case studies; serious academic storefront.",
+      [
+        "education",
+        "reference",
+        "global"
+      ],
+      "education",
+      false
+    ],
+    [
+      "helpware-com-f1c969",
+      "Helpware",
+      "https://helpware.com/",
+      "Outsourced support; polished BPO marketing.",
+      [
+        "saas",
+        "agency"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "heyclicky-com-0588a8",
+      "Hey Clicky",
+      "https://www.heyclicky.com/",
+      "Little interactive toy; cursor and click delight.",
+      [
+        "playful",
+        "cursor"
+      ],
+      "portfolios-creative",
+      false
+    ],
+    [
+      "hubspot-com-b3f292",
+      "HubSpot",
+      "https://www.hubspot.com/",
+      "Marketing suite; orange brand done at scale.",
+      [
+        "saas",
+        "colorful",
+        "playful",
+        "global"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "hugoinc-com-501402",
+      "Hugo",
+      "https://hugoinc.com/",
+      "unclassified - revisit.",
+      [
+        "reference"
+      ],
+      "reading",
+      false
+    ],
+    [
+      "theiacp-org-51582d",
+      "IACP",
+      "https://www.theiacp.org/",
+      "Police leadership association; formal institutional site.",
+      [
+        "gov",
+        "defence",
+        "global"
+      ],
+      "corporate-defence",
+      false
+    ],
+    [
+      "icann-org-en-16c754",
+      "ICANN",
+      "https://www.icann.org/en",
+      "Internet governance body; dry but authoritative.",
+      [
+        "gov",
+        "reference",
+        "global"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "iced-rs-9a8606",
+      "Iced",
+      "https://iced.rs/",
+      "Rust GUI library; Elm-inspired and tidy.",
+      [
+        "dev",
+        "oss",
+        "tool"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "book-iced-rs-f9fa75",
+      "Iced Book",
+      "https://book.iced.rs/",
+      "Iced GUI book; Rust UI in chaptered docs.",
+      [
+        "dev",
+        "oss",
+        "education",
+        "reference"
+      ],
+      "education",
+      false
+    ],
+    [
+      "ideogram-ai-6003dc",
+      "Ideogram",
+      "https://ideogram.ai/",
+      "Image generation that actually nails typography.",
+      [
+        "ai",
+        "saas",
+        "playful"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "ifsconsulting-co-tz-c1f50f",
+      "IFS Consulting",
+      "https://ifsconsulting.co.tz/",
+      "Dar consulting firm; straightforward corporate pages.",
+      [
+        "tanzania",
+        "africa"
+      ],
+      "local-tanzania",
+      false
+    ],
+    [
+      "ikea-com-e5153e",
+      "IKEA",
+      "https://www.ikea.com/",
+      "Retail giant; product and wayfinding patterns worth study.",
+      [
+        "ecommerce",
+        "global",
+        "light"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "eservices-immigration-go-tz-online-web-passport-f997ad",
+      "Immigration Passport Services",
+      "https://eservices.immigration.go.tz/online/web/passport",
+      "Passport application portal; government forms flow.",
+      [
+        "tanzania",
+        "gov",
+        "africa"
+      ],
+      "local-tanzania",
+      false
+    ],
+    [
+      "inference-net-509aaa",
+      "Inference.net",
+      "https://inference.net/",
+      "GPU inference provider; straightforward dev pricing.",
+      [
+        "ai",
+        "cloud",
+        "dev",
+        "saas"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "innocentmasuki-me-f67927",
+      "Innocent Masuki",
+      "https://innocentmasuki.me/",
+      "Software engineer from Dar es Salaam, Tanzania, with expertise in front-end development (React, React Native, Swift, Kotlin), TypeScript, and various technologies. Currently working at Jigsol Applied Intelligence in London.",
+      [
+        "developer",
+        "portfolio",
+        "frontend",
+        "tanzania",
+        "software-engineer"
+      ],
+      "portfolios-creative",
+      false
+    ],
+    [
+      "jpmorgan-com-global-403015",
+      "J.P. Morgan",
+      "https://www.jpmorgan.com/global",
+      "Banking giant; dense, disciplined finance UI.",
+      [
+        "fintech",
+        "global"
+      ],
+      "fintech",
+      false
+    ],
+    [
+      "jikan-moe-e8a38d",
+      "Jikan",
+      "https://jikan.moe/",
+      "Unofficial MyAnimeList API; clean open data.",
+      [
+        "dev",
+        "oss",
+        "reference"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "juicepress-com-b6cd0f",
+      "Juice Press",
+      "https://www.juicepress.com/",
+      "Juice brand; loud, confident retail energy.",
+      [
+        "food",
+        "colorful",
+        "playful"
+      ],
+      "food-beverage",
+      false
+    ],
+    [
+      "justsketch-me-90c19a",
+      "JustSketchMe",
+      "https://justsketch.me/",
+      "Poseable figure tool; handy for artists.",
+      [
+        "tool",
+        "playful",
+        "dev"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "kilo-ai-02b31d",
+      "Kilo",
+      "https://kilo.ai/",
+      "AI coding platform; agent marketplace energy.",
+      [
+        "ai",
+        "dev",
+        "saas"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "kilo-ai-cli-b2c98a",
+      "Kilo CLI",
+      "https://kilo.ai/cli",
+      "Kilo's CLI; agents in the terminal.",
+      [
+        "ai",
+        "dev",
+        "tool"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "kimi-com-code-en-76c9b5",
+      "Kimi Code",
+      "https://www.kimi.com/code/en",
+      "Kimi's coding agent; clean dev-facing landing.",
+      [
+        "ai",
+        "dev",
+        "saas"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "kobotoolbox-org-2cc67d",
+      "KoboToolbox",
+      "https://www.kobotoolbox.org/",
+      "Field data collection toolkit; humanitarian and free.",
+      [
+        "tool",
+        "nonprofit",
+        "oss",
+        "reference"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "kpmg-com-xx-en-html-073b83",
+      "KPMG",
+      "https://kpmg.com/xx/en.html",
+      "Big Four global; sober professional identity at scale.",
+      [
+        "global",
+        "editorial"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "lance-alexander-net-c9ea56",
+      "Lance Alexander",
+      "https://www.lance-alexander.net/",
+      "Recruitment firm; clean executive branding.",
+      [
+        "agency",
+        "minimal"
+      ],
+      "portfolios-creative",
+      false
+    ],
+    [
+      "land-book-com-dc91d1",
+      "Land-book",
+      "https://land-book.com/",
+      "Landing page gallery; hand-picked design references.",
+      [
+        "reference",
+        "minimal",
+        "tool"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "learn-anything-xyz-dc0686",
+      "Learn Anything",
+      "https://learn-anything.xyz",
+      "Maps of what to learn; exactly what it says.",
+      [
+        "education",
+        "oss",
+        "tool",
+        "minimal"
+      ],
+      "education",
+      true
+    ],
+    [
+      "learn-anything-xyz-django-046fbf",
+      "Learn Anything: Django",
+      "https://learn-anything.xyz/django",
+      "Django path; structured learning graph.",
+      [
+        "education",
+        "dev",
+        "reference"
+      ],
+      "education",
+      false
+    ],
+    [
+      "learning-rust-github-io-890c03",
+      "Learning Rust",
+      "https://learning-rust.github.io/",
+      "Rust from scratch; gentle structured chapters.",
+      [
+        "dev",
+        "education",
+        "reference"
+      ],
+      "education",
+      false
+    ],
+    [
+      "learning-rust-github-io-labs-building-a-containerized-restful-api-d37483",
+      "Learning Rust Labs",
+      "https://learning-rust.github.io/labs/building-a-containerized-restful-api/",
+      "Containerized Rust API lab; hands-on walkthrough.",
+      [
+        "dev",
+        "education",
+        "reference"
+      ],
+      "education",
+      false
+    ],
+    [
+      "liners-com-632d1f",
+      "Liners",
+      "https://liners.com/",
+      "AI reading assistant; highlight-and-summarize tool.",
+      [
+        "ai",
+        "tool",
+        "saas"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "lockheedmartin-com-7faa91",
+      "Lockheed Martin",
+      "https://www.lockheedmartin.com/",
+      "Classic defence contractor; structured and serious.",
+      [
+        "defence",
+        "gov"
+      ],
+      "corporate-defence",
+      false
+    ],
+    [
+      "lucumr-pocoo-org-f5860b",
+      "Lucumr",
+      "https://lucumr.pocoo.org/",
+      "Armin Ronacher's blog; essential longform on software.",
+      [
+        "dev",
+        "editorial",
+        "oss"
+      ],
+      "reading",
+      false
+    ],
+    [
+      "lukecombs-com-78379e",
+      "Luke Combs",
+      "https://www.lukecombs.com/",
+      "Country star site; tour-first music marketing.",
+      [
+        "editorial",
+        "playful"
+      ],
+      "portfolios-creative",
+      false
+    ],
+    [
+      "lummi-ai-a3929c",
+      "Lummi",
+      "https://www.lummi.ai/",
+      "AI stock image library; generous and fast.",
+      [
+        "ai",
+        "tool"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "ports-macports-org-fd1100",
+      "MacPorts Ports",
+      "https://ports.macports.org/",
+      "Package browser; utilitarian dev reference.",
+      [
+        "dev",
+        "oss",
+        "reference",
+        "tool"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "webflow-com-made-in-webflow-agriculture-bcc893",
+      "Made in Webflow: Agriculture",
+      "https://webflow.com/made-in-webflow/agriculture",
+      "Hand-picked farm sites built in Webflow.",
+      [
+        "reference",
+        "farm",
+        "tool"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "magiclandfarms-com-f43983",
+      "Magicland Farms",
+      "https://www.magiclandfarms.com/",
+      "Family farm market; friendly seasonal info.",
+      [
+        "farm",
+        "food",
+        "playful"
+      ],
+      "agriculture-farms",
+      false
+    ],
+    [
+      "malloftheemirates-com-en-e934d2",
+      "Mall of the Emirates",
+      "https://www.malloftheemirates.com/en",
+      "Mall site; store directories and wayfinding patterns.",
+      [
+        "ecommerce",
+        "global"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "manka-tz-7a3748",
+      "Manka",
+      "https://manka.tz/",
+      "Tanzanian brand; promising local site.",
+      [
+        "tanzania",
+        "africa"
+      ],
+      "local-tanzania",
+      false
+    ],
+    [
+      "mariestopes-or-tz-364034",
+      "Marie Stopes Tanzania",
+      "https://www.mariestopes.or.tz/",
+      "Health nonprofit; warm, accessible local site.",
+      [
+        "tanzania",
+        "nonprofit",
+        "africa"
+      ],
+      "local-tanzania",
+      false
+    ],
+    [
+      "meetkai-com-d7f571",
+      "MeetKai",
+      "https://meetkai.com/",
+      "Conversational AI; friendly product tour.",
+      [
+        "ai",
+        "saas"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "mentalmodels-co-48ccf0",
+      "Mental Models",
+      "https://mentalmodels.co/",
+      "Mental models reference; clear thinking tool.",
+      [
+        "reference",
+        "reading"
+      ],
+      "reading",
+      false
+    ],
+    [
+      "mercury-com-48b66f",
+      "Mercury",
+      "https://mercury.com/",
+      "Startup banking; the calm, precise fintech look.",
+      [
+        "fintech",
+        "saas",
+        "minimal"
+      ],
+      "fintech",
+      false
+    ],
+    [
+      "methodfi-com-42d868",
+      "Method",
+      "https://methodfi.com/",
+      "Debt repayment API; clean modern fintech pitch.",
+      [
+        "fintech",
+        "saas",
+        "dev"
+      ],
+      "fintech",
+      false
+    ],
+    [
+      "micron-com-e1b7fa",
+      "Micron",
+      "https://www.micron.com/",
+      "Memory chip maker; precise engineering corporate site.",
+      [
+        "hardware",
+        "global"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "mdx-ac-uk-a58d48",
+      "Middlesex University",
+      "https://www.mdx.ac.uk/",
+      "London university; solid course marketing.",
+      [
+        "education",
+        "global"
+      ],
+      "education",
+      false
+    ],
+    [
+      "mindcloud-co-3d2516",
+      "MindCloud",
+      "https://mindcloud.co/",
+      "Integration platform; tidy B2B pitch.",
+      [
+        "saas",
+        "tool",
+        "dev"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "minimax-io-bbc6af",
+      "MiniMax",
+      "https://www.minimax.io/",
+      "Chinese AI lab; slick global product pages.",
+      [
+        "ai",
+        "saas",
+        "global"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "mirko-in-ua-31b80e",
+      "mirko.in.ua",
+      "https://mirko.in.ua/",
+      "Personal dev page; small and direct.",
+      [
+        "minimal",
+        "dev"
+      ],
+      "portfolios-creative",
+      false
+    ],
+    [
+      "miro-com-c533f6",
+      "Miro",
+      "https://miro.com/",
+      "Collaboration canvas; friendly colorful SaaS marketing.",
+      [
+        "saas",
+        "tool",
+        "colorful",
+        "playful"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "morganwallen-com-home-8ddb9e",
+      "Morgan Wallen",
+      "https://morganwallen.com/home/",
+      "Artist site; bold tour and merch push.",
+      [
+        "editorial",
+        "global"
+      ],
+      "portfolios-creative",
+      false
+    ],
+    [
+      "mx-com-54121c",
+      "MX",
+      "https://www.mx.com/",
+      "Financial data platform; quiet enterprise polish.",
+      [
+        "fintech",
+        "saas",
+        "dev"
+      ],
+      "fintech",
+      false
+    ],
+    [
+      "neal-fun-f59bf4",
+      "Neal.fun",
+      "https://neal.fun/",
+      "Web toys done right; endless playful experiments.",
+      [
+        "playful",
+        "dev",
+        "colorful"
+      ],
+      "portfolios-creative",
+      false
+    ],
+    [
+      "nelahealthcare-com-2fd3cb",
+      "Nela Healthcare",
+      "https://nelahealthcare.com/",
+      "unclassified - revisit.",
+      [
+        "reference"
+      ],
+      "reading",
+      false
+    ],
+    [
+      "netpoa-com-ad874b",
+      "NetPoa",
+      "https://netpoa.com/",
+      "Dar ISP; direct packages and pricing.",
+      [
+        "tanzania",
+        "africa"
+      ],
+      "local-tanzania",
+      false
+    ],
+    [
+      "selfservice-nhif-or-tz-home-1d314c",
+      "NHIF Self Service",
+      "https://selfservice.nhif.or.tz/home",
+      "Government self-service portal; practical forms.",
+      [
+        "tanzania",
+        "gov",
+        "africa"
+      ],
+      "local-tanzania",
+      false
+    ],
+    [
+      "nilipe-co-tz-356998",
+      "Nilipe",
+      "https://nilipe.co.tz/",
+      "Swahili-named payments play; watch this space.",
+      [
+        "tanzania",
+        "africa",
+        "fintech"
+      ],
+      "local-tanzania",
+      false
+    ],
+    [
+      "nixos-org-c5dad3",
+      "NixOS",
+      "https://nixos.org/",
+      "Reproducible OS; docs-driven, principled site.",
+      [
+        "oss",
+        "dev",
+        "reference",
+        "minimal"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "nmbbank-co-tz-d5323c",
+      "NMB Bank",
+      "https://www.nmbbank.co.tz/",
+      "Tanzania's bank; practical everyday banking UI.",
+      [
+        "fintech",
+        "tanzania",
+        "africa"
+      ],
+      "fintech",
+      false
+    ],
+    [
+      "nourishcoldpressed-com-220074",
+      "Nourish Cold Pressed",
+      "https://nourishcoldpressed.com/",
+      "Cold-pressed juice; clean wellness branding.",
+      [
+        "food",
+        "minimal"
+      ],
+      "food-beverage",
+      false
+    ],
+    [
+      "nvchad-com-fd964b",
+      "NvChad",
+      "https://nvchad.com/",
+      "Neovim config; fast, beautiful terminal setup.",
+      [
+        "dev",
+        "oss",
+        "minimal",
+        "tool",
+        "dark"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "nekterjuicebar-com-37d09d",
+      "Nékter Juice Bar",
+      "https://www.nekterjuicebar.com/",
+      "Juice bar chain; fresh, colorful franchise marketing.",
+      [
+        "food",
+        "colorful",
+        "playful"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "odoo-com-8dadd6",
+      "Odoo",
+      "https://www.odoo.com/",
+      "Open ERP suite; clean modular product pages.",
+      [
+        "saas",
+        "oss",
+        "tool"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "onorca-dev-267b72",
+      "OnOrca",
+      "https://www.onorca.dev/",
+      "Agent orchestration workspace; promising dev tool.",
+      [
+        "dev",
+        "ai",
+        "tool"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "opensourcepledge-com-ea4b56",
+      "Open Source Pledge",
+      "https://opensourcepledge.com/",
+      "Funding pledge for OSS; simple, principled page.",
+      [
+        "oss",
+        "reference",
+        "minimal"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "openai-com-codex-a4a957",
+      "OpenAI Codex",
+      "https://openai.com/codex/",
+      "OpenAI's coding agent; big-lab product polish.",
+      [
+        "ai",
+        "dev",
+        "saas"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "opencode-ai-22157c",
+      "OpenCode",
+      "https://opencode.ai/",
+      "Open coding agent; the terminal AI workhorse.",
+      [
+        "ai",
+        "dev",
+        "oss",
+        "tool"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "palantir-com-4ff322",
+      "Palantir",
+      "https://www.palantir.com",
+      "Dark industrial data platform; the defence aesthetic to beat.",
+      [
+        "defence",
+        "dark",
+        "ai",
+        "saas"
+      ],
+      "corporate-defence",
+      true
+    ],
+    [
+      "drinkpedals-com-b7bb7d",
+      "Pedals",
+      "https://drinkpedals.com/",
+      "Non-dairy milk; bright fun packaging site.",
+      [
+        "food",
+        "playful",
+        "colorful"
+      ],
+      "food-beverage",
+      false
+    ],
+    [
+      "pitech-co-tz-81a849",
+      "PI Tech",
+      "https://pitech.co.tz/",
+      "Dar-based IT firm; no-frills services layout.",
+      [
+        "tanzania",
+        "dev",
+        "africa"
+      ],
+      "local-tanzania",
+      false
+    ],
+    [
+      "picocss-com-88dd2a",
+      "Pico CSS",
+      "https://picocss.com/",
+      "Classless CSS framework; minimalism as a feature.",
+      [
+        "dev",
+        "oss",
+        "minimal",
+        "tool"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "pinetools-com-invert-image-colors-7332a3",
+      "PineTools: Invert Colors",
+      "https://pinetools.com/invert-image-colors",
+      "Tiny online utilities; utilitarian tool pages.",
+      [
+        "tool",
+        "reference"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "pingo-ai-fa9f8f",
+      "Pingo AI",
+      "https://pingo.ai/",
+      "AI product; clean, modern pitch page.",
+      [
+        "ai",
+        "saas"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "pinnacleconsultingroup-co-ke-bb7439",
+      "Pinnacle Consulting Group",
+      "https://pinnacleconsultingroup.co.ke/",
+      "Kenyan consultancy; straightforward corporate identity.",
+      [
+        "kenya",
+        "africa",
+        "agency"
+      ],
+      "portfolios-creative",
+      false
+    ],
+    [
+      "plaid-com-en-gb-239872",
+      "Plaid",
+      "https://plaid.com/en-gb/",
+      "Bank API standard; developer-first finance design.",
+      [
+        "fintech",
+        "saas",
+        "dev"
+      ],
+      "fintech",
+      false
+    ],
+    [
+      "planetscale-com-11eae4",
+      "PlanetScale",
+      "https://planetscale.com/",
+      "Serverless MySQL; crisp developer infra brand.",
+      [
+        "saas",
+        "dev",
+        "cloud"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "platinumcredit-co-tz-d0a19c",
+      "Platinum Credit",
+      "https://platinumcredit.co.tz/",
+      "East African microloans; direct service pages.",
+      [
+        "fintech",
+        "tanzania",
+        "africa"
+      ],
+      "local-tanzania",
+      false
+    ],
+    [
+      "pmbet-co-tz-sw-home-97b3d6",
+      "PMBet",
+      "https://pmbet.co.tz/sw/home",
+      "Swahili betting portal; quick local flows.",
+      [
+        "tanzania",
+        "africa",
+        "playful"
+      ],
+      "local-tanzania",
+      false
+    ],
+    [
+      "ponteminnovations-ca-a2b1c5",
+      "Pontem Innovations",
+      "https://www.ponteminnovations.ca/",
+      "unclassified - revisit.",
+      [
+        "reference"
+      ],
+      "reading",
+      false
+    ],
+    [
+      "poolside-ai-3a0231",
+      "Poolside",
+      "https://poolside.ai",
+      "AI code models; sleek dark landing.",
+      [
+        "ai",
+        "dark",
+        "saas"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "porkbun-com-ff6515",
+      "Porkbun",
+      "https://porkbun.com/",
+      "Domain registrar with a playful, distinct brand.",
+      [
+        "tool",
+        "playful",
+        "dev"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "racing-porsche-com-63d3f9",
+      "Porsche Racing",
+      "https://racing.porsche.com/?locale=en",
+      "Motorsport storytelling; cinematic scroll-driven pages.",
+      [
+        "cinematic",
+        "motion",
+        "scroll-driven",
+        "editorial",
+        "dark"
+      ],
+      "landing-pages",
+      true
+    ],
+    [
+      "positivelygrownllc-com-a70075",
+      "Positively Grown",
+      "https://www.positivelygrownllc.com/",
+      "Small grower; simple, sincere farm page.",
+      [
+        "farm",
+        "food",
+        "minimal"
+      ],
+      "agriculture-farms",
+      false
+    ],
+    [
+      "powerbiconsultingservices-com-2f1ac9",
+      "Power BI Consulting Services",
+      "https://powerbiconsultingservices.com/",
+      "BI consultancy; niche services, dashboards focus.",
+      [
+        "saas",
+        "agency",
+        "tool"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "powercomputers-co-tz-30999a",
+      "Power Computers",
+      "https://powercomputers.co.tz/",
+      "Local tech retailer; dense product catalogue.",
+      [
+        "tanzania",
+        "hardware",
+        "ecommerce",
+        "africa"
+      ],
+      "local-tanzania",
+      false
+    ],
+    [
+      "primefold-ai-418f3e",
+      "Primefold",
+      "https://primefold.ai/",
+      "AI tool; compact modern launch page.",
+      [
+        "ai",
+        "saas"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "protopie-io-07afab",
+      "ProtoPie",
+      "https://www.protopie.io/",
+      "Prototyping tool; motion-first product story.",
+      [
+        "tool",
+        "motion",
+        "saas"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "purelandorganic-com-6413d0",
+      "Pure Land Organic",
+      "https://www.purelandorganic.com/",
+      "Organic farm; earthy, straightforward offering.",
+      [
+        "farm",
+        "food"
+      ],
+      "agriculture-farms",
+      false
+    ],
+    [
+      "pygments-org-bb9ed6",
+      "Pygments",
+      "https://pygments.org/",
+      "Syntax highlighter; workhorse of code colors.",
+      [
+        "dev",
+        "oss",
+        "reference",
+        "tool"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "quasar-dev-290a59",
+      "Quasar",
+      "https://quasar.dev/",
+      "Vue framework; thorough docs and component kit.",
+      [
+        "dev",
+        "oss",
+        "tool"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "qwen-ai-home-42c801",
+      "Qwen",
+      "https://qwen.ai/home",
+      "Alibaba's open models; research-brand landing.",
+      [
+        "ai",
+        "saas",
+        "global"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "myradish-com-b6c79e",
+      "Radish",
+      "https://www.myradish.com/",
+      "unclassified - revisit.",
+      [
+        "reference"
+      ],
+      "reading",
+      false
+    ],
+    [
+      "realtor-ca-ec9fe8",
+      "Realtor.ca",
+      "https://www.realtor.ca/",
+      "Canadian listings; map-driven search UX reference.",
+      [
+        "ecommerce",
+        "global"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "reenbit-com-c2c809",
+      "Reenbit",
+      "https://reenbit.com/",
+      "Software house; modern studio landing.",
+      [
+        "agency",
+        "dev"
+      ],
+      "portfolios-creative",
+      false
+    ],
+    [
+      "reflex-dev-21d328",
+      "Reflex",
+      "https://reflex.dev/",
+      "Pure-Python web apps; framework done cleanly.",
+      [
+        "dev",
+        "oss",
+        "tool"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "relayfi-com-60098c",
+      "Relay",
+      "https://relayfi.com/",
+      "Business banking; friendly, clear money UI.",
+      [
+        "fintech",
+        "saas",
+        "minimal"
+      ],
+      "fintech",
+      false
+    ],
+    [
+      "relayevals-com-a3ebb9",
+      "Relay Evals",
+      "https://relayevals.com/",
+      "LLM eval tooling; pragmatic testing reference.",
+      [
+        "ai",
+        "dev",
+        "tool",
+        "reference"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "restova-co-tz-1e3551",
+      "Restova",
+      "https://www.restova.co.tz/",
+      "Tanzanian brand; promising local product.",
+      [
+        "tanzania",
+        "africa"
+      ],
+      "local-tanzania",
+      false
+    ],
+    [
+      "rezi-ai-2400c8",
+      "Rezi",
+      "https://www.rezi.ai/",
+      "AI resume builder; sharp conversion-focused pages.",
+      [
+        "ai",
+        "tool",
+        "saas"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "robinai-com-a72fae",
+      "Robin AI",
+      "https://robinai.com/",
+      "Legal AI copilot; confident enterprise pitch.",
+      [
+        "ai",
+        "saas"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "rocket-new-cd2417",
+      "Rocket",
+      "https://www.rocket.new/",
+      "AI app builder; bold launch-style landing.",
+      [
+        "ai",
+        "saas",
+        "tool"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "rtx-com-3f58fb",
+      "RTX",
+      "https://www.rtx.com/",
+      "Aerospace defence giant; clean engineering grids.",
+      [
+        "defence",
+        "gov",
+        "global"
+      ],
+      "corporate-defence",
+      false
+    ],
+    [
+      "rustify-rs-d3ba37",
+      "Rustify",
+      "https://rustify.rs/",
+      "unclassified - revisit.",
+      [
+        "reference"
+      ],
+      "reading",
+      false
+    ],
+    [
+      "saaspo-com-0581e8",
+      "SaaSpo",
+      "https://saaspo.com",
+      "SaaS design inspiration gallery; hand-picked selection.",
+      [
+        "reference",
+        "saas",
+        "minimal",
+        "tool"
+      ],
+      "resources",
+      true
+    ],
+    [
+      "sabertoothmarketing-co-ke-ae854a",
+      "Sabertooth Marketing",
+      "https://sabertoothmarketing.co.ke/",
+      "Kenyan marketing agency; bold local branding.",
+      [
+        "agency",
+        "kenya",
+        "africa"
+      ],
+      "portfolios-creative",
+      false
+    ],
+    [
+      "samsara-com-fb5e2a",
+      "Samsara",
+      "https://www.samsara.com/",
+      "Fleet IoT platform; crisp enterprise SaaS site.",
+      [
+        "saas",
+        "hardware"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "sarvam-ai-632b9d",
+      "Sarvam AI",
+      "https://www.sarvam.ai/",
+      "India-first AI models; confident research brand.",
+      [
+        "ai",
+        "saas",
+        "global"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "scaleway-com-en-888c93",
+      "Scaleway",
+      "https://www.scaleway.com/en/",
+      "French cloud; playful violet infra marketing.",
+      [
+        "cloud",
+        "saas",
+        "dev"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "developers-selcommobile-com-658a95",
+      "Selcom Developers",
+      "https://developers.selcommobile.com/#introduction",
+      "Tanzanian payment API docs; local fintech in the open.",
+      [
+        "fintech",
+        "tanzania",
+        "dev",
+        "africa"
+      ],
+      "fintech",
+      false
+    ],
+    [
+      "sensiq-co-b7acea",
+      "Sensiq",
+      "https://sensiq.co/",
+      "unclassified - revisit.",
+      [
+        "reference"
+      ],
+      "reading",
+      false
+    ],
+    [
+      "sentry-io-welcome-99ccc5",
+      "Sentry",
+      "https://sentry.io/welcome/",
+      "Error tracking; great developer DX branding.",
+      [
+        "dev",
+        "saas",
+        "tool"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "sequoiacap-com-482c64",
+      "Sequoia Capital",
+      "https://sequoiacap.com/",
+      "VC site with editorial calm; type-driven pages.",
+      [
+        "editorial",
+        "minimal",
+        "fintech"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "serhant-com-484c6e",
+      "SERHANT.",
+      "https://serhant.com",
+      "Real estate as showbiz; loud cinematic listings.",
+      [
+        "editorial",
+        "motion",
+        "colorful"
+      ],
+      "portfolios-creative",
+      false
+    ],
+    [
+      "zuck30-github-io-zuck30-71bfa0",
+      "shadrackovsky",
+      "https://zuck30.github.io/zuck30",
+      "AI/ML & Software Engineer from Tanzania, obsessed with Chinese open-source AI (DeepSeek, Qwen, etc.). Builds web applications, ML systems, RAG pipelines, and has pre-trained Swahili-GPT. Self-taught with a focus on Chinese AI tools.",
+      [
+        "ai",
+        "ml",
+        "software-engineer",
+        "portfolio",
+        "tanzania",
+        "chinese-ai",
+        "open-source"
+      ],
+      "portfolios-creative",
+      false
+    ],
+    [
+      "drive-google-com-drive-folders-14cujtwcwvavj3yaxumexby0dckzfwmxj-81e557",
+      "Shared Drive Folder",
+      "https://drive.google.com/drive/folders/14cuJTWCwVaVJ3yaxUMExBY0dCkZFwMXj",
+      "Shared folder; contents unclassified - revisit.",
+      [
+        "reference"
+      ],
+      "reading",
+      false
+    ],
+    [
+      "sido-go-tz-c2c2fa",
+      "SIDO",
+      "https://www.sido.go.tz/",
+      "Small-industry support; useful local programs.",
+      [
+        "tanzania",
+        "gov",
+        "africa"
+      ],
+      "local-tanzania",
+      false
+    ],
+    [
+      "siren-io-91880b",
+      "Siren",
+      "https://siren.io/",
+      "unclassified - revisit.",
+      [
+        "reference"
+      ],
+      "reading",
+      false
+    ],
+    [
+      "sixfeetup-com-70e257",
+      "Six Feet Up",
+      "https://sixfeetup.com/",
+      "Python dev shop; confident, colorful agency site.",
+      [
+        "agency",
+        "dev"
+      ],
+      "portfolios-creative",
+      false
+    ],
+    [
+      "skillshare-com-en-d9f78e",
+      "Skillshare",
+      "https://www.skillshare.com/en/",
+      "Creative classes; friendly course marketplace.",
+      [
+        "education",
+        "playful",
+        "global"
+      ],
+      "education",
+      false
+    ],
+    [
+      "demo-slate-app-online-app-demo-49e6ee",
+      "Slate Demo",
+      "https://demo.slate-app.online/app/demo",
+      "unclassified - revisit.",
+      [
+        "reference"
+      ],
+      "reading",
+      false
+    ],
+    [
+      "slint-dev-43488a",
+      "Slint",
+      "https://slint.dev/",
+      "Rust and embedded UI toolkit; declarative and lean.",
+      [
+        "dev",
+        "oss",
+        "tool"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "smile-id-69a704",
+      "Smile ID",
+      "https://smile.id/",
+      "African identity verification; bold, confident brand.",
+      [
+        "fintech",
+        "africa",
+        "saas"
+      ],
+      "fintech",
+      false
+    ],
+    [
+      "sniffnet-app-72a879",
+      "Sniffnet",
+      "https://sniffnet.app/",
+      "Rust network monitor; gorgeous open-source GUI.",
+      [
+        "oss",
+        "dev",
+        "tool"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "soulfoodfarm-com-b5b743",
+      "Soul Food Farm",
+      "https://www.soulfoodfarm.com/",
+      "Family farm; rustic personal storytelling.",
+      [
+        "farm",
+        "food",
+        "editorial"
+      ],
+      "agriculture-farms",
+      false
+    ],
+    [
+      "ollama-com-maternion-spark-x2-5-heretic-ab6ecf",
+      "Spark X2.5 Heretic",
+      "https://ollama.com/maternion/spark-x2.5-heretic",
+      "Uncensored model experiment on Ollama; worth a poke.",
+      [
+        "ai",
+        "dev",
+        "oss"
+      ],
+      "reading",
+      false
+    ],
+    [
+      "sphinx-doc-org-en-master-index-html-b61022",
+      "Sphinx",
+      "https://sphinx-doc.org/en/master/index.html",
+      "Docs generator; quietly powers half the ecosystem.",
+      [
+        "dev",
+        "oss",
+        "reference",
+        "tool"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "strawberrybrowser-com-4a51e4",
+      "Strawberry Browser",
+      "https://strawberrybrowser.com/",
+      "Indie browser; fresh take on browsing tools.",
+      [
+        "tool",
+        "dev",
+        "playful"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "home-streamlinehq-com-b664a6",
+      "Streamline",
+      "https://home.streamlinehq.com/",
+      "Icon and illustration sets; fast design resources.",
+      [
+        "tool",
+        "reference",
+        "dev"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "stripe-com-06a231",
+      "Stripe",
+      "https://stripe.com/",
+      "The reference for developer-first finance design.",
+      [
+        "fintech",
+        "saas",
+        "dev",
+        "minimal"
+      ],
+      "fintech",
+      false
+    ],
+    [
+      "stripe-com-financial-connections-228bfe",
+      "Stripe Financial Connections",
+      "https://stripe.com/financial-connections",
+      "Bank-linking product; great feature page anatomy.",
+      [
+        "fintech",
+        "saas",
+        "dev"
+      ],
+      "fintech",
+      false
+    ],
+    [
+      "supportyourapp-com-fdef26",
+      "SupportYourApp",
+      "https://supportyourapp.com/",
+      "Support-as-a-service; bold, loud agency branding.",
+      [
+        "saas",
+        "agency"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "t3-codes-ed16fb",
+      "T3 Code",
+      "https://t3.codes/",
+      "Open AI code editor; terminal-first tooling.",
+      [
+        "ai",
+        "dev",
+        "tool"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "tailadmin-com-6efe93",
+      "TailAdmin",
+      "https://tailadmin.com/",
+      "Free Tailwind dashboard templates; handy starting kit.",
+      [
+        "template",
+        "saas",
+        "tool",
+        "dev"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "tanzajob-com-0868b5",
+      "TanzaJob",
+      "https://www.tanzajob.com/",
+      "Local job board; functional listing UX.",
+      [
+        "tanzania",
+        "africa",
+        "tool"
+      ],
+      "local-tanzania",
+      false
+    ],
+    [
+      "tbs-go-tz-4cc652",
+      "Tanzania Bureau of Standards",
+      "https://www.tbs.go.tz/",
+      "Standards bureau; institutional and formal.",
+      [
+        "tanzania",
+        "gov",
+        "africa"
+      ],
+      "local-tanzania",
+      false
+    ],
+    [
+      "tausi-tamisemi-go-tz-b05aac",
+      "Tausi",
+      "https://tausi.tamisemi.go.tz",
+      "Government jobs portal; dense but functional.",
+      [
+        "tanzania",
+        "gov",
+        "africa"
+      ],
+      "local-tanzania",
+      false
+    ],
+    [
+      "technobraingroup-com-8020b7",
+      "Technobrain Group",
+      "https://www.technobraingroup.com/",
+      "unclassified - revisit.",
+      [
+        "reference"
+      ],
+      "reading",
+      false
+    ],
+    [
+      "teguar-com-763b1f",
+      "Teguar",
+      "https://teguar.com/",
+      "Industrial computers; spec-driven hardware catalogue.",
+      [
+        "hardware",
+        "global"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "tekatekistudios-com-739cec",
+      "Tekateki Studios",
+      "https://www.tekatekistudios.com/",
+      "unclassified - revisit.",
+      [
+        "reference"
+      ],
+      "reading",
+      false
+    ],
+    [
+      "teller-io-def666",
+      "Teller",
+      "https://teller.io/",
+      "Bank API startup; sparse, precise developer story.",
+      [
+        "fintech",
+        "dev",
+        "minimal"
+      ],
+      "fintech",
+      false
+    ],
+    [
+      "thedroptimes-com-521f6c",
+      "The Drop Times",
+      "https://www.thedroptimes.com/",
+      "Web and dev news outlet; daily industry pulse.",
+      [
+        "editorial",
+        "dev"
+      ],
+      "reading",
+      false
+    ],
+    [
+      "thelittlesicilian-net-e9f9a8",
+      "The Little Sicilian",
+      "https://thelittlesicilian.net/",
+      "Family pizzeria; warm, homely menu site.",
+      [
+        "food",
+        "playful"
+      ],
+      "food-beverage",
+      false
+    ],
+    [
+      "theodinproject-com-4acf9e",
+      "The Odin Project",
+      "https://www.theodinproject.com/",
+      "Free full-stack curriculum; the gold standard path.",
+      [
+        "education",
+        "dev",
+        "oss"
+      ],
+      "education",
+      true
+    ],
+    [
+      "doc-rust-lang-org-book-e24b22",
+      "The Rust Book",
+      "https://doc.rust-lang.org/book/",
+      "The canonical free Rust text.",
+      [
+        "dev",
+        "oss",
+        "education",
+        "reference"
+      ],
+      "education",
+      false
+    ],
+    [
+      "thewebkitchen-co-uk-9f2f9c",
+      "The Web Kitchen",
+      "https://www.thewebkitchen.co.uk/",
+      "UK studio; restrained, typographic agency site.",
+      [
+        "agency",
+        "minimal",
+        "editorial"
+      ],
+      "portfolios-creative",
+      false
+    ],
+    [
+      "weblab-t-u-tokyo-ac-jp-en-a419d0",
+      "Todai WebLab",
+      "https://weblab.t.u-tokyo.ac.jp/en/",
+      "Tokyo web lab; academic but sharp portfolio.",
+      [
+        "education",
+        "dev"
+      ],
+      "education",
+      false
+    ],
+    [
+      "toolboxcreative-com-302d66",
+      "Toolbox Creative",
+      "https://toolboxcreative.com/",
+      "Creative agency; bold work showcase.",
+      [
+        "agency",
+        "colorful"
+      ],
+      "portfolios-creative",
+      false
+    ],
+    [
+      "toonbee-ai-1cf1c2",
+      "Toonbee",
+      "https://toonbee.ai/",
+      "AI cartoon maker; playful toy-like landing.",
+      [
+        "ai",
+        "playful",
+        "saas"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "traccar-org-7ae22c",
+      "Traccar",
+      "https://www.traccar.org/",
+      "Open GPS tracking platform; honest docs-first site.",
+      [
+        "oss",
+        "tool",
+        "reference",
+        "dev"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "trappers-co-za-551d19",
+      "Trappers",
+      "https://www.trappers.co.za/",
+      "South African outdoor retailer; rugged catalogue pages.",
+      [
+        "ecommerce",
+        "africa"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "truelayer-com-2ae1bc",
+      "TrueLayer",
+      "https://truelayer.com/",
+      "Open banking APIs; bold, confident fintech brand.",
+      [
+        "fintech",
+        "saas",
+        "dev"
+      ],
+      "fintech",
+      false
+    ],
+    [
+      "tvmaze-com-e5fe4f",
+      "TVmaze",
+      "https://www.tvmaze.com/",
+      "TV database and API; no-nonsense data reference.",
+      [
+        "reference",
+        "tool",
+        "global"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "ubereats-com-6da8a8",
+      "Uber Eats",
+      "https://www.ubereats.com/",
+      "Delivery giant; appetite-first commerce patterns.",
+      [
+        "food",
+        "ecommerce",
+        "colorful",
+        "global"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "unkey-com-8e0dad",
+      "Unkey",
+      "https://www.unkey.com/",
+      "API infra; dark, fast, developer-credible.",
+      [
+        "dev",
+        "oss",
+        "tool",
+        "dark"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "figma-com-design-zucrg2w3959zw2lwhojhge-untitled-684373",
+      "Untitled Figma File",
+      "https://www.figma.com/design/zuCrG2w3959zW2lWhojHge/Untitled?node-id=0-1",
+      "Own Figma canvas; working reference file.",
+      [
+        "tool",
+        "reference"
+      ],
+      "reading",
+      false
+    ],
+    [
+      "untitledui-com-react-components-66faf9",
+      "Untitled UI",
+      "https://www.untitledui.com/react/components",
+      "Best-in-class UI kit reference; every pattern solved.",
+      [
+        "template",
+        "reference",
+        "minimal",
+        "saas"
+      ],
+      "resources",
+      true
+    ],
+    [
+      "utel-co-tz-8ef13e",
+      "UTEL",
+      "https://utel.co.tz/",
+      "Tanzanian ISP; straightforward telecom services.",
+      [
+        "tanzania",
+        "africa"
+      ],
+      "local-tanzania",
+      false
+    ],
+    [
+      "valoris-ro-3bee58",
+      "Valoris",
+      "https://www.valoris.ro/",
+      "Romanian BPO; clean corporate services presence.",
+      [
+        "agency",
+        "global"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "ved-net-com-en-68436d",
+      "Ved-Net",
+      "https://www.ved-net.com/en/",
+      "unclassified - revisit.",
+      [
+        "reference"
+      ],
+      "reading",
+      false
+    ],
+    [
+      "vftz-co-tz-69039b",
+      "VF Tanzania",
+      "https://www.vftz.co.tz/",
+      "Tanzanian outfit; unclassified - revisit.",
+      [
+        "tanzania",
+        "reference"
+      ],
+      "local-tanzania",
+      false
+    ],
+    [
+      "vidi-corp-com-908761",
+      "VIDI Corp",
+      "https://vidi-corp.com/",
+      "unclassified - revisit.",
+      [
+        "reference"
+      ],
+      "reading",
+      false
+    ],
+    [
+      "virtual-sales-com-f0c003",
+      "Virtual Sales",
+      "https://www.virtual-sales.com/",
+      "Virtual sales outsourcing; legacy B2B presence.",
+      [
+        "saas",
+        "agency"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "voiceflow-com-91f787",
+      "Voiceflow",
+      "https://www.voiceflow.com/",
+      "Conversational agent builder; clean chat-first UX.",
+      [
+        "ai",
+        "saas",
+        "tool"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "walmart-com-c8869e",
+      "Walmart",
+      "https://www.walmart.com/",
+      "Commerce at scale; checkout and listing patterns.",
+      [
+        "ecommerce",
+        "global"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "wojsko-polskie-pl-wat-en-a33be7",
+      "WAT English",
+      "https://www.wojsko-polskie.pl/wat/en/",
+      "Polish military tech academy; institutional English page.",
+      [
+        "education",
+        "gov",
+        "defence"
+      ],
+      "education",
+      false
+    ],
+    [
+      "thewebkitchen-co-uk-web-design-wavemaker-85bdcb",
+      "Wavemaker by The Web Kitchen",
+      "https://www.thewebkitchen.co.uk/web-design/wavemaker/",
+      "Case study; nice scroll-driven work.",
+      [
+        "agency",
+        "motion",
+        "scroll-driven",
+        "editorial"
+      ],
+      "portfolios-creative",
+      false
+    ],
+    [
+      "wazohost-co-tz-fe80e2",
+      "Wazo Host",
+      "https://wazohost.co.tz/",
+      "Tanzanian hosting; no-frills local infrastructure.",
+      [
+        "tanzania",
+        "dev",
+        "africa"
+      ],
+      "local-tanzania",
+      false
+    ],
+    [
+      "wazoefu-com-3cf251",
+      "Wazoefu",
+      "https://www.wazoefu.com/",
+      "Tanzanian business; worth a closer look.",
+      [
+        "tanzania",
+        "africa"
+      ],
+      "local-tanzania",
+      false
+    ],
+    [
+      "webflow-com-42eb21",
+      "Webflow",
+      "https://webflow.com/",
+      "No-code builder; the marketing bar for SaaS sites.",
+      [
+        "saas",
+        "tool",
+        "dev",
+        "motion"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "westpoint-edu-2b3739",
+      "West Point",
+      "https://www.westpoint.edu/",
+      "US Military Academy; disciplined institutional design.",
+      [
+        "education",
+        "gov",
+        "defence"
+      ],
+      "education",
+      false
+    ],
+    [
+      "winterspringcsa-com-a2cd9b",
+      "Winter Spring CSA",
+      "https://www.winterspringcsa.com/",
+      "CSA farm; honest seasonal simplicity.",
+      [
+        "farm",
+        "food",
+        "minimal"
+      ],
+      "agriculture-farms",
+      false
+    ],
+    [
+      "csacoalition-org-farms-winterspring-farm-885e5c",
+      "Winter Spring Farm on CSA Coalition",
+      "https://www.csacoalition.org/farms/winterspring-farm",
+      "Farm directory listing; how CSAs get discovered.",
+      [
+        "farm",
+        "reference"
+      ],
+      "agriculture-farms",
+      false
+    ],
+    [
+      "woodstocksanctuary-org-c2dc0c",
+      "Woodstock Farm Sanctuary",
+      "https://woodstocksanctuary.org/",
+      "Farm sanctuary; compassionate, story-led design.",
+      [
+        "farm",
+        "nonprofit",
+        "editorial"
+      ],
+      "agriculture-farms",
+      false
+    ],
+    [
+      "worldlabs-ai-47a5a3",
+      "World Labs",
+      "https://www.worldlabs.ai/",
+      "Spatial AI lab; research-forward landing.",
+      [
+        "ai",
+        "saas",
+        "global"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "worldlabs-ai-blog-atlas-e6922e",
+      "World Labs: Atlas",
+      "https://www.worldlabs.ai/blog/atlas",
+      "Spatial AI writeup; worth a slow read.",
+      [
+        "ai",
+        "reading"
+      ],
+      "reading",
+      false
+    ],
+    [
+      "yahoo-co-jp-6d2dc7",
+      "Yahoo! JAPAN",
+      "https://www.yahoo.co.jp/",
+      "Japanese portal; dense info hierarchy worth studying.",
+      [
+        "global",
+        "colorful"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "yango-com-d802f1",
+      "Yango",
+      "https://yango.com/",
+      "Ride and delivery superapp; bold global brand pages.",
+      [
+        "global",
+        "playful"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "yodlee-com-12b94b",
+      "Yodlee",
+      "https://www.yodlee.com/",
+      "OG data aggregation; enterprise finance veteran.",
+      [
+        "fintech",
+        "saas",
+        "global"
+      ],
+      "fintech",
+      false
+    ],
+    [
+      "morluto-bearblog-dev-you-could-have-trained-the-kimi-k1-5-9ab8ba",
+      "You Could Have Trained the Kimi K1.5",
+      "https://morluto.bearblog.dev/you-could-have-trained-the-kimi-k1-5/",
+      "Essay on training Kimi; worth the read.",
+      [
+        "ai",
+        "reading"
+      ],
+      "reading",
+      false
+    ],
+    [
+      "youthemployment-org-uk-80c96e",
+      "Youth Employment UK",
+      "https://www.youthemployment.org.uk/",
+      "Youth careers nonprofit; friendly, clear guidance.",
+      [
+        "nonprofit",
+        "education"
+      ],
+      "education",
+      false
+    ],
+    [
+      "zcode-z-ai-en-174b21",
+      "Z Code",
+      "https://zcode.z.ai/en",
+      "Z.ai coding product; GLM-powered IDE play.",
+      [
+        "ai",
+        "dev",
+        "saas"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "zod-dev-37e603",
+      "Zod",
+      "https://zod.dev/",
+      "TypeScript schema validation; tiny, essential, beloved.",
+      [
+        "dev",
+        "oss",
+        "tool",
+        "minimal"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "zoho-com-b5efd2",
+      "Zoho",
+      "https://www.zoho.com/",
+      "App suite empire; sprawling but consistent branding.",
+      [
+        "saas",
+        "tool",
+        "global"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "zoominfo-com-90cfe7",
+      "ZoomInfo",
+      "https://zoominfo.com/",
+      "B2B data platform; assertive enterprise sales site.",
+      [
+        "saas",
+        "tool",
+        "global"
+      ],
+      "saas-dashboards",
+      false
+    ]
+  ]
+}

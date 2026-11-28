@@ -54,6 +54,8 @@ defaults:
 
 exclude:
   - scripts/
+  - mcp/
+  - bin/
   - supabase/
   - node_modules/
   - vendor/
@@ -62,4 +64,5 @@ exclude:
   - README.md
   - CONTRIBUTION.md
   - CODINGSTYLE.md
+  - AGENTS.md
   - LICENSE

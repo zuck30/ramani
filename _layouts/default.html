@@ -20,6 +20,8 @@
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
   <link rel="icon" href="{{ '/assets/nav-logo.png' | relative_url }}" type="image/png" sizes="128x128">
   <link rel="alternate" type="application/atom+xml" title="ramani" href="{{ '/feed.xml' | relative_url }}">
+  <link rel="alternate" type="application/feed+json" title="ramani json feed" href="{{ '/api/feed.json' | relative_url }}">
+  <link rel="alternate" type="text/plain" title="ramani llms.txt" href="{{ '/llms.txt' | relative_url }}">
   {% if site.chat.endpoint and site.chat.endpoint != "" %}
   <meta name="ramani-chat-endpoint" content="{{ site.chat.endpoint }}">
   <meta name="ramani-chat-key" content="{{ site.chat.key }}">

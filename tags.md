@@ -11,11 +11,13 @@ groups:
   - name: motion
     tags: [motion, scroll-driven, cursor]
   - name: industry
-    tags: [fintech, saas, agency, ecommerce, education, gov, nonprofit, farm, food, travel, defence, dev, design, ai, cloud, hardware, oss, privacy]
+    tags: [fintech, saas, agency, ecommerce, education, edtech, gov, nonprofit, farm, food, travel, defence, dev, design, ai, cloud, hardware, oss, privacy, marketing, media, sports, health, security, communications, gaming]
+  - name: technology
+    tags: [api, open-source, developer, frontend, software-engineer, ml, chinese-ai]
   - name: region
     tags: [tanzania, kenya, africa, global]
   - name: use
-    tags: [reference, template, tool, reading]
+    tags: [reference, template, tool, reading, portfolio]
 ---
 
 # tags

@@ -14,42 +14,12 @@ const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
 
-const ROOT = path.join(__dirname, '..');
+const { ROOT, SITE, REPO, siteEmail } = require('./lib/site');
+const { CATEGORY_ORDER, label } = require('./lib/taxonomy');
+const { latestDate } = require('./lib/links');
+
 const DATA_FILE = path.join(ROOT, 'data', 'links.json');
 const OUT_FILE = path.join(ROOT, 'README.md');
-
-const REPO = 'zuck30/ramani';
-const SITE = 'https://zuck30.github.io/ramani/';
-
-// single source of truth for the contact address is _config.yml
-function siteEmail() {
-  try {
-    const cfg = fs.readFileSync(path.join(ROOT, '_config.yml'), 'utf8');
-    const m = cfg.match(/^email:\s*(\S+)\s*$/m);
-    if (m) return m[1];
-  } catch (error) {
-    /* fall through to the default below */
-  }
-  return 'mwalyangashadrack@gmail.com';
-}
-
-const CATEGORY_ORDER = [
-  'landing-pages',
-  'saas-dashboards',
-  'fintech',
-  'corporate-defence',
-  'agriculture-farms',
-  'food-beverage',
-  'education',
-  'portfolios-creative',
-  'local-tanzania',
-  'resources',
-  'reading',
-];
-
-function label(slug) {
-  return slug.replace(/-/g, ' ');
-}
 
 function esc(s) {
   return String(s == null ? '' : s)
@@ -103,7 +73,7 @@ function assetVersion(relativePath) {
 }
 
 function intro(links) {
-  const today = new Date().toISOString().slice(0, 10);
+  const updated = latestDate(links) || new Date().toISOString().slice(0, 10);
   const heroVersion = assetVersion('assets/ramani-2.png');
 
   return [
@@ -128,7 +98,7 @@ function intro(links) {
     '  </a>',
     '</p>',
     '',
-    `**${links.length} links**, last updated ${today}`,
+    `**${links.length} links**, last updated ${updated}`,
     '',
     '> the link tables below are generated from [data/links.json](data/links.json). edit that file, not the tables.',
     '',
@@ -136,7 +106,7 @@ function intro(links) {
     '',
     '# getting started',
     '',
-    'ramani is a static [jekyll](https://jekyllrb.com/) site backed by a single json data file. there is no database, no api and no client-side framework: the browser only loads html, one stylesheet and a few small vanilla-js scripts for search, filtering and the command palette.',
+    'ramani is a static [jekyll](https://jekyllrb.com/) site backed by a single json data file. there is no database and no application server: the browser only loads html, one stylesheet and a few small vanilla-js scripts for search, filtering and the command palette. the same data is published as static json and plain text for agents.',
     '',
     '# why jekyll and ruby?',
     '',
@@ -148,7 +118,7 @@ function intro(links) {
     '# requirements',
     '',
     '- ruby 3.0+ and bundler (`gem install bundler`). ruby 4 works through the included compatibility shim.',
-    '- node.js 20+, only needed to regenerate this readme.',
+    '- node.js 20+ for the cli, mcp server, validation and generation. there are no npm dependencies.',
     '',
     '# run it locally',
     '',
@@ -188,15 +158,45 @@ function intro(links) {
     '}',
     '```',
     '',
-    '2. regenerate the link tables in this readme:',
+    '2. validate the data and regenerate the readme and static api:',
     '',
     '```bash',
+    'node scripts/validate.js',
+    'node scripts/build-api.js',
     'node scripts/build-readme.js',
     '```',
     '',
-    '3. commit both files and push to `main`. github actions builds and deploys the site automatically.',
+    '3. commit the data and every regenerated file, then push to `main`. github actions builds and deploys the site automatically.',
     '',
     'for a one-off suggestion, the [submit a link form](https://github.com/zuck30/ramani/issues/new?template=submit-a-link.yml) is enough.',
+    '',
+    '# for agents',
+    '',
+    'the map is also a machine-readable dataset. every surface is static, versioned in git and free of auth:',
+    '',
+    '- [llms.txt](' + SITE + 'llms.txt): a short index for language models, with the data pointers, favourites and vocabulary.',
+    '- [llms-full.txt](' + SITE + 'llms-full.txt): every link with its note, tags and date.',
+    '- [api/links.json](' + SITE + 'api/links.json): the full dataset as json, newest first, with a stable id per link.',
+    '- [api/tags.json](' + SITE + 'api/tags.json) and [api/categories.json](' + SITE + 'api/categories.json): counts and vocabulary.',
+    '- [api/search-index.json](' + SITE + 'api/search-index.json): compact arrays for local search.',
+    '- [api/feed.json](' + SITE + 'api/feed.json): the 30 newest links as json feed.',
+    '- [data/links.schema.json](data/links.schema.json): the json schema for the source data.',
+    '',
+    'coding agents should start with [AGENTS.md](AGENTS.md), which lists the commands and invariants. run `node scripts/validate.js` before committing.',
+    '',
+    '# cli and mcp',
+    '',
+    'the repo ships a dependency-free cli and a local stdio mcp server. both read `data/links.json` directly.',
+    '',
+    '```bash',
+    'node bin/ramani search "fintech dashboard" --limit 5',
+    'node bin/ramani random --tag minimal',
+    'node bin/ramani brief "onboarding for farmers"',
+    'node bin/ramani add https://example.com',
+    'node mcp/server.js',
+    '```',
+    '',
+    '`add` is a dry run by default. add `--write` to append the entry and regenerate the api and readme. `mcp/server.js` exposes search, get, similar, random, brief, stats, validation and add to any mcp client. see [mcp](mcp/README.md) for the config.',
     '',
     '# project layout',
     '',
@@ -208,6 +208,10 @@ function intro(links) {
     '  </thead>',
     '  <tbody>',
     '    <tr><td><code>data/links.json</code></td><td>source of truth for every site, tag and note.</td></tr>',
+    '    <tr><td><code>data/links.schema.json</code></td><td>json schema for the source data.</td></tr>',
+    '    <tr><td><code>api/</code></td><td>generated read-only json for agents and other programs.</td></tr>',
+    '    <tr><td><code>llms.txt</code></td><td>generated short index for language models; <code>llms-full.txt</code> has every link.</td></tr>',
+    '    <tr><td><code>AGENTS.md</code></td><td>the contract and commands for coding agents.</td></tr>',
     '    <tr><td><code>index.html</code></td><td>home page: hero, search, tag filters, command palette and the link grid.</td></tr>',
     '    <tr><td><code>tags.md</code></td><td>controlled tag vocabulary and live counts.</td></tr>',
     '    <tr><td><code>_layouts/</code></td><td>jekyll layout (head, theme boot, page frame).</td></tr>',
@@ -220,12 +224,21 @@ function intro(links) {
     '    <tr><td><code>assets/js/palette.js</code></td><td>the command palette behind `⌘K` and `ctrl K`.</td></tr>',
     '    <tr><td><code>assets/js/scroll-jump.js</code></td><td>the jump-to-top and jump-to-footer buttons.</td></tr>',
     '    <tr><td><code>feed.xml</code></td><td>atom feed of the 30 newest links.</td></tr>',
+    '    <tr><td><code>bin/ramani</code></td><td>dependency-free cli for search, random, brief and add.</td></tr>',
+    '    <tr><td><code>mcp/server.js</code></td><td>local stdio mcp server; config in <code>mcp/README.md</code>.</td></tr>',
+    '    <tr><td><code>scripts/lib/search.js</code></td><td>shared ranking and filters.</td></tr>',
+    '    <tr><td><code>scripts/lib/add.js</code></td><td>url capture and candidate entries.</td></tr>',
+    '    <tr><td><code>scripts/test-search.js</code></td><td>search and filter checks.</td></tr>',
+    '    <tr><td><code>scripts/test-mcp.js</code></td><td>mcp handshake, tools and resource checks.</td></tr>',
     '    <tr><td><code>privacy.md</code></td><td>plain-language note on analytics and the chat.</td></tr>',
     '    <tr><td><code>.github/</code></td><td>build workflows and the submit a link issue form.</td></tr>',
     '    <tr><td><a href="supabase/README.md">supabase</a></td><td>the edge function that answers the chat panel.</td></tr>',
     '    <tr><td><code>supabase/sql/rate-limit.sql</code></td><td>the shared rate limit table and function.</td></tr>',
     '    <tr><td><a href="CODINGSTYLE.md">coding style</a></td><td>design language and code conventions.</td></tr>',
+    '    <tr><td><code>scripts/validate.js</code></td><td>checks fields, tags, duplicates and dates against the contract.</td></tr>',
     '    <tr><td><code>scripts/build-readme.js</code></td><td>rebuilds this readme from the json data.</td></tr>',
+    '    <tr><td><code>scripts/build-api.js</code></td><td>writes the static json api and the llms.txt files.</td></tr>',
+    '    <tr><td><code>scripts/lib/</code></td><td>shared taxonomy, site config and data helpers.</td></tr>',
     '    <tr><td><code>scripts/env.js</code></td><td>turns the gitignored .env into a local jekyll override.</td></tr>',
     '    <tr><td><code>.env.example</code></td><td>the shape of .env, without the values.</td></tr>',
     '    <tr><td><code>scripts/ruby4-compat.rb</code></td><td>local shim for jekyll 3.9 on ruby 4.</td></tr>',

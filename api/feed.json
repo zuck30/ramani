@@ -1,0 +1,396 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "ramani",
+  "home_page_url": "https://zuck30.github.io/ramani/",
+  "feed_url": "https://zuck30.github.io/ramani/api/feed.json",
+  "description": "a map of the good, unsloppy, tasteful web.",
+  "language": "en",
+  "generated_by": "scripts/build-api.js",
+  "items": [
+    {
+      "id": "https://www.craft.do/",
+      "url": "https://www.craft.do/",
+      "title": "Craft",
+      "content_text": "Notes and docs app; soft product-led storytelling with a disciplined visual system.\n\ncategory: landing pages\ntags: saas, design, minimal",
+      "date_published": "2026-11-28T00:00:00Z",
+      "tags": [
+        "landing-pages",
+        "saas",
+        "design",
+        "minimal"
+      ]
+    },
+    {
+      "id": "https://www.duolingo.com/",
+      "url": "https://www.duolingo.com/",
+      "title": "Duolingo",
+      "content_text": "Language learning at consumer scale; mascot-led onboarding that never feels like homework.\n\ncategory: education\ntags: education, playful, global",
+      "date_published": "2026-11-28T00:00:00Z",
+      "tags": [
+        "education",
+        "playful",
+        "global"
+      ]
+    },
+    {
+      "id": "https://www.kira-learning.com/",
+      "url": "https://www.kira-learning.com/",
+      "title": "Kira Learning",
+      "content_text": "AI operating system for schools; instruction, assessment and intervention as one loop.\n\ncategory: education\ntags: education, ai, saas",
+      "date_published": "2026-11-28T00:00:00Z",
+      "tags": [
+        "education",
+        "ai",
+        "saas"
+      ]
+    },
+    {
+      "id": "https://kyoto.travel/en/",
+      "url": "https://kyoto.travel/en/",
+      "title": "Kyoto Travel",
+      "content_text": "Kyoto City official guide; deep wayfinding across areas, seasons and itineraries.\n\ncategory: resources\ntags: travel, reference, global",
+      "date_published": "2026-11-28T00:00:00Z",
+      "tags": [
+        "resources",
+        "travel",
+        "reference",
+        "global"
+      ]
+    },
+    {
+      "id": "https://www.lalal.ai/",
+      "url": "https://www.lalal.ai/",
+      "title": "LALAL.AI",
+      "content_text": "Stem splitter and vocal remover; one upload, one job, no clutter.\n\ncategory: resources\ntags: ai, tool",
+      "date_published": "2026-11-28T00:00:00Z",
+      "tags": [
+        "resources",
+        "ai",
+        "tool"
+      ]
+    },
+    {
+      "id": "https://mindmarket.com/",
+      "url": "https://mindmarket.com/",
+      "title": "MindMarket",
+      "content_text": "Global qualitative research agency; one-partner positioning and clean sector navigation.\n\ncategory: landing pages\ntags: agency, global",
+      "date_published": "2026-11-28T00:00:00Z",
+      "tags": [
+        "landing-pages",
+        "agency",
+        "global"
+      ]
+    },
+    {
+      "id": "https://outlier.ai/",
+      "url": "https://outlier.ai/",
+      "title": "Outlier",
+      "content_text": "Expert marketplace from Scale AI; humans writing and grading the prompts that train models.\n\ncategory: landing pages\ntags: ai, saas, global",
+      "date_published": "2026-11-28T00:00:00Z",
+      "tags": [
+        "landing-pages",
+        "ai",
+        "saas",
+        "global"
+      ]
+    },
+    {
+      "id": "https://refero.design/",
+      "url": "https://refero.design/",
+      "title": "Refero",
+      "content_text": "Curated UI and UX screenshot library; searchable patterns from shipped products.\n\ncategory: resources\ntags: design, reference, tool",
+      "date_published": "2026-11-28T00:00:00Z",
+      "tags": [
+        "resources",
+        "design",
+        "reference",
+        "tool"
+      ]
+    },
+    {
+      "id": "https://www.scoutforschools.com/",
+      "url": "https://www.scoutforschools.com/",
+      "title": "Scout",
+      "content_text": "Agentic student information system; enrollment, compliance and reporting in one record.\n\ncategory: education\ntags: education, saas, ai",
+      "date_published": "2026-11-28T00:00:00Z",
+      "tags": [
+        "education",
+        "saas",
+        "ai"
+      ]
+    },
+    {
+      "id": "https://scoutco.ai/",
+      "url": "https://scoutco.ai/",
+      "title": "Scout AI",
+      "content_text": "Defence robotics foundation model; dark mission-console framing for autonomous vehicles.\n\ncategory: corporate defence\ntags: defence, ai, hardware",
+      "date_published": "2026-11-28T00:00:00Z",
+      "tags": [
+        "corporate-defence",
+        "defence",
+        "ai",
+        "hardware"
+      ]
+    },
+    {
+      "id": "https://slush.org/",
+      "url": "https://slush.org/",
+      "title": "Slush",
+      "content_text": "Founder-focused startup event; dense editorial grid and a bold countdown.\n\ncategory: landing pages\ntags: editorial, global",
+      "date_published": "2026-11-28T00:00:00Z",
+      "tags": [
+        "landing-pages",
+        "editorial",
+        "global"
+      ]
+    },
+    {
+      "id": "https://vansita.design/",
+      "url": "https://vansita.design/",
+      "title": "Vansita Addanki",
+      "content_text": "Product designer portfolio; AI and B2B case studies beside a playful experiments shelf.\n\ncategory: portfolios creative\ntags: design, minimal",
+      "date_published": "2026-11-28T00:00:00Z",
+      "tags": [
+        "portfolios-creative",
+        "design",
+        "minimal"
+      ]
+    },
+    {
+      "id": "https://apiframe.ai/",
+      "url": "https://apiframe.ai/",
+      "title": "Apiframe",
+      "content_text": "Generative media API; one endpoint for image, video, and music models.\n\ncategory: resources\ntags: ai, api, dev, saas",
+      "date_published": "2026-11-27T00:00:00Z",
+      "tags": [
+        "resources",
+        "ai",
+        "api",
+        "dev",
+        "saas"
+      ]
+    },
+    {
+      "id": "https://cyanite.ai/",
+      "url": "https://cyanite.ai/",
+      "title": "Cyanite",
+      "content_text": "AI music tagging and similarity search; clear product framing for a technical api.\n\ncategory: resources\ntags: ai, api, dev, media",
+      "date_published": "2026-11-27T00:00:00Z",
+      "tags": [
+        "resources",
+        "ai",
+        "api",
+        "dev",
+        "media"
+      ]
+    },
+    {
+      "id": "https://www.feed.fm/",
+      "url": "https://www.feed.fm/",
+      "title": "Feed.fm",
+      "content_text": "Licensed music api and sdks for apps; clear b2b pitch with live player demos.\n\ncategory: resources\ntags: api, saas, media, dev",
+      "date_published": "2026-11-27T00:00:00Z",
+      "tags": [
+        "resources",
+        "api",
+        "saas",
+        "media",
+        "dev"
+      ]
+    },
+    {
+      "id": "https://joycetower.ie/",
+      "url": "https://joycetower.ie/",
+      "title": "James Joyce Tower",
+      "content_text": "Literary museum; collection-led storytelling with confident editorial pacing.\n\ncategory: landing pages\ntags: editorial, global, reference",
+      "date_published": "2026-11-27T00:00:00Z",
+      "tags": [
+        "landing-pages",
+        "editorial",
+        "global",
+        "reference"
+      ]
+    },
+    {
+      "id": "https://aws.amazon.com/?nc2=h_home",
+      "url": "https://aws.amazon.com/?nc2=h_home",
+      "title": "Amazon Web Services",
+      "content_text": "Amazon's cloud platform; the default breadth of infrastructure and AI services.\n\ncategory: saas dashboards\ntags: cloud, dev, tool, global",
+      "date_published": "2026-11-26T00:00:00Z",
+      "tags": [
+        "saas-dashboards",
+        "cloud",
+        "dev",
+        "tool",
+        "global"
+      ]
+    },
+    {
+      "id": "https://www.bloomreach.com/en",
+      "url": "https://www.bloomreach.com/en",
+      "title": "Bloomreach",
+      "content_text": "AI personalization platform; real-time customer experiences across channels.\n\ncategory: saas dashboards\ntags: ai, saas, ecommerce",
+      "date_published": "2026-11-26T00:00:00Z",
+      "tags": [
+        "saas-dashboards",
+        "ai",
+        "saas",
+        "ecommerce"
+      ]
+    },
+    {
+      "id": "https://comma.surf/",
+      "url": "https://comma.surf/",
+      "title": "Comma",
+      "content_text": "Open-source 24/7 personal AI agent; always-on and self-hostable.\n\ncategory: resources\ntags: ai, oss, tool",
+      "date_published": "2026-11-26T00:00:00Z",
+      "tags": [
+        "resources",
+        "ai",
+        "oss",
+        "tool"
+      ]
+    },
+    {
+      "id": "https://elevenlabs.io",
+      "url": "https://elevenlabs.io",
+      "title": "ElevenLabs",
+      "content_text": "AI voice generator and voice agents; lifelike speech in 90+ languages.\n\ncategory: saas dashboards\ntags: ai, saas, tool",
+      "date_published": "2026-11-26T00:00:00Z",
+      "tags": [
+        "saas-dashboards",
+        "ai",
+        "saas",
+        "tool"
+      ]
+    },
+    {
+      "id": "https://helloenjoy.itch.io/hellorun",
+      "url": "https://helloenjoy.itch.io/hellorun",
+      "title": "Hello Run",
+      "content_text": "Hypnotic 3D runner game built around speed and rhythm.\n\ncategory: landing pages\ntags: playful, motion, design",
+      "date_published": "2026-11-26T00:00:00Z",
+      "tags": [
+        "landing-pages",
+        "playful",
+        "motion",
+        "design"
+      ]
+    },
+    {
+      "id": "https://heraclosgame.com/",
+      "url": "https://heraclosgame.com/",
+      "title": "Heraclos",
+      "content_text": "WebGL adventure game; Gobelins student project with cinematic atmosphere.\n\ncategory: landing pages\ntags: playful, motion, design",
+      "date_published": "2026-11-26T00:00:00Z",
+      "tags": [
+        "landing-pages",
+        "playful",
+        "motion",
+        "design"
+      ]
+    },
+    {
+      "id": "https://itrust.co.tz/",
+      "url": "https://itrust.co.tz/",
+      "title": "iTrust Finance",
+      "content_text": "Tanzanian investment, brokerage, loans and payments platform; one-stop finance marketing.\n\ncategory: fintech\ntags: fintech, tanzania, africa",
+      "date_published": "2026-11-26T00:00:00Z",
+      "tags": [
+        "fintech",
+        "tanzania",
+        "africa"
+      ]
+    },
+    {
+      "id": "https://kiddisco.asmallgame.com/",
+      "url": "https://kiddisco.asmallgame.com/",
+      "title": "Kid Disco",
+      "content_text": "WebGL browser game with a Boy vs Bacteria soundtrack; playful arcade energy.\n\ncategory: landing pages\ntags: playful, colorful, motion",
+      "date_published": "2026-11-26T00:00:00Z",
+      "tags": [
+        "landing-pages",
+        "playful",
+        "colorful",
+        "motion"
+      ]
+    },
+    {
+      "id": "https://ludo.ai/",
+      "url": "https://ludo.ai/",
+      "title": "Ludo.ai",
+      "content_text": "AI game asset pipeline; sprites, icons, textures, music and 3D in one place.\n\ncategory: saas dashboards\ntags: ai, tool, dev",
+      "date_published": "2026-11-26T00:00:00Z",
+      "tags": [
+        "saas-dashboards",
+        "ai",
+        "tool",
+        "dev"
+      ]
+    },
+    {
+      "id": "https://www.monks.com/",
+      "url": "https://www.monks.com/",
+      "title": "Monks",
+      "content_text": "Global content, data, media and tech agency; bold digital brand work.\n\ncategory: portfolios creative\ntags: agency, global, design",
+      "date_published": "2026-11-26T00:00:00Z",
+      "tags": [
+        "portfolios-creative",
+        "agency",
+        "global",
+        "design"
+      ]
+    },
+    {
+      "id": "https://www.neural4d.com/home",
+      "url": "https://www.neural4d.com/home",
+      "title": "Neural4D",
+      "content_text": "Text and image to 3D generator; fast, production-ready assets.\n\ncategory: saas dashboards\ntags: ai, tool, design",
+      "date_published": "2026-11-26T00:00:00Z",
+      "tags": [
+        "saas-dashboards",
+        "ai",
+        "tool",
+        "design"
+      ]
+    },
+    {
+      "id": "https://note.com/",
+      "url": "https://note.com/",
+      "title": "Note",
+      "content_text": "Japanese platform for essays, manga, photos and audio; creator-first publishing.\n\ncategory: reading\ntags: reading, editorial, global",
+      "date_published": "2026-11-26T00:00:00Z",
+      "tags": [
+        "reading",
+        "editorial",
+        "global"
+      ]
+    },
+    {
+      "id": "https://pablotheflamingo.com/",
+      "url": "https://pablotheflamingo.com/",
+      "title": "Pablo the Flamingo",
+      "content_text": "Music-driven illustrated toy; Matter.js and Three.js mischief.\n\ncategory: portfolios creative\ntags: playful, colorful, motion",
+      "date_published": "2026-11-26T00:00:00Z",
+      "tags": [
+        "portfolios-creative",
+        "playful",
+        "colorful",
+        "motion"
+      ]
+    },
+    {
+      "id": "https://www.rabbit.tech/",
+      "url": "https://www.rabbit.tech/",
+      "title": "Rabbit",
+      "content_text": "rabbit OS3 and r1; pocket AI hardware with an agentic web interface.\n\ncategory: landing pages\ntags: hardware, ai, minimal",
+      "date_published": "2026-11-26T00:00:00Z",
+      "tags": [
+        "landing-pages",
+        "hardware",
+        "ai",
+        "minimal"
+      ]
+    }
+  ]
+}

@@ -2,6 +2,8 @@
 layout: null
 permalink: /robots.txt
 ---
+# all crawlers are welcome, including ai agents.
+# compact index: /llms.txt, full index: /llms-full.txt, json: /api/links.json
 User-agent: *
 Allow: /
 
