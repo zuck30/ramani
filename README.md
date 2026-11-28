@@ -108,6 +108,7 @@ the map is also a machine-readable dataset. every surface is static, versioned i
 - [api/search-index.json](https://zuck30.github.io/ramani/api/search-index.json): compact arrays for local search.
 - [api/feed.json](https://zuck30.github.io/ramani/api/feed.json): the 30 newest links as json feed.
 - [data/links.schema.json](data/links.schema.json): the json schema for the source data.
+- [cli](https://zuck30.github.io/ramani/cli/): install and full command reference for the command line tool.
 
 coding agents should start with [AGENTS.md](AGENTS.md), which lists the commands and invariants. run `node scripts/validate.js` before committing.
 
@@ -140,6 +141,7 @@ node mcp/server.js
     <tr><td><code>llms.txt</code></td><td>generated short index for language models; <code>llms-full.txt</code> has every link.</td></tr>
     <tr><td><code>AGENTS.md</code></td><td>the contract and commands for coding agents.</td></tr>
     <tr><td><code>index.html</code></td><td>home page: hero, search, tag filters, command palette and the link grid.</td></tr>
+    <tr><td><code>cli.md</code></td><td>public command line reference at <code>/cli/</code>.</td></tr>
     <tr><td><code>tags.md</code></td><td>controlled tag vocabulary and live counts.</td></tr>
     <tr><td><code>_layouts/</code></td><td>jekyll layout (head, theme boot, page frame).</td></tr>
     <tr><td><code>_includes/</code></td><td>sidebar navigation and footer.</td></tr>

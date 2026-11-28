@@ -110,6 +110,7 @@ commit the data and every regenerated file together.
 # layout
 
 - `index.html` is the home page: hero, search, tag filters, command palette and the grid.
+- `cli.md` is the public command line reference at `/cli/`.
 - `tags.md` is the tag vocabulary with live counts.
 - `_layouts/` and `_includes/` hold the frame.
 - `assets/css/style.css` is the only stylesheet.

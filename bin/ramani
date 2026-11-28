@@ -117,6 +117,7 @@ function printAdd(result) {
   if (result.ok) {
     process.stdout.write('added: ' + result.entry.url + '\n');
     process.stdout.write('regenerated: ' + result.generated.join(', ') + '\n');
+    process.stdout.write('next: review git diff, then commit the data and generated files.\n');
     return;
   }
 

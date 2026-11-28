@@ -21,7 +21,7 @@ curl -s https://zuck30.github.io/ramani/api/links.json \
 
 for language models, start with [`llms.txt`](../llms.txt). it points at this api and at [`llms-full.txt`](../llms-full.txt), which has every link with its note and tags.
 
-to query the same data without http, use `node bin/ramani search "fintech dashboard"` or the local mcp server in [`mcp/`](https://github.com/zuck30/ramani/blob/main/mcp/README.md).
+to query the same data without http, use `node bin/ramani search "fintech dashboard"` or the local mcp server in [`mcp/`](https://github.com/zuck30/ramani/blob/main/mcp/README.md). see [`cli/`](https://zuck30.github.io/ramani/cli/) for the full command reference.
 
 regenerate after editing the data:
 

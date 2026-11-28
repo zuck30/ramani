@@ -1,0 +1,112 @@
+---
+layout: default
+body_class: prose
+title: cli
+description: search, browse, brief and add links from the ramani command line.
+---
+
+# cli
+
+`ramani` is a local command line tool over the same links as this site. it reads [`data/links.json`](https://github.com/zuck30/ramani/blob/main/data/links.json) directly, so it is fast, works offline, and never needs an api key.
+
+# install
+
+the repository already contains the executable. from the repository root, link it into a directory on your `path`:
+
+```bash
+ln -sf "$(pwd)/bin/ramani" /opt/homebrew/bin/ramani
+```
+
+on apple silicon with homebrew, `/opt/homebrew/bin` is already on `path`. on other systems, use `~/.local/bin` or `/usr/local/bin` instead. then check it:
+
+```bash
+ramani stats
+```
+
+# commands
+
+| command | what it does |
+|---------|--------------|
+| `ramani search "fintech dashboard"` | ranked search over title, tags, why and category. prefix matching means `farmers` finds `farm`. |
+| `ramani random --tag minimal` | random links, optionally filtered by tag or category. |
+| `ramani get "Craft"` | one entry by exact url or title, with a search fallback. |
+| `ramani similar "Craft"` | entries sharing tags and category with the source. |
+| `ramani brief "onboarding for farmers"` | the best references for a project, with notes and tags. |
+| `ramani tags` | the controlled tag vocabulary with live counts. |
+| `ramani categories` | categories with counts. |
+| `ramani stats` | link, tag, category and favourite counts. |
+| `ramani validate` | the same checks as `scripts/validate.js`. |
+| `ramani add <url>` | capture a url into a candidate entry. dry run by default. |
+| `ramani add <url> --write` | validate, append, then regenerate the api and readme. |
+
+# filters
+
+every read command accepts the same filters:
+
+```bash
+ramani search "dashboard" --tag minimal --category saas-dashboards --limit 5
+ramani random --tag dark --category fintech
+ramani brief "fintech onboarding" --limit 5
+ramani similar "Mercury" --json
+```
+
+- `--tag` or `--tags`
+- `--category`
+- `--limit`
+- `--favorite`
+- `--json`
+
+# adding a link
+
+the default is a dry run. it fetches the title, description, theme colour and stack hints, deduplicates the url, suggests a category and tags, and validates the candidate without writing anything:
+
+```bash
+ramani add https://example.com
+```
+
+review the entry, then write it:
+
+```bash
+ramani add https://example.com --write
+```
+
+`--write` appends the entry and regenerates `api/`, `llms.txt`, `llms-full.txt` and `README.md`. it never commits or pushes to git.
+
+you can override any suggestion:
+
+```bash
+ramani add https://example.com \
+  --title "example" \
+  --why "one line on what makes it worth keeping." \
+  --tags minimal,saas \
+  --category landing-pages \
+  --favorite \
+  --write
+```
+
+use `--no-fetch` when the page is unavailable or you want to enter everything by hand.
+
+# mcp
+
+the same search functions power a local [mcp server](https://github.com/zuck30/ramani/blob/main/mcp/README.md). use it when you want an agent to call ramani as a tool:
+
+```json
+{
+  "mcp": {
+    "ramani": {
+      "type": "local",
+      "command": ["node", "/absolute/path/to/ramani/mcp/server.js"]
+    }
+  }
+}
+```
+
+# what it does not do
+
+- it does not call a language model.
+- it does not call the supabase chat endpoint.
+- it does not write to `data/links.json` unless you pass `--write`.
+- it does not commit or push to git.
+- it does not use a remote api. `add` is the only command that fetches a page.
+
+those are deliberate boundaries. the cli stays small, deterministic and safe to run in a terminal. reasoning belongs to the agent using the mcp server, and the site chat stays separate.
