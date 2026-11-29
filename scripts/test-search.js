@@ -36,6 +36,21 @@ assert.strictEqual(
   craft.url,
   'get_link should normalise urls'
 );
+assert.strictEqual(
+  search.getLink(links, { url: 'craft.do' }).url,
+  craft.url,
+  'get_link should accept a domain without a scheme'
+);
+assert.strictEqual(
+  search.getLink(links, { url: 'toppai.co.tz' }).url,
+  'https://toppai.co.tz/',
+  'get_link should prefer the exact domain over a similar title'
+);
+assert.strictEqual(
+  search.getLink(links, { url: 'toppai' }).url,
+  'https://toppai.co.tz/',
+  'get_link should prefer an exact host label over a similar title'
+);
 
 const similar = search.similarLinks(links, { title: 'Craft', limit: 5 });
 assert.ok(similar.length > 0, 'similar links should return results');

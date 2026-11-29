@@ -165,8 +165,23 @@ function searchLinks(links, options = {}) {
   }));
 }
 
+function asUrl(value) {
+  const raw = String(value || '').trim();
+  if (!raw || /\s/.test(raw)) return '';
+  if (/^https?:\/\//i.test(raw)) return raw;
+  if (/^[a-z0-9.-]+\.[a-z]{2,}(?:[/:?#]|$)/i.test(raw)) return 'https://' + raw;
+  return '';
+}
+
+function asHost(value) {
+  const raw = String(value || '').trim().toLowerCase();
+  if (!raw || /\s/.test(raw)) return '';
+  return raw.replace(/^https?:\/\//, '').replace(/^www\./, '').split('/')[0].split(':')[0];
+}
+
 function getLink(links, options = {}) {
-  const wantedUrl = options.url ? normalizeUrl(options.url) : '';
+  const urlInput = options.url ? String(options.url) : '';
+  const wantedUrl = urlInput ? normalizeUrl(asUrl(urlInput) || urlInput) : '';
   const wantedTitle = options.title ? String(options.title).trim().toLowerCase() : '';
 
   if (wantedUrl) {
@@ -177,6 +192,30 @@ function getLink(links, options = {}) {
   if (wantedTitle) {
     const exact = links.find((link) => String(link.title).toLowerCase() === wantedTitle);
     if (exact) return exact;
+  }
+
+  // `ramani open toppai` should find toppai.co.tz before it falls back to
+  // text search and matches a different site with a similar title.
+  const wantedHost = asHost(options.url || options.title);
+  if (wantedHost.length >= 3) {
+    const exactHost = links.find((link) => {
+      try {
+        return new URL(link.url).hostname.replace(/^www\./, '').toLowerCase().split('.')[0] === wantedHost;
+      } catch (error) {
+        return false;
+      }
+    });
+    if (exactHost) return exactHost;
+
+    const hostMatches = links.filter((link) => {
+      try {
+        const host = new URL(link.url).hostname.replace(/^www\./, '').toLowerCase();
+        return host.startsWith(wantedHost + '.') || host.startsWith(wantedHost);
+      } catch (error) {
+        return false;
+      }
+    });
+    if (hostMatches.length === 1) return hostMatches[0];
   }
 
   const query = options.url || options.title;
