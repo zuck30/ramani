@@ -1,18 +1,18 @@
 {
   "version": 1,
   "generated_by": "scripts/build-api.js",
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "count": 11,
   "categories": [
     {
       "slug": "landing-pages",
       "label": "landing pages",
-      "count": 66
+      "count": 69
     },
     {
       "slug": "saas-dashboards",
       "label": "saas dashboards",
-      "count": 89
+      "count": 91
     },
     {
       "slug": "fintech",
@@ -37,17 +37,17 @@
     {
       "slug": "education",
       "label": "education",
-      "count": 78
+      "count": 80
     },
     {
       "slug": "portfolios-creative",
       "label": "portfolios creative",
-      "count": 36
+      "count": 37
     },
     {
       "slug": "local-tanzania",
       "label": "local tanzania",
-      "count": 47
+      "count": 48
     },
     {
       "slug": "resources",

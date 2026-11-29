@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generated_by": "scripts/build-api.js",
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "fields": [
     "id",
     "title",
@@ -12,6 +12,128 @@
     "favorite"
   ],
   "links": [
+    [
+      "brevo-com-1fbe09",
+      "Brevo",
+      "https://www.brevo.com/",
+      "Email, SMS and CRM platform; clear product ladder and confident saas marketing.",
+      [
+        "saas",
+        "marketing",
+        "global"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "digitalocean-com-3610b6",
+      "DigitalOcean",
+      "https://www.digitalocean.com/",
+      "AI-native cloud pitch; technical storytelling and a clean developer funnel.",
+      [
+        "cloud",
+        "ai",
+        "dev",
+        "global"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "hytz-co-in-8b8570",
+      "Hytz",
+      "https://www.hytz.co.in/",
+      "Independent marketing agency; strategy and craft told as one clear story.",
+      [
+        "agency",
+        "marketing",
+        "design",
+        "global"
+      ],
+      "portfolios-creative",
+      false
+    ],
+    [
+      "jiji-africa-1e3670",
+      "Jiji Africa",
+      "https://www.jiji.africa/",
+      "African classifieds marketplace; dense listings with a direct, utility-first layout.",
+      [
+        "ecommerce",
+        "africa",
+        "global"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "designx-mit-edu-5ded65",
+      "MIT DesignX",
+      "https://designx.mit.edu/",
+      "MIT design and entrepreneurship program; quiet academic layout with a clear program structure.",
+      [
+        "education",
+        "design",
+        "global"
+      ],
+      "education",
+      false
+    ],
+    [
+      "nawwiwellness-com-3b08f4",
+      "Nawwi Wellness",
+      "https://nawwiwellness.com/",
+      "Dar es Salaam candle studio; scent-led storytelling with a calm, tactile brand.",
+      [
+        "tanzania",
+        "africa",
+        "health",
+        "design"
+      ],
+      "local-tanzania",
+      false
+    ],
+    [
+      "sqlbolt-com-bba1ae",
+      "SQLBolt",
+      "https://sqlbolt.com/",
+      "Interactive SQL lessons; a plain, focused learning interface that gets out of the way.",
+      [
+        "education",
+        "tool",
+        "dev",
+        "global"
+      ],
+      "education",
+      false
+    ],
+    [
+      "topazlabs-com-a8557a",
+      "Topaz Labs",
+      "https://www.topazlabs.com/",
+      "AI photo and video enhancement; benefit-led pages with strong before-and-after proof.",
+      [
+        "ai",
+        "saas",
+        "tool",
+        "global"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "toppa-vn-24b371",
+      "Toppa Solutions",
+      "https://toppa.vn/",
+      "Software studio site; a straightforward services story with a clean technical tone.",
+      [
+        "agency",
+        "dev",
+        "global"
+      ],
+      "landing-pages",
+      false
+    ],
     [
       "craft-do-9c3364",
       "Craft",

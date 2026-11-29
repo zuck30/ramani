@@ -2930,7 +2930,7 @@
   },
   {
     "url": "https://www.nekterjuicebar.com/",
-    "title": "N\u00e9kter Juice Bar",
+    "title": "Nékter Juice Bar",
     "why": "Juice bar chain; fresh, colorful franchise marketing.",
     "tags": [
       "food",
@@ -5023,7 +5023,7 @@
   {
     "url": "https://www.brela.go.tz/",
     "title": "BRELA",
-    "why": "Tanzania\u2019s Business Registrations and Licensing Agency; official portal for company, business, and IP services.",
+    "why": "Tanzania’s Business Registrations and Licensing Agency; official portal for company, business, and IP services.",
     "tags": [
       "tanzania",
       "gov",
@@ -5037,7 +5037,7 @@
   {
     "url": "https://globaledge.msu.edu/",
     "title": "globalEDGE",
-    "why": "Michigan State\u2019s international business knowledge hub with country insights, trade data, and learning resources.",
+    "why": "Michigan State’s international business knowledge hub with country insights, trade data, and learning resources.",
     "tags": [
       "education",
       "reference",
@@ -6664,5 +6664,166 @@
     "category": "portfolios-creative",
     "added": "2026-11-28",
     "favorite": false
+  },
+  {
+    "url": "https://www.jiji.africa/",
+    "title": "Jiji Africa",
+    "why": "African classifieds marketplace; dense listings with a direct, utility-first layout.",
+    "tags": [
+      "ecommerce",
+      "africa",
+      "global"
+    ],
+    "category": "landing-pages",
+    "added": "2026-11-29",
+    "favorite": false,
+    "stack": [
+      "ghost"
+    ],
+    "region": "africa"
+  },
+  {
+    "url": "https://www.brevo.com/",
+    "title": "Brevo",
+    "why": "Email, SMS and CRM platform; clear product ladder and confident saas marketing.",
+    "tags": [
+      "saas",
+      "marketing",
+      "global"
+    ],
+    "category": "saas-dashboards",
+    "added": "2026-11-29",
+    "favorite": false,
+    "stack": [
+      "next.js"
+    ],
+    "region": "global"
+  },
+  {
+    "url": "https://www.digitalocean.com/",
+    "title": "DigitalOcean",
+    "why": "AI-native cloud pitch; technical storytelling and a clean developer funnel.",
+    "tags": [
+      "cloud",
+      "ai",
+      "dev",
+      "global"
+    ],
+    "category": "landing-pages",
+    "added": "2026-11-29",
+    "favorite": false,
+    "stack": [
+      "next.js"
+    ],
+    "palette": [
+      "#000000"
+    ],
+    "region": "global"
+  },
+  {
+    "url": "https://www.hytz.co.in/",
+    "title": "Hytz",
+    "why": "Independent marketing agency; strategy and craft told as one clear story.",
+    "tags": [
+      "agency",
+      "marketing",
+      "design",
+      "global"
+    ],
+    "category": "portfolios-creative",
+    "added": "2026-11-29",
+    "favorite": false,
+    "palette": [
+      "#1f150b"
+    ],
+    "region": "global"
+  },
+  {
+    "url": "https://www.topazlabs.com/",
+    "title": "Topaz Labs",
+    "why": "AI photo and video enhancement; benefit-led pages with strong before-and-after proof.",
+    "tags": [
+      "ai",
+      "saas",
+      "tool",
+      "global"
+    ],
+    "category": "saas-dashboards",
+    "added": "2026-11-29",
+    "favorite": false,
+    "stack": [
+      "webflow"
+    ],
+    "region": "global"
+  },
+  {
+    "url": "https://designx.mit.edu/",
+    "title": "MIT DesignX",
+    "why": "MIT design and entrepreneurship program; quiet academic layout with a clear program structure.",
+    "tags": [
+      "education",
+      "design",
+      "global"
+    ],
+    "category": "education",
+    "added": "2026-11-29",
+    "favorite": false,
+    "stack": [
+      "wordpress"
+    ],
+    "region": "global"
+  },
+  {
+    "url": "https://toppa.vn/",
+    "title": "Toppa Solutions",
+    "why": "Software studio site; a straightforward services story with a clean technical tone.",
+    "tags": [
+      "agency",
+      "dev",
+      "global"
+    ],
+    "category": "landing-pages",
+    "added": "2026-11-29",
+    "favorite": false,
+    "stack": [
+      "wordpress"
+    ],
+    "region": "global"
+  },
+  {
+    "url": "https://sqlbolt.com/",
+    "title": "SQLBolt",
+    "why": "Interactive SQL lessons; a plain, focused learning interface that gets out of the way.",
+    "tags": [
+      "education",
+      "tool",
+      "dev",
+      "global"
+    ],
+    "category": "education",
+    "added": "2026-11-29",
+    "favorite": false,
+    "fonts": [
+      "Ruda"
+    ],
+    "region": "global"
+  },
+  {
+    "url": "https://nawwiwellness.com/",
+    "title": "Nawwi Wellness",
+    "why": "Dar es Salaam candle studio; scent-led storytelling with a calm, tactile brand.",
+    "tags": [
+      "tanzania",
+      "africa",
+      "health",
+      "design"
+    ],
+    "category": "local-tanzania",
+    "added": "2026-11-29",
+    "favorite": false,
+    "stack": [
+      "next.js"
+    ],
+    "region": "tanzania"
   }
 ]

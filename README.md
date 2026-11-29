@@ -10,7 +10,7 @@
 [![website](https://img.shields.io/website?url=https%3A%2F%2Fzuck30.github.io%2Framani%2F&label=website)](https://zuck30.github.io/ramani/)
 [![jekyll](https://img.shields.io/badge/jekyll-3.9-cc0000?logo=jekyll&logoColor=white)](https://jekyllrb.com/)
 [![ruby](https://img.shields.io/badge/ruby-3.x%20%7C%204.x-cc342d?logo=ruby&logoColor=white)](https://www.ruby-lang.org/)
-[![links](https://img.shields.io/badge/links-519-161616)](data/links.json)
+[![links](https://img.shields.io/badge/links-528-161616)](data/links.json)
 [![email](https://img.shields.io/badge/email-mwalyangashadrack%40gmail.com-3b5cf6)](mailto:mwalyangashadrack@gmail.com)
 [![license](https://img.shields.io/badge/license-mit-black)](LICENSE)
 [![prs welcome](https://img.shields.io/badge/prs-welcome-black)](CONTRIBUTION.md)
@@ -25,7 +25,7 @@ visit the [website](https://zuck30.github.io/ramani/) or browse the [tags](https
   </a>
 </p>
 
-**519 links**, last updated 2026-11-28
+**528 links**, last updated 2026-11-29
 
 > the link tables below are generated from [data/links.json](data/links.json). edit that file, not the tables.
 
@@ -292,6 +292,7 @@ beautifully made with love by [shadrackovsky](https://github.com/zuck30).
 | [cofounder](https://cofounder.co/) | startup product pitch; confident, minimal type. | `minimal` `saas` |
 | [craft](https://www.craft.do/) | notes and docs app; soft product-led storytelling with a disciplined visual system. | `saas` `design` `minimal` |
 | [deeplead](https://www.deeplead.io/) | lead timeline predictor; one input, one blunt promise. | `saas` `tool` |
+| [digitalocean](https://www.digitalocean.com/) | ai-native cloud pitch; technical storytelling and a clean developer funnel. | `cloud` `ai` `dev` `global` |
 | [finn.no](https://www.finn.no/) | norwegian classifieds marketplace; dense listings with clear hierarchy. | `ecommerce` `global` `minimal` |
 | [fintie](https://www.fintie.com/) | device case store; clear category merchandising and a light product grid. | `ecommerce` `colorful` `global` |
 | [first orion](https://firstorion.com/) | branded calling and caller id; a dense b2b product site. | `saas` `global` |
@@ -309,6 +310,7 @@ beautifully made with love by [shadrackovsky](https://github.com/zuck30).
 | [james joyce tower](https://joycetower.ie/) | literary museum; collection-led storytelling with confident editorial pacing. | `editorial` `global` `reference` |
 | [jarrett](https://www.gojarrett.com/) | logistics and supply chain site; dense corporate storytelling. | `global` |
 | [jenga](https://www.jenga.com/index.php) | official jenga site; classic block-stacking game brand with products, videos, and shop links. | `playful` `global` |
+| [jiji africa](https://www.jiji.africa/) | african classifieds marketplace; dense listings with a direct, utility-first layout. | `ecommerce` `africa` `global` |
 | [kid disco](https://kiddisco.asmallgame.com/) | webgl browser game with a boy vs bacteria soundtrack; playful arcade energy. | `playful` `colorful` `motion` |
 | [kpmg](https://kpmg.com/xx/en.html) | big four global; sober professional identity at scale. | `global` `editorial` |
 | [logitech g](https://www.logitechg.com/) | gaming gear brand site; product lineup and category merchandising for mice, keyboards, and racing setups. | `hardware` `ecommerce` `gaming` `global` |
@@ -333,6 +335,7 @@ beautifully made with love by [shadrackovsky](https://github.com/zuck30).
 | [somewhere](https://somewhere.com/) | remote talent hiring platform; confident saas marketing. | `saas` `global` `marketing` |
 | [sydney new year's eve](https://www.sydneynewyearseve.com/) | event site; cinematic countdown and a bold typographic lockup. | `cinematic` `colorful` `global` |
 | [teguar](https://teguar.com/) | industrial computers; spec-driven hardware catalogue. | `hardware` `global` |
+| [toppa solutions](https://toppa.vn/) | software studio site; a straightforward services story with a clean technical tone. | `agency` `dev` `global` |
 | [trappers](https://www.trappers.co.za/) | south african outdoor retailer; rugged catalogue pages. | `ecommerce` `africa` |
 | [twitchcon](https://www.twitchcon.com/) | creator convention site; loud, event-first energy. | `playful` `colorful` `global` |
 | [uber eats](https://www.ubereats.com/) | delivery giant; appetite-first commerce patterns. | `food` `ecommerce` `colorful` `global` |
@@ -358,6 +361,7 @@ beautifully made with love by [shadrackovsky](https://github.com/zuck30).
 | [bayesian health](https://www.bayesianhealth.com/) | clinical ai; trustworthy healthcare enterprise pages. | `ai` `saas` |
 | [bloomreach](https://www.bloomreach.com/en) | ai personalization platform; real-time customer experiences across channels. | `ai` `saas` `ecommerce` |
 | [braintrust](https://www.braintrust.dev/) | ai eval platform; developer-grade design. | `ai` `dev` `saas` |
+| [brevo](https://www.brevo.com/) | email, sms and crm platform; clear product ladder and confident saas marketing. | `saas` `marketing` `global` |
 | [c3 ai](https://c3.ai/) | enterprise ai suite; dense but polished b2b. | `ai` `saas` |
 | [calendly](https://calendly.com/) | scheduling standard; frictionless onboarding flows. | `saas` `tool` `minimal` |
 | [cartesia](https://www.cartesia.ai/) | voice ai models; sleek research-flavored landing. | `ai` `saas` `dev` |
@@ -423,6 +427,7 @@ beautifully made with love by [shadrackovsky](https://github.com/zuck30).
 | [tally](https://tally.so/) | free form builder; unlimited forms and a typing-first editor. | `saas` `tool` `minimal` |
 | [ticketpro](https://www.ticketonline.pro/) | event ticketing over whatsapp; scanning and check-in for door staff. | `saas` `tool` `tanzania` |
 | [toonbee](https://toonbee.ai/) | ai cartoon maker; playful toy-like landing. | `ai` `playful` `saas` |
+| [topaz labs](https://www.topazlabs.com/) | ai photo and video enhancement; benefit-led pages with strong before-and-after proof. | `ai` `saas` `tool` `global` |
 | [trackingmore](https://www.trackingmore.com/) | multi-carrier shipment tracking api and dashboard for ecommerce and logistics. | `saas` `dev` `tool` `global` |
 | [trae ai](https://www.trae.ai/) | ai coding assistant and ide for building software faster. | `ai` `dev` `tool` |
 | [twin](https://twin.so/) | ai agent platform; build and run autonomous agents. | `ai` `saas` `tool` |
@@ -559,6 +564,7 @@ beautifully made with love by [shadrackovsky](https://github.com/zuck30).
 | [mest africa](https://meltwater.org/) | pan-african tech entrepreneurship training, incubation, and seed funding. | `education` `africa` `dev` `nonprofit` |
 | [middlesex university](https://www.mdx.ac.uk/) | london university; solid course marketing. | `education` `global` |
 | [mit](https://web.mit.edu/) | massachusetts institute of technology's main site for academics, research, admissions, and campus life. | `education` `reference` `global` |
+| [mit designx](https://designx.mit.edu/) | mit design and entrepreneurship program; quiet academic layout with a clear program structure. | `education` `design` `global` |
 | [musiquest](https://app.musiquest.com/welcome) | creative, game-like way to learn music online. | `education` `tool` `playful` |
 | [njit](https://www.njit.edu/) | new jersey institute of technology's site for stem academics, research, admissions, and campus life. | `education` `reference` `global` |
 | [penn state](https://www.psu.edu/) | pennsylvania state university's main site covering academics, admissions, research, and campus life. | `education` `reference` `global` |
@@ -567,6 +573,7 @@ beautifully made with love by [shadrackovsky](https://github.com/zuck30).
 | [scout](https://www.scoutforschools.com/) | agentic student information system; enrollment, compliance and reporting in one record. | `education` `saas` `ai` |
 | [shule direct](https://www.shuledirect.co.tz/) | tanzanian digital learning platform with curriculum-aligned content, revision tools, and resources for students and teachers. | `tanzania` `africa` `education` `edtech` |
 | [skillshare](https://www.skillshare.com/en/) | creative classes; friendly course marketplace. | `education` `playful` `global` |
+| [sqlbolt](https://sqlbolt.com/) | interactive sql lessons; a plain, focused learning interface that gets out of the way. | `education` `tool` `dev` `global` |
 | [the odin project](https://www.theodinproject.com/) | free full-stack curriculum; the gold standard path. | `education` `dev` `oss` |
 | [the rust book](https://doc.rust-lang.org/book/) | the canonical free rust text. | `dev` `oss` `education` `reference` |
 | [todai weblab](https://weblab.t.u-tokyo.ac.jp/en/) | tokyo web lab; academic but sharp portfolio. | `education` `dev` |
@@ -611,6 +618,7 @@ beautifully made with love by [shadrackovsky](https://github.com/zuck30).
 | [good web solutions](https://goodweb.com.au/) | australian wordpress studio; straightforward small-business site design. | `agency` `design` `global` |
 | [hacker.works](https://hacker.works/) | digital product and innovation studio building software, growth, and ai solutions for teams and ventures. | `agency` `dev` `global` |
 | [hey clicky](https://www.heyclicky.com/) | little interactive toy; cursor and click delight. | `playful` `cursor` |
+| [hytz](https://www.hytz.co.in/) | independent marketing agency; strategy and craft told as one clear story. | `agency` `marketing` `design` `global` |
 | [innocent masuki](https://innocentmasuki.me/) | software engineer from dar es salaam, tanzania, with expertise in front-end development (react, react native, swift, kotlin), typescript, and various technologies. currently working at jigsol applied intelligence in london. | `developer` `portfolio` `frontend` `tanzania` `software-engineer` |
 | [jackson dean](https://www.jacksondeanmusic.com/) | artist site; tour dates and records for a country act. | `editorial` `global` |
 | [lance alexander](https://www.lance-alexander.net/) | recruitment firm; clean executive branding. | `agency` `minimal` |
@@ -669,6 +677,7 @@ beautifully made with love by [shadrackovsky](https://github.com/zuck30).
 | [marie stopes tanzania](https://www.mariestopes.or.tz/) | health nonprofit; warm, accessible local site. | `tanzania` `nonprofit` `africa` |
 | [ministry of natural resources and tourism](https://maliasili.go.tz/) | tanzanian ministry site; official tourism and conservation information. | `tanzania` `africa` `gov` |
 | [mnrt portal](https://portal.maliasili.go.tz/) | ministry of natural resources and tourism portal; sector services and notices. | `tanzania` `africa` `gov` |
+| [nawwi wellness](https://nawwiwellness.com/) | dar es salaam candle studio; scent-led storytelling with a calm, tactile brand. | `tanzania` `africa` `health` `design` |
 | [netpoa](https://netpoa.com/) | dar isp; direct packages and pricing. | `tanzania` `africa` |
 | [nhif self service](https://selfservice.nhif.or.tz/home) | government self-service portal; practical forms. | `tanzania` `gov` `africa` |
 | [nilipe](https://nilipe.co.tz/) | swahili-named payments play; watch this space. | `tanzania` `africa` `fintech` |

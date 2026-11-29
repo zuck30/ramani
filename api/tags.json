@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generated_by": "scripts/build-api.js",
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "groups": [
     {
       "name": "theme",
@@ -98,7 +98,7 @@
   "tags": [
     {
       "name": "dev",
-      "count": 140,
+      "count": 143,
       "categories": [
         "resources",
         "saas-dashboards",
@@ -112,7 +112,7 @@
     },
     {
       "name": "tool",
-      "count": 138,
+      "count": 140,
       "categories": [
         "resources",
         "saas-dashboards",
@@ -124,7 +124,7 @@
     },
     {
       "name": "saas",
-      "count": 133,
+      "count": 135,
       "categories": [
         "saas-dashboards",
         "resources",
@@ -137,7 +137,7 @@
     },
     {
       "name": "global",
-      "count": 125,
+      "count": 133,
       "categories": [
         "landing-pages",
         "resources",
@@ -165,7 +165,7 @@
     },
     {
       "name": "ai",
-      "count": 92,
+      "count": 94,
       "categories": [
         "saas-dashboards",
         "resources",
@@ -179,7 +179,7 @@
     },
     {
       "name": "education",
-      "count": 81,
+      "count": 83,
       "categories": [
         "education",
         "agriculture-farms",
@@ -189,7 +189,7 @@
     },
     {
       "name": "africa",
-      "count": 66,
+      "count": 68,
       "categories": [
         "local-tanzania",
         "fintech",
@@ -203,7 +203,7 @@
     },
     {
       "name": "tanzania",
-      "count": 57,
+      "count": 58,
       "categories": [
         "local-tanzania",
         "fintech",
@@ -274,7 +274,7 @@
     },
     {
       "name": "agency",
-      "count": 28,
+      "count": 30,
       "categories": [
         "portfolios-creative",
         "saas-dashboards",
@@ -283,26 +283,26 @@
       ]
     },
     {
+      "name": "design",
+      "count": 28,
+      "categories": [
+        "portfolios-creative",
+        "resources",
+        "landing-pages",
+        "education",
+        "local-tanzania",
+        "saas-dashboards"
+      ]
+    },
+    {
       "name": "ecommerce",
-      "count": 26,
+      "count": 27,
       "categories": [
         "landing-pages",
         "local-tanzania",
         "resources",
         "saas-dashboards",
         "fintech"
-      ]
-    },
-    {
-      "name": "design",
-      "count": 25,
-      "categories": [
-        "resources",
-        "portfolios-creative",
-        "landing-pages",
-        "education",
-        "local-tanzania",
-        "saas-dashboards"
       ]
     },
     {
@@ -349,10 +349,11 @@
     },
     {
       "name": "cloud",
-      "count": 15,
+      "count": 16,
       "categories": [
         "saas-dashboards",
         "resources",
+        "landing-pages",
         "local-tanzania"
       ]
     },
@@ -458,6 +459,23 @@
       ]
     },
     {
+      "name": "marketing",
+      "count": 4,
+      "categories": [
+        "saas-dashboards",
+        "landing-pages",
+        "portfolios-creative"
+      ]
+    },
+    {
+      "name": "health",
+      "count": 3,
+      "categories": [
+        "education",
+        "local-tanzania"
+      ]
+    },
+    {
       "name": "light",
       "count": 3,
       "categories": [
@@ -482,25 +500,10 @@
       ]
     },
     {
-      "name": "health",
-      "count": 2,
-      "categories": [
-        "education"
-      ]
-    },
-    {
       "name": "kenya",
       "count": 2,
       "categories": [
         "portfolios-creative"
-      ]
-    },
-    {
-      "name": "marketing",
-      "count": 2,
-      "categories": [
-        "landing-pages",
-        "saas-dashboards"
       ]
     },
     {

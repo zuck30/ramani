@@ -8,6 +8,126 @@
   "generated_by": "scripts/build-api.js",
   "items": [
     {
+      "id": "https://www.brevo.com/",
+      "url": "https://www.brevo.com/",
+      "title": "Brevo",
+      "content_text": "Email, SMS and CRM platform; clear product ladder and confident saas marketing.\n\ncategory: saas dashboards\ntags: saas, marketing, global",
+      "date_published": "2026-11-29T00:00:00Z",
+      "tags": [
+        "saas-dashboards",
+        "saas",
+        "marketing",
+        "global"
+      ]
+    },
+    {
+      "id": "https://www.digitalocean.com/",
+      "url": "https://www.digitalocean.com/",
+      "title": "DigitalOcean",
+      "content_text": "AI-native cloud pitch; technical storytelling and a clean developer funnel.\n\ncategory: landing pages\ntags: cloud, ai, dev, global",
+      "date_published": "2026-11-29T00:00:00Z",
+      "tags": [
+        "landing-pages",
+        "cloud",
+        "ai",
+        "dev",
+        "global"
+      ]
+    },
+    {
+      "id": "https://www.hytz.co.in/",
+      "url": "https://www.hytz.co.in/",
+      "title": "Hytz",
+      "content_text": "Independent marketing agency; strategy and craft told as one clear story.\n\ncategory: portfolios creative\ntags: agency, marketing, design, global",
+      "date_published": "2026-11-29T00:00:00Z",
+      "tags": [
+        "portfolios-creative",
+        "agency",
+        "marketing",
+        "design",
+        "global"
+      ]
+    },
+    {
+      "id": "https://www.jiji.africa/",
+      "url": "https://www.jiji.africa/",
+      "title": "Jiji Africa",
+      "content_text": "African classifieds marketplace; dense listings with a direct, utility-first layout.\n\ncategory: landing pages\ntags: ecommerce, africa, global",
+      "date_published": "2026-11-29T00:00:00Z",
+      "tags": [
+        "landing-pages",
+        "ecommerce",
+        "africa",
+        "global"
+      ]
+    },
+    {
+      "id": "https://designx.mit.edu/",
+      "url": "https://designx.mit.edu/",
+      "title": "MIT DesignX",
+      "content_text": "MIT design and entrepreneurship program; quiet academic layout with a clear program structure.\n\ncategory: education\ntags: education, design, global",
+      "date_published": "2026-11-29T00:00:00Z",
+      "tags": [
+        "education",
+        "design",
+        "global"
+      ]
+    },
+    {
+      "id": "https://nawwiwellness.com/",
+      "url": "https://nawwiwellness.com/",
+      "title": "Nawwi Wellness",
+      "content_text": "Dar es Salaam candle studio; scent-led storytelling with a calm, tactile brand.\n\ncategory: local tanzania\ntags: tanzania, africa, health, design",
+      "date_published": "2026-11-29T00:00:00Z",
+      "tags": [
+        "local-tanzania",
+        "tanzania",
+        "africa",
+        "health",
+        "design"
+      ]
+    },
+    {
+      "id": "https://sqlbolt.com/",
+      "url": "https://sqlbolt.com/",
+      "title": "SQLBolt",
+      "content_text": "Interactive SQL lessons; a plain, focused learning interface that gets out of the way.\n\ncategory: education\ntags: education, tool, dev, global",
+      "date_published": "2026-11-29T00:00:00Z",
+      "tags": [
+        "education",
+        "tool",
+        "dev",
+        "global"
+      ]
+    },
+    {
+      "id": "https://www.topazlabs.com/",
+      "url": "https://www.topazlabs.com/",
+      "title": "Topaz Labs",
+      "content_text": "AI photo and video enhancement; benefit-led pages with strong before-and-after proof.\n\ncategory: saas dashboards\ntags: ai, saas, tool, global",
+      "date_published": "2026-11-29T00:00:00Z",
+      "tags": [
+        "saas-dashboards",
+        "ai",
+        "saas",
+        "tool",
+        "global"
+      ]
+    },
+    {
+      "id": "https://toppa.vn/",
+      "url": "https://toppa.vn/",
+      "title": "Toppa Solutions",
+      "content_text": "Software studio site; a straightforward services story with a clean technical tone.\n\ncategory: landing pages\ntags: agency, dev, global",
+      "date_published": "2026-11-29T00:00:00Z",
+      "tags": [
+        "landing-pages",
+        "agency",
+        "dev",
+        "global"
+      ]
+    },
+    {
       "id": "https://www.craft.do/",
       "url": "https://www.craft.do/",
       "title": "Craft",
@@ -275,121 +395,6 @@
         "playful",
         "motion",
         "design"
-      ]
-    },
-    {
-      "id": "https://heraclosgame.com/",
-      "url": "https://heraclosgame.com/",
-      "title": "Heraclos",
-      "content_text": "WebGL adventure game; Gobelins student project with cinematic atmosphere.\n\ncategory: landing pages\ntags: playful, motion, design",
-      "date_published": "2026-11-26T00:00:00Z",
-      "tags": [
-        "landing-pages",
-        "playful",
-        "motion",
-        "design"
-      ]
-    },
-    {
-      "id": "https://itrust.co.tz/",
-      "url": "https://itrust.co.tz/",
-      "title": "iTrust Finance",
-      "content_text": "Tanzanian investment, brokerage, loans and payments platform; one-stop finance marketing.\n\ncategory: fintech\ntags: fintech, tanzania, africa",
-      "date_published": "2026-11-26T00:00:00Z",
-      "tags": [
-        "fintech",
-        "tanzania",
-        "africa"
-      ]
-    },
-    {
-      "id": "https://kiddisco.asmallgame.com/",
-      "url": "https://kiddisco.asmallgame.com/",
-      "title": "Kid Disco",
-      "content_text": "WebGL browser game with a Boy vs Bacteria soundtrack; playful arcade energy.\n\ncategory: landing pages\ntags: playful, colorful, motion",
-      "date_published": "2026-11-26T00:00:00Z",
-      "tags": [
-        "landing-pages",
-        "playful",
-        "colorful",
-        "motion"
-      ]
-    },
-    {
-      "id": "https://ludo.ai/",
-      "url": "https://ludo.ai/",
-      "title": "Ludo.ai",
-      "content_text": "AI game asset pipeline; sprites, icons, textures, music and 3D in one place.\n\ncategory: saas dashboards\ntags: ai, tool, dev",
-      "date_published": "2026-11-26T00:00:00Z",
-      "tags": [
-        "saas-dashboards",
-        "ai",
-        "tool",
-        "dev"
-      ]
-    },
-    {
-      "id": "https://www.monks.com/",
-      "url": "https://www.monks.com/",
-      "title": "Monks",
-      "content_text": "Global content, data, media and tech agency; bold digital brand work.\n\ncategory: portfolios creative\ntags: agency, global, design",
-      "date_published": "2026-11-26T00:00:00Z",
-      "tags": [
-        "portfolios-creative",
-        "agency",
-        "global",
-        "design"
-      ]
-    },
-    {
-      "id": "https://www.neural4d.com/home",
-      "url": "https://www.neural4d.com/home",
-      "title": "Neural4D",
-      "content_text": "Text and image to 3D generator; fast, production-ready assets.\n\ncategory: saas dashboards\ntags: ai, tool, design",
-      "date_published": "2026-11-26T00:00:00Z",
-      "tags": [
-        "saas-dashboards",
-        "ai",
-        "tool",
-        "design"
-      ]
-    },
-    {
-      "id": "https://note.com/",
-      "url": "https://note.com/",
-      "title": "Note",
-      "content_text": "Japanese platform for essays, manga, photos and audio; creator-first publishing.\n\ncategory: reading\ntags: reading, editorial, global",
-      "date_published": "2026-11-26T00:00:00Z",
-      "tags": [
-        "reading",
-        "editorial",
-        "global"
-      ]
-    },
-    {
-      "id": "https://pablotheflamingo.com/",
-      "url": "https://pablotheflamingo.com/",
-      "title": "Pablo the Flamingo",
-      "content_text": "Music-driven illustrated toy; Matter.js and Three.js mischief.\n\ncategory: portfolios creative\ntags: playful, colorful, motion",
-      "date_published": "2026-11-26T00:00:00Z",
-      "tags": [
-        "portfolios-creative",
-        "playful",
-        "colorful",
-        "motion"
-      ]
-    },
-    {
-      "id": "https://www.rabbit.tech/",
-      "url": "https://www.rabbit.tech/",
-      "title": "Rabbit",
-      "content_text": "rabbit OS3 and r1; pocket AI hardware with an agentic web interface.\n\ncategory: landing pages\ntags: hardware, ai, minimal",
-      "date_published": "2026-11-26T00:00:00Z",
-      "tags": [
-        "landing-pages",
-        "hardware",
-        "ai",
-        "minimal"
       ]
     }
   ]

@@ -1,8 +1,8 @@
 # ramani full index
 
-> ramani is a hand-curated map of 519 good, unsloppy, tasteful websites. every entry has a one-line note on why it is worth keeping, one category, and tags from a controlled vocabulary.
+> ramani is a hand-curated map of 528 good, unsloppy, tasteful websites. every entry has a one-line note on why it is worth keeping, one category, and tags from a controlled vocabulary.
 
-519 links, updated 2026-11-28. source: https://zuck30.github.io/ramani/api/links.json. licence: mit.
+528 links, updated 2026-11-29. source: https://zuck30.github.io/ramani/api/links.json. licence: mit.
 
 # landing pages
 
@@ -22,6 +22,7 @@
 - [Cofounder](<https://cofounder.co/>): Startup product pitch; confident, minimal type. (tags: minimal, saas; added: 2026-11-12)
 - [Craft](<https://www.craft.do/>): Notes and docs app; soft product-led storytelling with a disciplined visual system. (tags: saas, design, minimal; added: 2026-11-28)
 - [DeepLead](<https://www.deeplead.io/>): lead timeline predictor; one input, one blunt promise. (tags: saas, tool; added: 2026-11-22)
+- [DigitalOcean](<https://www.digitalocean.com/>): AI-native cloud pitch; technical storytelling and a clean developer funnel. (tags: cloud, ai, dev, global; added: 2026-11-29)
 - [Finn.no](<https://www.finn.no/>): Norwegian classifieds marketplace; dense listings with clear hierarchy. (tags: ecommerce, global, minimal; added: 2026-11-21)
 - [Fintie](<https://www.fintie.com/>): device case store; clear category merchandising and a light product grid. (tags: ecommerce, colorful, global; added: 2026-11-22)
 - [First Orion](<https://firstorion.com/>): branded calling and caller id; a dense b2b product site. (tags: saas, global; added: 2026-11-22)
@@ -39,6 +40,7 @@
 - [James Joyce Tower](<https://joycetower.ie/>): Literary museum; collection-led storytelling with confident editorial pacing. (tags: editorial, global, reference; added: 2026-11-27)
 - [Jarrett](<https://www.gojarrett.com/>): logistics and supply chain site; dense corporate storytelling. (tags: global; added: 2026-11-22)
 - [Jenga](<https://www.jenga.com/index.php>): Official Jenga site; classic block-stacking game brand with products, videos, and shop links. (tags: playful, global; added: 2026-11-16)
+- [Jiji Africa](<https://www.jiji.africa/>): African classifieds marketplace; dense listings with a direct, utility-first layout. (tags: ecommerce, africa, global; added: 2026-11-29)
 - [Kid Disco](<https://kiddisco.asmallgame.com/>): WebGL browser game with a Boy vs Bacteria soundtrack; playful arcade energy. (tags: playful, colorful, motion; added: 2026-11-26)
 - [KPMG](<https://kpmg.com/xx/en.html>): Big Four global; sober professional identity at scale. (tags: global, editorial; added: 2026-11-12)
 - [Logitech G](<https://www.logitechg.com/>): Gaming gear brand site; product lineup and category merchandising for mice, keyboards, and racing setups. (tags: hardware, ecommerce, gaming, global; added: 2026-11-15)
@@ -63,6 +65,7 @@
 - [Somewhere](<https://somewhere.com/>): Remote talent hiring platform; confident saas marketing. (tags: saas, global, marketing; added: 2026-11-23)
 - [Sydney New Year's Eve](<https://www.sydneynewyearseve.com/>): event site; cinematic countdown and a bold typographic lockup. (tags: cinematic, colorful, global; added: 2026-11-23)
 - [Teguar](<https://teguar.com/>): Industrial computers; spec-driven hardware catalogue. (tags: hardware, global; added: 2026-11-12)
+- [Toppa Solutions](<https://toppa.vn/>): Software studio site; a straightforward services story with a clean technical tone. (tags: agency, dev, global; added: 2026-11-29)
 - [Trappers](<https://www.trappers.co.za/>): South African outdoor retailer; rugged catalogue pages. (tags: ecommerce, africa; added: 2026-11-12)
 - [TwitchCon](<https://www.twitchcon.com/>): creator convention site; loud, event-first energy. (tags: playful, colorful, global; added: 2026-11-23)
 - [Uber Eats](<https://www.ubereats.com/>): Delivery giant; appetite-first commerce patterns. (tags: food, ecommerce, colorful, global; added: 2026-11-12)
@@ -86,6 +89,7 @@
 - [Bayesian Health](<https://www.bayesianhealth.com/>): Clinical AI; trustworthy healthcare enterprise pages. (tags: ai, saas; added: 2026-11-12)
 - [Bloomreach](<https://www.bloomreach.com/en>): AI personalization platform; real-time customer experiences across channels. (tags: ai, saas, ecommerce; added: 2026-11-26)
 - [Braintrust](<https://www.braintrust.dev/>): AI eval platform; developer-grade design. (tags: ai, dev, saas; added: 2026-11-12)
+- [Brevo](<https://www.brevo.com/>): Email, SMS and CRM platform; clear product ladder and confident saas marketing. (tags: saas, marketing, global; added: 2026-11-29)
 - [C3 AI](<https://c3.ai/>): Enterprise AI suite; dense but polished B2B. (tags: ai, saas; added: 2026-11-12)
 - [Calendly](<https://calendly.com/>): Scheduling standard; frictionless onboarding flows. (tags: saas, tool, minimal; added: 2026-11-12)
 - [Cartesia](<https://www.cartesia.ai/>): Voice AI models; sleek research-flavored landing. (tags: ai, saas, dev; added: 2026-11-12)
@@ -151,6 +155,7 @@
 - [Tally](<https://tally.so/>): free form builder; unlimited forms and a typing-first editor. (tags: saas, tool, minimal; added: 2026-11-22)
 - [Ticketpro](<https://www.ticketonline.pro/>): event ticketing over whatsapp; scanning and check-in for door staff. (tags: saas, tool, tanzania; added: 2026-11-22)
 - [Toonbee](<https://toonbee.ai/>): AI cartoon maker; playful toy-like landing. (tags: ai, playful, saas; added: 2026-11-12)
+- [Topaz Labs](<https://www.topazlabs.com/>): AI photo and video enhancement; benefit-led pages with strong before-and-after proof. (tags: ai, saas, tool, global; added: 2026-11-29)
 - [TrackingMore](<https://www.trackingmore.com/>): Multi-carrier shipment tracking API and dashboard for ecommerce and logistics. (tags: saas, dev, tool, global; added: 2026-11-17)
 - [Trae AI](<https://www.trae.ai/>): AI coding assistant and IDE for building software faster. (tags: ai, dev, tool; added: 2026-11-17)
 - [Twin](<https://twin.so/>): AI agent platform; build and run autonomous agents. (tags: ai, saas, tool; added: 2026-11-23)
@@ -277,6 +282,7 @@
 - [MEST Africa](<https://meltwater.org/>): Pan-African tech entrepreneurship training, incubation, and seed funding. (tags: education, africa, dev, nonprofit; added: 2026-11-17)
 - [Middlesex University](<https://www.mdx.ac.uk/>): London university; solid course marketing. (tags: education, global; added: 2026-11-12)
 - [MIT](<https://web.mit.edu/>): Massachusetts Institute of Technology's main site for academics, research, admissions, and campus life. (tags: education, reference, global; added: 2026-11-17)
+- [MIT DesignX](<https://designx.mit.edu/>): MIT design and entrepreneurship program; quiet academic layout with a clear program structure. (tags: education, design, global; added: 2026-11-29)
 - [MusiQuest](<https://app.musiquest.com/welcome>): Creative, game-like way to learn music online. (tags: education, tool, playful; added: 2026-11-17)
 - [NJIT](<https://www.njit.edu/>): New Jersey Institute of Technology's site for STEM academics, research, admissions, and campus life. (tags: education, reference, global; added: 2026-11-17)
 - [Penn State](<https://www.psu.edu/>): Pennsylvania State University's main site covering academics, admissions, research, and campus life. (tags: education, reference, global; added: 2026-11-17)
@@ -285,6 +291,7 @@
 - [Scout](<https://www.scoutforschools.com/>): Agentic student information system; enrollment, compliance and reporting in one record. (tags: education, saas, ai; added: 2026-11-28)
 - [Shule Direct](<https://www.shuledirect.co.tz/>): Tanzanian digital learning platform with curriculum-aligned content, revision tools, and resources for students and teachers. (tags: tanzania, africa, education, edtech; added: 2026-11-15)
 - [Skillshare](<https://www.skillshare.com/en/>): Creative classes; friendly course marketplace. (tags: education, playful, global; added: 2026-11-12)
+- [SQLBolt](<https://sqlbolt.com/>): Interactive SQL lessons; a plain, focused learning interface that gets out of the way. (tags: education, tool, dev, global; added: 2026-11-29)
 - [The Odin Project](<https://www.theodinproject.com/>): Free full-stack curriculum; the gold standard path. (tags: education, dev, oss; added: 2026-11-12; favourite)
 - [The Rust Book](<https://doc.rust-lang.org/book/>): The canonical free Rust text. (tags: dev, oss, education, reference; added: 2026-11-12)
 - [Todai WebLab](<https://weblab.t.u-tokyo.ac.jp/en/>): Tokyo web lab; academic but sharp portfolio. (tags: education, dev; added: 2026-11-12)
@@ -327,6 +334,7 @@
 - [Good Web Solutions](<https://goodweb.com.au/>): australian wordpress studio; straightforward small-business site design. (tags: agency, design, global; added: 2026-11-22)
 - [hacker.works](<https://hacker.works/>): Digital product and innovation studio building software, growth, and AI solutions for teams and ventures. (tags: agency, dev, global; added: 2026-11-16)
 - [Hey Clicky](<https://www.heyclicky.com/>): Little interactive toy; cursor and click delight. (tags: playful, cursor; added: 2026-11-12)
+- [Hytz](<https://www.hytz.co.in/>): Independent marketing agency; strategy and craft told as one clear story. (tags: agency, marketing, design, global; added: 2026-11-29)
 - [Innocent Masuki](<https://innocentmasuki.me/>): Software engineer from Dar es Salaam, Tanzania, with expertise in front-end development (React, React Native, Swift, Kotlin), TypeScript, and various technologies. Currently working at Jigsol Applied Intelligence in London. (tags: developer, portfolio, frontend, tanzania, software-engineer; added: 2026-11-12)
 - [Jackson Dean](<https://www.jacksondeanmusic.com/>): artist site; tour dates and records for a country act. (tags: editorial, global; added: 2026-11-22)
 - [Lance Alexander](<https://www.lance-alexander.net/>): Recruitment firm; clean executive branding. (tags: agency, minimal; added: 2026-11-12)
@@ -383,6 +391,7 @@
 - [Marie Stopes Tanzania](<https://www.mariestopes.or.tz/>): Health nonprofit; warm, accessible local site. (tags: tanzania, nonprofit, africa; added: 2026-11-12)
 - [Ministry of Natural Resources and Tourism](<https://maliasili.go.tz/>): Tanzanian ministry site; official tourism and conservation information. (tags: tanzania, africa, gov; added: 2026-11-21)
 - [MNRT Portal](<https://portal.maliasili.go.tz/>): Ministry of Natural Resources and Tourism portal; sector services and notices. (tags: tanzania, africa, gov; added: 2026-11-21)
+- [Nawwi Wellness](<https://nawwiwellness.com/>): Dar es Salaam candle studio; scent-led storytelling with a calm, tactile brand. (tags: tanzania, africa, health, design; added: 2026-11-29)
 - [NetPoa](<https://netpoa.com/>): Dar ISP; direct packages and pricing. (tags: tanzania, africa; added: 2026-11-12)
 - [NHIF Self Service](<https://selfservice.nhif.or.tz/home>): Government self-service portal; practical forms. (tags: tanzania, gov, africa; added: 2026-11-12)
 - [Nilipe](<https://nilipe.co.tz/>): Swahili-named payments play; watch this space. (tags: tanzania, africa, fintech; added: 2026-11-12)
