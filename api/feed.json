@@ -115,6 +115,21 @@
       ]
     },
     {
+      "id": "https://toppai.co.tz/",
+      "url": "https://toppai.co.tz/",
+      "title": "Toppa AI",
+      "content_text": "Tanzanian AI CV builder; a focused template flow that gets you to a finished export fast.\n\ncategory: local tanzania\ntags: tanzania, africa, ai, tool, saas",
+      "date_published": "2026-11-29T00:00:00Z",
+      "tags": [
+        "local-tanzania",
+        "tanzania",
+        "africa",
+        "ai",
+        "tool",
+        "saas"
+      ]
+    },
+    {
       "id": "https://toppa.vn/",
       "url": "https://toppa.vn/",
       "title": "Toppa Solutions",
@@ -382,19 +397,6 @@
         "ai",
         "saas",
         "tool"
-      ]
-    },
-    {
-      "id": "https://helloenjoy.itch.io/hellorun",
-      "url": "https://helloenjoy.itch.io/hellorun",
-      "title": "Hello Run",
-      "content_text": "Hypnotic 3D runner game built around speed and rhythm.\n\ncategory: landing pages\ntags: playful, motion, design",
-      "date_published": "2026-11-26T00:00:00Z",
-      "tags": [
-        "landing-pages",
-        "playful",
-        "motion",
-        "design"
       ]
     }
   ]

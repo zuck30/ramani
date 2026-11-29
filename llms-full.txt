@@ -1,8 +1,8 @@
 # ramani full index
 
-> ramani is a hand-curated map of 528 good, unsloppy, tasteful websites. every entry has a one-line note on why it is worth keeping, one category, and tags from a controlled vocabulary.
+> ramani is a hand-curated map of 529 good, unsloppy, tasteful websites. every entry has a one-line note on why it is worth keeping, one category, and tags from a controlled vocabulary.
 
-528 links, updated 2026-11-29. source: https://zuck30.github.io/ramani/api/links.json. licence: mit.
+529 links, updated 2026-11-29. source: https://zuck30.github.io/ramani/api/links.json. licence: mit.
 
 # landing pages
 
@@ -405,6 +405,7 @@
 - [TanzaJob](<https://www.tanzajob.com/>): Local job board; functional listing UX. (tags: tanzania, africa, tool; added: 2026-11-12)
 - [Tanzania Bureau of Standards](<https://www.tbs.go.tz/>): Standards bureau; institutional and formal. (tags: tanzania, gov, africa; added: 2026-11-12)
 - [Tausi](<https://tausi.tamisemi.go.tz>): Government jobs portal; dense but functional. (tags: tanzania, gov, africa; added: 2026-11-12)
+- [Toppa AI](<https://toppai.co.tz/>): Tanzanian AI CV builder; a focused template flow that gets you to a finished export fast. (tags: tanzania, africa, ai, tool, saas; added: 2026-11-29)
 - [UTEL](<https://utel.co.tz/>): Tanzanian ISP; straightforward telecom services. (tags: tanzania, africa; added: 2026-11-12)
 - [VF Tanzania](<https://www.vftz.co.tz/>): Tanzanian outfit; unclassified - revisit. (tags: tanzania, reference; added: 2026-11-12)
 - [Wazo Host](<https://wazohost.co.tz/>): Tanzanian hosting; no-frills local infrastructure. (tags: tanzania, dev, africa; added: 2026-11-12)

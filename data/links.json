@@ -6825,5 +6825,27 @@
       "next.js"
     ],
     "region": "tanzania"
+  },
+  {
+    "url": "https://toppai.co.tz/",
+    "title": "Toppa AI",
+    "why": "Tanzanian AI CV builder; a focused template flow that gets you to a finished export fast.",
+    "tags": [
+      "tanzania",
+      "africa",
+      "ai",
+      "tool",
+      "saas"
+    ],
+    "category": "local-tanzania",
+    "added": "2026-11-29",
+    "favorite": false,
+    "stack": [
+      "next.js"
+    ],
+    "palette": [
+      "#55606D"
+    ],
+    "region": "tanzania"
   }
 ]

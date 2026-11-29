@@ -9,7 +9,7 @@
   "schema": "https://zuck30.github.io/ramani/data/links.schema.json",
   "license": "MIT",
   "order": "added descending, then title",
-  "count": 528,
+  "count": 529,
   "links": [
     {
       "id": "brevo-com-1fbe09",
@@ -162,6 +162,29 @@
         "webflow"
       ],
       "region": "global"
+    },
+    {
+      "id": "toppai-co-tz-3af88f",
+      "url": "https://toppai.co.tz/",
+      "title": "Toppa AI",
+      "why": "Tanzanian AI CV builder; a focused template flow that gets you to a finished export fast.",
+      "tags": [
+        "tanzania",
+        "africa",
+        "ai",
+        "tool",
+        "saas"
+      ],
+      "category": "local-tanzania",
+      "added": "2026-11-29",
+      "favorite": false,
+      "palette": [
+        "#55606D"
+      ],
+      "stack": [
+        "next.js"
+      ],
+      "region": "tanzania"
     },
     {
       "id": "toppa-vn-24b371",
