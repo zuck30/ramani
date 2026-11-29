@@ -6,8 +6,10 @@ const path = require('path');
 const { spawnSync } = require('child_process');
 
 const { ROOT } = require('./lib/site');
+const { readLinks } = require('./lib/links');
 
 const server = path.join(ROOT, 'mcp', 'server.js');
+const expectedLinks = readLinks().length;
 const messages = [
   {
     jsonrpc: '2.0',
@@ -65,10 +67,8 @@ assert.strictEqual(
   1,
   'search_links should honour the limit'
 );
-assert.ok(
-  stats.result.contents[0].text.includes('519'),
-  'resources/read should return the stats'
-);
+const statsReport = JSON.parse(stats.result.contents[0].text);
+assert.strictEqual(statsReport.links, expectedLinks, 'resources/read should return the current stats');
 assert.ok(
   prompt.result.messages[0].content.text.includes('pattern worth stealing'),
   'prompts/get should return the shared brief prompt'
