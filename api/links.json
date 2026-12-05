@@ -9,7 +9,7 @@
   "schema": "https://zuck30.github.io/ramani/data/links.schema.json",
   "license": "MIT",
   "order": "added descending, then title",
-  "count": 551,
+  "count": 552,
   "links": [
     {
       "id": "agentaos-ai-3c6bf1",
@@ -176,6 +176,24 @@
       "fonts": [
         "Roboto Slab",
         "Josefin Sans"
+      ],
+      "region": "global"
+    },
+    {
+      "id": "passionlabs-ai-01f642",
+      "url": "https://www.passionlabs.ai/",
+      "title": "Passion Labs",
+      "why": "Applied AI laboratory; agentic systems and custom machine learning models for enterprise clients.",
+      "tags": [
+        "ai",
+        "ml",
+        "global"
+      ],
+      "category": "landing-pages",
+      "added": "2026-12-05",
+      "favorite": false,
+      "stack": [
+        "webflow"
       ],
       "region": "global"
     },

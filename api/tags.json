@@ -98,7 +98,7 @@
   "tags": [
     {
       "name": "global",
-      "count": 153,
+      "count": 154,
       "categories": [
         "landing-pages",
         "resources",
@@ -166,7 +166,7 @@
     },
     {
       "name": "ai",
-      "count": 101,
+      "count": 102,
       "categories": [
         "saas-dashboards",
         "resources",
@@ -547,6 +547,14 @@
       ]
     },
     {
+      "name": "ml",
+      "count": 2,
+      "categories": [
+        "landing-pages",
+        "portfolios-creative"
+      ]
+    },
+    {
       "name": "privacy",
       "count": 2,
       "categories": [
@@ -594,13 +602,6 @@
       "count": 1,
       "categories": [
         "education"
-      ]
-    },
-    {
-      "name": "ml",
-      "count": 1,
-      "categories": [
-        "portfolios-creative"
       ]
     },
     {

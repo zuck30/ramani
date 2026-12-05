@@ -1,8 +1,8 @@
 # ramani full index
 
-> ramani is a hand-curated map of 551 good, unsloppy, tasteful websites. every entry has a one-line note on why it is worth keeping, one category, and tags from a controlled vocabulary.
+> ramani is a hand-curated map of 552 good, unsloppy, tasteful websites. every entry has a one-line note on why it is worth keeping, one category, and tags from a controlled vocabulary.
 
-551 links, updated 2026-12-05. source: https://zuck30.github.io/ramani/api/links.json. licence: mit.
+552 links, updated 2026-12-05. source: https://zuck30.github.io/ramani/api/links.json. licence: mit.
 
 # landing pages
 
@@ -63,6 +63,7 @@
 - [Nékter Juice Bar](<https://www.nekterjuicebar.com/>): Juice bar chain; fresh, colorful franchise marketing. (tags: food, colorful, playful; added: 2026-11-12)
 - [Outlier](<https://outlier.ai/>): Expert marketplace from Scale AI; humans writing and grading the prompts that train models. (tags: ai, saas, global; added: 2026-11-28)
 - [Palmeiras](<https://palmeiras.com.br/>): Brazilian football club; bold editorial matchday storytelling. (tags: sports, global, media, editorial; added: 2026-11-20)
+- [Passion Labs](<https://www.passionlabs.ai/>): Applied AI laboratory; agentic systems and custom machine learning models for enterprise clients. (tags: ai, ml, global; added: 2026-12-05)
 - [Pingo AI](<https://pingo.ai/>): AI product; clean, modern pitch page. (tags: ai, saas; added: 2026-11-12)
 - [Porsche Racing](<https://racing.porsche.com/?locale=en>): Motorsport storytelling; cinematic scroll-driven pages. (tags: cinematic, motion, scroll-driven, editorial, dark; added: 2026-11-12; favourite)
 - [Rabbit](<https://www.rabbit.tech/>): rabbit OS3 and r1; pocket AI hardware with an agentic web interface. (tags: hardware, ai, minimal; added: 2026-11-26)

@@ -123,6 +123,19 @@
       ]
     },
     {
+      "id": "https://www.passionlabs.ai/",
+      "url": "https://www.passionlabs.ai/",
+      "title": "Passion Labs",
+      "content_text": "Applied AI laboratory; agentic systems and custom machine learning models for enterprise clients.\n\ncategory: landing pages\ntags: ai, ml, global",
+      "date_published": "2026-12-05T00:00:00Z",
+      "tags": [
+        "landing-pages",
+        "ai",
+        "ml",
+        "global"
+      ]
+    },
+    {
       "id": "https://www.relay.com/",
       "url": "https://www.relay.com/",
       "title": "RELAY",
@@ -387,20 +400,6 @@
         "education",
         "tool",
         "dev",
-        "global"
-      ]
-    },
-    {
-      "id": "https://www.topazlabs.com/",
-      "url": "https://www.topazlabs.com/",
-      "title": "Topaz Labs",
-      "content_text": "AI photo and video enhancement; benefit-led pages with strong before-and-after proof.\n\ncategory: saas dashboards\ntags: ai, saas, tool, global",
-      "date_published": "2026-11-29T00:00:00Z",
-      "tags": [
-        "saas-dashboards",
-        "ai",
-        "saas",
-        "tool",
         "global"
       ]
     }

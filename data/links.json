@@ -7249,5 +7249,22 @@
       "#656065"
     ],
     "region": "global"
+  },
+  {
+    "url": "https://www.passionlabs.ai/",
+    "title": "Passion Labs",
+    "why": "Applied AI laboratory; agentic systems and custom machine learning models for enterprise clients.",
+    "tags": [
+      "ai",
+      "ml",
+      "global"
+    ],
+    "category": "landing-pages",
+    "added": "2026-12-05",
+    "favorite": false,
+    "stack": [
+      "webflow"
+    ],
+    "region": "global"
   }
 ]
