@@ -8,6 +8,296 @@
   "generated_by": "scripts/build-api.js",
   "items": [
     {
+      "id": "https://agentaos.ai/",
+      "url": "https://agentaos.ai/",
+      "title": "AgentaOS",
+      "content_text": "Agentic billing and tax OS; cross-border billing and tax so you can sell SaaS and digital products in over 190 countries.\n\ncategory: fintech\ntags: fintech, ai, global, saas",
+      "date_published": "2026-12-05T00:00:00Z",
+      "tags": [
+        "fintech",
+        "ai",
+        "global",
+        "saas"
+      ]
+    },
+    {
+      "id": "https://www.bertacodes.com/",
+      "url": "https://www.bertacodes.com/",
+      "title": "Berta Codes",
+      "content_text": "Practical AI adoption sessions; bring a real task, practise together and leave knowing what to try next.\n\ncategory: education\ntags: ai, education, global",
+      "date_published": "2026-12-05T00:00:00Z",
+      "tags": [
+        "education",
+        "ai",
+        "global"
+      ]
+    },
+    {
+      "id": "https://www.costco.com/",
+      "url": "https://www.costco.com/",
+      "title": "Costco",
+      "content_text": "Membership warehouse chain; bulk groceries, electronics and home goods at warehouse prices, with delivery online.\n\ncategory: landing pages\ntags: ecommerce, global",
+      "date_published": "2026-12-05T00:00:00Z",
+      "tags": [
+        "landing-pages",
+        "ecommerce",
+        "global"
+      ]
+    },
+    {
+      "id": "https://dearaudiotwin.com/",
+      "url": "https://dearaudiotwin.com/",
+      "title": "Dear Audio Twin",
+      "content_text": "Spotify Wrapped companion; add clues about your audio twin and check for a match when they join, with a private card.\n\ncategory: landing pages\ntags: playful, global",
+      "date_published": "2026-12-05T00:00:00Z",
+      "tags": [
+        "landing-pages",
+        "playful",
+        "global"
+      ]
+    },
+    {
+      "id": "https://foundable.com/",
+      "url": "https://foundable.com/",
+      "title": "Foundable",
+      "content_text": "AI employee service; tell it your idea and it builds and runs the business for you.\n\ncategory: landing pages\ntags: ai, saas, global",
+      "date_published": "2026-12-05T00:00:00Z",
+      "tags": [
+        "landing-pages",
+        "ai",
+        "saas",
+        "global"
+      ]
+    },
+    {
+      "id": "https://kuzachap.com/",
+      "url": "https://kuzachap.com/",
+      "title": "Kuzachap",
+      "content_text": "Social media marketing panel selling likes, followers and views for Instagram, TikTok, Facebook, YouTube and X.\n\ncategory: landing pages\ntags: marketing, global, saas",
+      "date_published": "2026-12-05T00:00:00Z",
+      "tags": [
+        "landing-pages",
+        "marketing",
+        "global",
+        "saas"
+      ]
+    },
+    {
+      "id": "https://lanfrica.com/en",
+      "url": "https://lanfrica.com/en",
+      "title": "Lanfrica",
+      "content_text": "Open catalog mapping AI in Africa; the languages, datasets, models and research shaping the continent in one place.\n\ncategory: resources\ntags: ai, africa, reference",
+      "date_published": "2026-12-05T00:00:00Z",
+      "tags": [
+        "resources",
+        "ai",
+        "africa",
+        "reference"
+      ]
+    },
+    {
+      "id": "https://heylinger.com/",
+      "url": "https://heylinger.com/",
+      "title": "Linger",
+      "content_text": "Open-source personal agent workspace; bring your tools, keep your context and run AI on your own computer.\n\ncategory: saas dashboards\ntags: ai, saas, dev, global, open-source",
+      "date_published": "2026-12-05T00:00:00Z",
+      "tags": [
+        "saas-dashboards",
+        "ai",
+        "saas",
+        "dev",
+        "global",
+        "open-source"
+      ]
+    },
+    {
+      "id": "https://www.q106.com/",
+      "url": "https://www.q106.com/",
+      "title": "Madison's Country Q106",
+      "content_text": "Country radio station for Madison, Wisconsin; playlists, local news and station updates from WWQM.\n\ncategory: landing pages\ntags: media, global",
+      "date_published": "2026-12-05T00:00:00Z",
+      "tags": [
+        "landing-pages",
+        "media",
+        "global"
+      ]
+    },
+    {
+      "id": "https://www.relay.com/",
+      "url": "https://www.relay.com/",
+      "title": "RELAY",
+      "content_text": "Lagardère travel retail brand; station and airport shops for books, snacks, tech accessories and local souvenirs.\n\ncategory: landing pages\ntags: ecommerce, travel, global",
+      "date_published": "2026-12-05T00:00:00Z",
+      "tags": [
+        "landing-pages",
+        "ecommerce",
+        "travel",
+        "global"
+      ]
+    },
+    {
+      "id": "https://www.shadrinsky.com/",
+      "url": "https://www.shadrinsky.com/",
+      "title": "Shadrinsky",
+      "content_text": "Paris creative duo making cinematic music videos and commercials with surreal storytelling and stunt-driven filmmaking.\n\ncategory: portfolios creative\ntags: design, portfolio, cinematic, global",
+      "date_published": "2026-12-05T00:00:00Z",
+      "tags": [
+        "portfolios-creative",
+        "design",
+        "portfolio",
+        "cinematic",
+        "global"
+      ]
+    },
+    {
+      "id": "https://textify.africa/",
+      "url": "https://textify.africa/",
+      "title": "Textify Africa",
+      "content_text": "White-label bulk SMS platform; launch branded messaging with your own domain, pricing and payments in Tanzania, Uganda and Nigeria.\n\ncategory: fintech\ntags: africa, fintech, saas, communications, tanzania",
+      "date_published": "2026-12-05T00:00:00Z",
+      "tags": [
+        "fintech",
+        "africa",
+        "saas",
+        "communications",
+        "tanzania"
+      ]
+    },
+    {
+      "id": "https://www.alcor.org/",
+      "url": "https://www.alcor.org/",
+      "title": "Alcor Life Extension Foundation",
+      "content_text": "Cryonics nonprofit founded in 1972; a plain, information-dense site about cryopreservation.\n\ncategory: landing pages\ntags: nonprofit, health, reference, global",
+      "date_published": "2026-11-30T00:00:00Z",
+      "tags": [
+        "landing-pages",
+        "nonprofit",
+        "health",
+        "reference",
+        "global"
+      ]
+    },
+    {
+      "id": "https://basecamp.com/",
+      "url": "https://basecamp.com/",
+      "title": "Basecamp",
+      "content_text": "37signals' project management tool; plainspoken copy and a calm case for simple, organized work.\n\ncategory: saas dashboards\ntags: saas, tool, global",
+      "date_published": "2026-11-30T00:00:00Z",
+      "tags": [
+        "saas-dashboards",
+        "saas",
+        "tool",
+        "global"
+      ]
+    },
+    {
+      "id": "https://www.enhanced.com/",
+      "url": "https://www.enhanced.com/",
+      "title": "Enhanced",
+      "content_text": "The Enhanced Games; a bold, editorial pitch for science-led sport and higher human performance.\n\ncategory: landing pages\ntags: sports, health, global",
+      "date_published": "2026-11-30T00:00:00Z",
+      "tags": [
+        "landing-pages",
+        "sports",
+        "health",
+        "global"
+      ]
+    },
+    {
+      "id": "https://www.halterhq.com/",
+      "url": "https://www.halterhq.com/",
+      "title": "Halter",
+      "content_text": "Satellite-connected cattle collars; a warm, photo-led agtech site that makes virtual fencing feel simple.\n\ncategory: agriculture farms\ntags: farm, hardware, global",
+      "date_published": "2026-11-30T00:00:00Z",
+      "tags": [
+        "agriculture-farms",
+        "farm",
+        "hardware",
+        "global"
+      ]
+    },
+    {
+      "id": "https://hotwired.dev/",
+      "url": "https://hotwired.dev/",
+      "title": "Hotwire",
+      "content_text": "37signals' HTML-over-the-wire toolkit; clear docs for Turbo and Stimulus without heavy JavaScript.\n\ncategory: resources\ntags: dev, open-source, frontend, reference, global",
+      "date_published": "2026-11-30T00:00:00Z",
+      "tags": [
+        "resources",
+        "dev",
+        "open-source",
+        "frontend",
+        "reference",
+        "global"
+      ]
+    },
+    {
+      "id": "https://intelligencelab.net/",
+      "url": "https://intelligencelab.net/",
+      "title": "Intelligence Lab",
+      "content_text": "Italian AI studio; content, image and agent tools for small teams in one platform.\n\ncategory: saas dashboards\ntags: ai, saas, tool, global",
+      "date_published": "2026-11-30T00:00:00Z",
+      "tags": [
+        "saas-dashboards",
+        "ai",
+        "saas",
+        "tool",
+        "global"
+      ]
+    },
+    {
+      "id": "https://lobste.rs/",
+      "url": "https://lobste.rs/",
+      "title": "Lobsters",
+      "content_text": "Computing-focused link aggregator with a quiet, text-first interface and an engaged community.\n\ncategory: reading\ntags: dev, reading, global",
+      "date_published": "2026-11-30T00:00:00Z",
+      "tags": [
+        "reading",
+        "dev",
+        "global"
+      ]
+    },
+    {
+      "id": "https://modernmeadow.com/",
+      "url": "https://modernmeadow.com/",
+      "title": "Modern Meadow",
+      "content_text": "Biofabricated leather from plant proteins and recycled rubber, presented in a clean science-led layout.\n\ncategory: landing pages\ntags: design, global",
+      "date_published": "2026-11-30T00:00:00Z",
+      "tags": [
+        "landing-pages",
+        "design",
+        "global"
+      ]
+    },
+    {
+      "id": "https://www.optimizerx.com/",
+      "url": "https://www.optimizerx.com/",
+      "title": "OptimizeRx",
+      "content_text": "Pharma marketing platform; a dense healthcare-tech site that still reads clearly.\n\ncategory: saas dashboards\ntags: health, marketing, saas, global",
+      "date_published": "2026-11-30T00:00:00Z",
+      "tags": [
+        "saas-dashboards",
+        "health",
+        "marketing",
+        "saas",
+        "global"
+      ]
+    },
+    {
+      "id": "https://tighten.com/",
+      "url": "https://tighten.com/",
+      "title": "Tighten",
+      "content_text": "Laravel consultancy; a confident services site with clear writing and strong client proof.\n\ncategory: landing pages\ntags: dev, agency, software-engineer, global",
+      "date_published": "2026-11-30T00:00:00Z",
+      "tags": [
+        "landing-pages",
+        "dev",
+        "agency",
+        "software-engineer",
+        "global"
+      ]
+    },
+    {
       "id": "https://www.brevo.com/",
       "url": "https://www.brevo.com/",
       "title": "Brevo",
@@ -112,291 +402,6 @@
         "saas",
         "tool",
         "global"
-      ]
-    },
-    {
-      "id": "https://toppai.co.tz/",
-      "url": "https://toppai.co.tz/",
-      "title": "Toppa AI",
-      "content_text": "Tanzanian AI CV builder; a focused template flow that gets you to a finished export fast.\n\ncategory: local tanzania\ntags: tanzania, africa, ai, tool, saas",
-      "date_published": "2026-11-29T00:00:00Z",
-      "tags": [
-        "local-tanzania",
-        "tanzania",
-        "africa",
-        "ai",
-        "tool",
-        "saas"
-      ]
-    },
-    {
-      "id": "https://toppa.vn/",
-      "url": "https://toppa.vn/",
-      "title": "Toppa Solutions",
-      "content_text": "Software studio site; a straightforward services story with a clean technical tone.\n\ncategory: landing pages\ntags: agency, dev, global",
-      "date_published": "2026-11-29T00:00:00Z",
-      "tags": [
-        "landing-pages",
-        "agency",
-        "dev",
-        "global"
-      ]
-    },
-    {
-      "id": "https://www.craft.do/",
-      "url": "https://www.craft.do/",
-      "title": "Craft",
-      "content_text": "Notes and docs app; soft product-led storytelling with a disciplined visual system.\n\ncategory: landing pages\ntags: saas, design, minimal",
-      "date_published": "2026-11-28T00:00:00Z",
-      "tags": [
-        "landing-pages",
-        "saas",
-        "design",
-        "minimal"
-      ]
-    },
-    {
-      "id": "https://www.duolingo.com/",
-      "url": "https://www.duolingo.com/",
-      "title": "Duolingo",
-      "content_text": "Language learning at consumer scale; mascot-led onboarding that never feels like homework.\n\ncategory: education\ntags: education, playful, global",
-      "date_published": "2026-11-28T00:00:00Z",
-      "tags": [
-        "education",
-        "playful",
-        "global"
-      ]
-    },
-    {
-      "id": "https://www.kira-learning.com/",
-      "url": "https://www.kira-learning.com/",
-      "title": "Kira Learning",
-      "content_text": "AI operating system for schools; instruction, assessment and intervention as one loop.\n\ncategory: education\ntags: education, ai, saas",
-      "date_published": "2026-11-28T00:00:00Z",
-      "tags": [
-        "education",
-        "ai",
-        "saas"
-      ]
-    },
-    {
-      "id": "https://kyoto.travel/en/",
-      "url": "https://kyoto.travel/en/",
-      "title": "Kyoto Travel",
-      "content_text": "Kyoto City official guide; deep wayfinding across areas, seasons and itineraries.\n\ncategory: resources\ntags: travel, reference, global",
-      "date_published": "2026-11-28T00:00:00Z",
-      "tags": [
-        "resources",
-        "travel",
-        "reference",
-        "global"
-      ]
-    },
-    {
-      "id": "https://www.lalal.ai/",
-      "url": "https://www.lalal.ai/",
-      "title": "LALAL.AI",
-      "content_text": "Stem splitter and vocal remover; one upload, one job, no clutter.\n\ncategory: resources\ntags: ai, tool",
-      "date_published": "2026-11-28T00:00:00Z",
-      "tags": [
-        "resources",
-        "ai",
-        "tool"
-      ]
-    },
-    {
-      "id": "https://mindmarket.com/",
-      "url": "https://mindmarket.com/",
-      "title": "MindMarket",
-      "content_text": "Global qualitative research agency; one-partner positioning and clean sector navigation.\n\ncategory: landing pages\ntags: agency, global",
-      "date_published": "2026-11-28T00:00:00Z",
-      "tags": [
-        "landing-pages",
-        "agency",
-        "global"
-      ]
-    },
-    {
-      "id": "https://outlier.ai/",
-      "url": "https://outlier.ai/",
-      "title": "Outlier",
-      "content_text": "Expert marketplace from Scale AI; humans writing and grading the prompts that train models.\n\ncategory: landing pages\ntags: ai, saas, global",
-      "date_published": "2026-11-28T00:00:00Z",
-      "tags": [
-        "landing-pages",
-        "ai",
-        "saas",
-        "global"
-      ]
-    },
-    {
-      "id": "https://refero.design/",
-      "url": "https://refero.design/",
-      "title": "Refero",
-      "content_text": "Curated UI and UX screenshot library; searchable patterns from shipped products.\n\ncategory: resources\ntags: design, reference, tool",
-      "date_published": "2026-11-28T00:00:00Z",
-      "tags": [
-        "resources",
-        "design",
-        "reference",
-        "tool"
-      ]
-    },
-    {
-      "id": "https://www.scoutforschools.com/",
-      "url": "https://www.scoutforschools.com/",
-      "title": "Scout",
-      "content_text": "Agentic student information system; enrollment, compliance and reporting in one record.\n\ncategory: education\ntags: education, saas, ai",
-      "date_published": "2026-11-28T00:00:00Z",
-      "tags": [
-        "education",
-        "saas",
-        "ai"
-      ]
-    },
-    {
-      "id": "https://scoutco.ai/",
-      "url": "https://scoutco.ai/",
-      "title": "Scout AI",
-      "content_text": "Defence robotics foundation model; dark mission-console framing for autonomous vehicles.\n\ncategory: corporate defence\ntags: defence, ai, hardware",
-      "date_published": "2026-11-28T00:00:00Z",
-      "tags": [
-        "corporate-defence",
-        "defence",
-        "ai",
-        "hardware"
-      ]
-    },
-    {
-      "id": "https://slush.org/",
-      "url": "https://slush.org/",
-      "title": "Slush",
-      "content_text": "Founder-focused startup event; dense editorial grid and a bold countdown.\n\ncategory: landing pages\ntags: editorial, global",
-      "date_published": "2026-11-28T00:00:00Z",
-      "tags": [
-        "landing-pages",
-        "editorial",
-        "global"
-      ]
-    },
-    {
-      "id": "https://vansita.design/",
-      "url": "https://vansita.design/",
-      "title": "Vansita Addanki",
-      "content_text": "Product designer portfolio; AI and B2B case studies beside a playful experiments shelf.\n\ncategory: portfolios creative\ntags: design, minimal",
-      "date_published": "2026-11-28T00:00:00Z",
-      "tags": [
-        "portfolios-creative",
-        "design",
-        "minimal"
-      ]
-    },
-    {
-      "id": "https://apiframe.ai/",
-      "url": "https://apiframe.ai/",
-      "title": "Apiframe",
-      "content_text": "Generative media API; one endpoint for image, video, and music models.\n\ncategory: resources\ntags: ai, api, dev, saas",
-      "date_published": "2026-11-27T00:00:00Z",
-      "tags": [
-        "resources",
-        "ai",
-        "api",
-        "dev",
-        "saas"
-      ]
-    },
-    {
-      "id": "https://cyanite.ai/",
-      "url": "https://cyanite.ai/",
-      "title": "Cyanite",
-      "content_text": "AI music tagging and similarity search; clear product framing for a technical api.\n\ncategory: resources\ntags: ai, api, dev, media",
-      "date_published": "2026-11-27T00:00:00Z",
-      "tags": [
-        "resources",
-        "ai",
-        "api",
-        "dev",
-        "media"
-      ]
-    },
-    {
-      "id": "https://www.feed.fm/",
-      "url": "https://www.feed.fm/",
-      "title": "Feed.fm",
-      "content_text": "Licensed music api and sdks for apps; clear b2b pitch with live player demos.\n\ncategory: resources\ntags: api, saas, media, dev",
-      "date_published": "2026-11-27T00:00:00Z",
-      "tags": [
-        "resources",
-        "api",
-        "saas",
-        "media",
-        "dev"
-      ]
-    },
-    {
-      "id": "https://joycetower.ie/",
-      "url": "https://joycetower.ie/",
-      "title": "James Joyce Tower",
-      "content_text": "Literary museum; collection-led storytelling with confident editorial pacing.\n\ncategory: landing pages\ntags: editorial, global, reference",
-      "date_published": "2026-11-27T00:00:00Z",
-      "tags": [
-        "landing-pages",
-        "editorial",
-        "global",
-        "reference"
-      ]
-    },
-    {
-      "id": "https://aws.amazon.com/?nc2=h_home",
-      "url": "https://aws.amazon.com/?nc2=h_home",
-      "title": "Amazon Web Services",
-      "content_text": "Amazon's cloud platform; the default breadth of infrastructure and AI services.\n\ncategory: saas dashboards\ntags: cloud, dev, tool, global",
-      "date_published": "2026-11-26T00:00:00Z",
-      "tags": [
-        "saas-dashboards",
-        "cloud",
-        "dev",
-        "tool",
-        "global"
-      ]
-    },
-    {
-      "id": "https://www.bloomreach.com/en",
-      "url": "https://www.bloomreach.com/en",
-      "title": "Bloomreach",
-      "content_text": "AI personalization platform; real-time customer experiences across channels.\n\ncategory: saas dashboards\ntags: ai, saas, ecommerce",
-      "date_published": "2026-11-26T00:00:00Z",
-      "tags": [
-        "saas-dashboards",
-        "ai",
-        "saas",
-        "ecommerce"
-      ]
-    },
-    {
-      "id": "https://comma.surf/",
-      "url": "https://comma.surf/",
-      "title": "Comma",
-      "content_text": "Open-source 24/7 personal AI agent; always-on and self-hostable.\n\ncategory: resources\ntags: ai, oss, tool",
-      "date_published": "2026-11-26T00:00:00Z",
-      "tags": [
-        "resources",
-        "ai",
-        "oss",
-        "tool"
-      ]
-    },
-    {
-      "id": "https://elevenlabs.io",
-      "url": "https://elevenlabs.io",
-      "title": "ElevenLabs",
-      "content_text": "AI voice generator and voice agents; lifelike speech in 90+ languages.\n\ncategory: saas dashboards\ntags: ai, saas, tool",
-      "date_published": "2026-11-26T00:00:00Z",
-      "tags": [
-        "saas-dashboards",
-        "ai",
-        "saas",
-        "tool"
       ]
     }
   ]

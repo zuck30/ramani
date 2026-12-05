@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generated_by": "scripts/build-api.js",
-  "updated": "2026-11-29",
+  "updated": "2026-12-05",
   "fields": [
     "id",
     "title",
@@ -12,6 +12,300 @@
     "favorite"
   ],
   "links": [
+    [
+      "agentaos-ai-3c6bf1",
+      "AgentaOS",
+      "https://agentaos.ai/",
+      "Agentic billing and tax OS; cross-border billing and tax so you can sell SaaS and digital products in over 190 countries.",
+      [
+        "fintech",
+        "ai",
+        "global",
+        "saas"
+      ],
+      "fintech",
+      false
+    ],
+    [
+      "bertacodes-com-ac4adf",
+      "Berta Codes",
+      "https://www.bertacodes.com/",
+      "Practical AI adoption sessions; bring a real task, practise together and leave knowing what to try next.",
+      [
+        "ai",
+        "education",
+        "global"
+      ],
+      "education",
+      false
+    ],
+    [
+      "costco-com-6712a5",
+      "Costco",
+      "https://www.costco.com/",
+      "Membership warehouse chain; bulk groceries, electronics and home goods at warehouse prices, with delivery online.",
+      [
+        "ecommerce",
+        "global"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "dearaudiotwin-com-95489a",
+      "Dear Audio Twin",
+      "https://dearaudiotwin.com/",
+      "Spotify Wrapped companion; add clues about your audio twin and check for a match when they join, with a private card.",
+      [
+        "playful",
+        "global"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "foundable-com-29d41a",
+      "Foundable",
+      "https://foundable.com/",
+      "AI employee service; tell it your idea and it builds and runs the business for you.",
+      [
+        "ai",
+        "saas",
+        "global"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "kuzachap-com-bc14f1",
+      "Kuzachap",
+      "https://kuzachap.com/",
+      "Social media marketing panel selling likes, followers and views for Instagram, TikTok, Facebook, YouTube and X.",
+      [
+        "marketing",
+        "global",
+        "saas"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "lanfrica-com-en-c304d9",
+      "Lanfrica",
+      "https://lanfrica.com/en",
+      "Open catalog mapping AI in Africa; the languages, datasets, models and research shaping the continent in one place.",
+      [
+        "ai",
+        "africa",
+        "reference"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "heylinger-com-ed8d4f",
+      "Linger",
+      "https://heylinger.com/",
+      "Open-source personal agent workspace; bring your tools, keep your context and run AI on your own computer.",
+      [
+        "ai",
+        "saas",
+        "dev",
+        "global",
+        "open-source"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "q106-com-8925c2",
+      "Madison's Country Q106",
+      "https://www.q106.com/",
+      "Country radio station for Madison, Wisconsin; playlists, local news and station updates from WWQM.",
+      [
+        "media",
+        "global"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "relay-com-39a001",
+      "RELAY",
+      "https://www.relay.com/",
+      "Lagardère travel retail brand; station and airport shops for books, snacks, tech accessories and local souvenirs.",
+      [
+        "ecommerce",
+        "travel",
+        "global"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "shadrinsky-com-f5f0e1",
+      "Shadrinsky",
+      "https://www.shadrinsky.com/",
+      "Paris creative duo making cinematic music videos and commercials with surreal storytelling and stunt-driven filmmaking.",
+      [
+        "design",
+        "portfolio",
+        "cinematic",
+        "global"
+      ],
+      "portfolios-creative",
+      false
+    ],
+    [
+      "textify-africa-919174",
+      "Textify Africa",
+      "https://textify.africa/",
+      "White-label bulk SMS platform; launch branded messaging with your own domain, pricing and payments in Tanzania, Uganda and Nigeria.",
+      [
+        "africa",
+        "fintech",
+        "saas",
+        "communications",
+        "tanzania"
+      ],
+      "fintech",
+      false
+    ],
+    [
+      "alcor-org-51e797",
+      "Alcor Life Extension Foundation",
+      "https://www.alcor.org/",
+      "Cryonics nonprofit founded in 1972; a plain, information-dense site about cryopreservation.",
+      [
+        "nonprofit",
+        "health",
+        "reference",
+        "global"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "basecamp-com-8f737e",
+      "Basecamp",
+      "https://basecamp.com/",
+      "37signals' project management tool; plainspoken copy and a calm case for simple, organized work.",
+      [
+        "saas",
+        "tool",
+        "global"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "enhanced-com-ea6c6c",
+      "Enhanced",
+      "https://www.enhanced.com/",
+      "The Enhanced Games; a bold, editorial pitch for science-led sport and higher human performance.",
+      [
+        "sports",
+        "health",
+        "global"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "halterhq-com-e8db9b",
+      "Halter",
+      "https://www.halterhq.com/",
+      "Satellite-connected cattle collars; a warm, photo-led agtech site that makes virtual fencing feel simple.",
+      [
+        "farm",
+        "hardware",
+        "global"
+      ],
+      "agriculture-farms",
+      false
+    ],
+    [
+      "hotwired-dev-6fe8b1",
+      "Hotwire",
+      "https://hotwired.dev/",
+      "37signals' HTML-over-the-wire toolkit; clear docs for Turbo and Stimulus without heavy JavaScript.",
+      [
+        "dev",
+        "open-source",
+        "frontend",
+        "reference",
+        "global"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "intelligencelab-net-dbd775",
+      "Intelligence Lab",
+      "https://intelligencelab.net/",
+      "Italian AI studio; content, image and agent tools for small teams in one platform.",
+      [
+        "ai",
+        "saas",
+        "tool",
+        "global"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "lobste-rs-7b5bcb",
+      "Lobsters",
+      "https://lobste.rs/",
+      "Computing-focused link aggregator with a quiet, text-first interface and an engaged community.",
+      [
+        "dev",
+        "reading",
+        "global"
+      ],
+      "reading",
+      false
+    ],
+    [
+      "modernmeadow-com-d47e5c",
+      "Modern Meadow",
+      "https://modernmeadow.com/",
+      "Biofabricated leather from plant proteins and recycled rubber, presented in a clean science-led layout.",
+      [
+        "design",
+        "global"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "optimizerx-com-99fae0",
+      "OptimizeRx",
+      "https://www.optimizerx.com/",
+      "Pharma marketing platform; a dense healthcare-tech site that still reads clearly.",
+      [
+        "health",
+        "marketing",
+        "saas",
+        "global"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "tighten-com-362ca3",
+      "Tighten",
+      "https://tighten.com/",
+      "Laravel consultancy; a confident services site with clear writing and strong client proof.",
+      [
+        "dev",
+        "agency",
+        "software-engineer",
+        "global"
+      ],
+      "landing-pages",
+      false
+    ],
     [
       "brevo-com-1fbe09",
       "Brevo",

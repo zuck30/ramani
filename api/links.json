@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generated_by": "scripts/build-api.js",
-  "updated": "2026-11-29",
+  "updated": "2026-12-05",
   "title": "ramani",
   "description": "a map of the good, unsloppy, tasteful web.",
   "home_page_url": "https://zuck30.github.io/ramani/",
@@ -9,8 +9,432 @@
   "schema": "https://zuck30.github.io/ramani/data/links.schema.json",
   "license": "MIT",
   "order": "added descending, then title",
-  "count": 529,
+  "count": 551,
   "links": [
+    {
+      "id": "agentaos-ai-3c6bf1",
+      "url": "https://agentaos.ai/",
+      "title": "AgentaOS",
+      "why": "Agentic billing and tax OS; cross-border billing and tax so you can sell SaaS and digital products in over 190 countries.",
+      "tags": [
+        "fintech",
+        "ai",
+        "global",
+        "saas"
+      ],
+      "category": "fintech",
+      "added": "2026-12-05",
+      "favorite": false,
+      "fonts": [
+        "Bricolage Grotesque",
+        "Inter",
+        "Space Grotesk"
+      ],
+      "region": "global"
+    },
+    {
+      "id": "bertacodes-com-ac4adf",
+      "url": "https://www.bertacodes.com/",
+      "title": "Berta Codes",
+      "why": "Practical AI adoption sessions; bring a real task, practise together and leave knowing what to try next.",
+      "tags": [
+        "ai",
+        "education",
+        "global"
+      ],
+      "category": "education",
+      "added": "2026-12-05",
+      "favorite": false,
+      "palette": [
+        "#656065"
+      ],
+      "stack": [
+        "next.js"
+      ],
+      "region": "global"
+    },
+    {
+      "id": "costco-com-6712a5",
+      "url": "https://www.costco.com/",
+      "title": "Costco",
+      "why": "Membership warehouse chain; bulk groceries, electronics and home goods at warehouse prices, with delivery online.",
+      "tags": [
+        "ecommerce",
+        "global"
+      ],
+      "category": "landing-pages",
+      "added": "2026-12-05",
+      "favorite": false,
+      "stack": [
+        "next.js"
+      ],
+      "region": "global"
+    },
+    {
+      "id": "dearaudiotwin-com-95489a",
+      "url": "https://dearaudiotwin.com/",
+      "title": "Dear Audio Twin",
+      "why": "Spotify Wrapped companion; add clues about your audio twin and check for a match when they join, with a private card.",
+      "tags": [
+        "playful",
+        "global"
+      ],
+      "category": "landing-pages",
+      "added": "2026-12-05",
+      "favorite": false,
+      "palette": [
+        "#0d100b"
+      ],
+      "region": "global"
+    },
+    {
+      "id": "foundable-com-29d41a",
+      "url": "https://foundable.com/",
+      "title": "Foundable",
+      "why": "AI employee service; tell it your idea and it builds and runs the business for you.",
+      "tags": [
+        "ai",
+        "saas",
+        "global"
+      ],
+      "category": "landing-pages",
+      "added": "2026-12-05",
+      "favorite": false,
+      "region": "global"
+    },
+    {
+      "id": "kuzachap-com-bc14f1",
+      "url": "https://kuzachap.com/",
+      "title": "Kuzachap",
+      "why": "Social media marketing panel selling likes, followers and views for Instagram, TikTok, Facebook, YouTube and X.",
+      "tags": [
+        "marketing",
+        "global",
+        "saas"
+      ],
+      "category": "landing-pages",
+      "added": "2026-12-05",
+      "favorite": false,
+      "palette": [
+        "#007bff"
+      ],
+      "region": "global"
+    },
+    {
+      "id": "lanfrica-com-en-c304d9",
+      "url": "https://lanfrica.com/en",
+      "title": "Lanfrica",
+      "why": "Open catalog mapping AI in Africa; the languages, datasets, models and research shaping the continent in one place.",
+      "tags": [
+        "ai",
+        "africa",
+        "reference"
+      ],
+      "category": "resources",
+      "added": "2026-12-05",
+      "favorite": false,
+      "stack": [
+        "next.js"
+      ],
+      "region": "africa"
+    },
+    {
+      "id": "heylinger-com-ed8d4f",
+      "url": "https://heylinger.com/",
+      "title": "Linger",
+      "why": "Open-source personal agent workspace; bring your tools, keep your context and run AI on your own computer.",
+      "tags": [
+        "ai",
+        "saas",
+        "dev",
+        "global",
+        "open-source"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-12-05",
+      "favorite": false,
+      "stack": [
+        "next.js"
+      ],
+      "region": "global"
+    },
+    {
+      "id": "q106-com-8925c2",
+      "url": "https://www.q106.com/",
+      "title": "Madison's Country Q106",
+      "why": "Country radio station for Madison, Wisconsin; playlists, local news and station updates from WWQM.",
+      "tags": [
+        "media",
+        "global"
+      ],
+      "category": "landing-pages",
+      "added": "2026-12-05",
+      "favorite": false,
+      "stack": [
+        "wordpress"
+      ],
+      "fonts": [
+        "Roboto Slab",
+        "Josefin Sans"
+      ],
+      "region": "global"
+    },
+    {
+      "id": "relay-com-39a001",
+      "url": "https://www.relay.com/",
+      "title": "RELAY",
+      "why": "Lagardère travel retail brand; station and airport shops for books, snacks, tech accessories and local souvenirs.",
+      "tags": [
+        "ecommerce",
+        "travel",
+        "global"
+      ],
+      "category": "landing-pages",
+      "added": "2026-12-05",
+      "favorite": false,
+      "stack": [
+        "wordpress"
+      ],
+      "fonts": [
+        "Raleway"
+      ],
+      "region": "global"
+    },
+    {
+      "id": "shadrinsky-com-f5f0e1",
+      "url": "https://www.shadrinsky.com/",
+      "title": "Shadrinsky",
+      "why": "Paris creative duo making cinematic music videos and commercials with surreal storytelling and stunt-driven filmmaking.",
+      "tags": [
+        "design",
+        "portfolio",
+        "cinematic",
+        "global"
+      ],
+      "category": "portfolios-creative",
+      "added": "2026-12-05",
+      "favorite": false,
+      "stack": [
+        "next.js"
+      ],
+      "region": "global"
+    },
+    {
+      "id": "textify-africa-919174",
+      "url": "https://textify.africa/",
+      "title": "Textify Africa",
+      "why": "White-label bulk SMS platform; launch branded messaging with your own domain, pricing and payments in Tanzania, Uganda and Nigeria.",
+      "tags": [
+        "africa",
+        "fintech",
+        "saas",
+        "communications",
+        "tanzania"
+      ],
+      "category": "fintech",
+      "added": "2026-12-05",
+      "favorite": false,
+      "palette": [
+        "#0e1a30"
+      ],
+      "stack": [
+        "ghost"
+      ],
+      "fonts": [
+        "Plus Jakarta Sans"
+      ],
+      "region": "africa"
+    },
+    {
+      "id": "alcor-org-51e797",
+      "url": "https://www.alcor.org/",
+      "title": "Alcor Life Extension Foundation",
+      "why": "Cryonics nonprofit founded in 1972; a plain, information-dense site about cryopreservation.",
+      "tags": [
+        "nonprofit",
+        "health",
+        "reference",
+        "global"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-30",
+      "favorite": false,
+      "stack": [
+        "wordpress"
+      ],
+      "fonts": [
+        "Marcellus",
+        "Montserrat"
+      ],
+      "region": "global"
+    },
+    {
+      "id": "basecamp-com-8f737e",
+      "url": "https://basecamp.com/",
+      "title": "Basecamp",
+      "why": "37signals' project management tool; plainspoken copy and a calm case for simple, organized work.",
+      "tags": [
+        "saas",
+        "tool",
+        "global"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-30",
+      "favorite": false,
+      "region": "global"
+    },
+    {
+      "id": "enhanced-com-ea6c6c",
+      "url": "https://www.enhanced.com/",
+      "title": "Enhanced",
+      "why": "The Enhanced Games; a bold, editorial pitch for science-led sport and higher human performance.",
+      "tags": [
+        "sports",
+        "health",
+        "global"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-30",
+      "favorite": false,
+      "stack": [
+        "framer"
+      ],
+      "region": "global"
+    },
+    {
+      "id": "halterhq-com-e8db9b",
+      "url": "https://www.halterhq.com/",
+      "title": "Halter",
+      "why": "Satellite-connected cattle collars; a warm, photo-led agtech site that makes virtual fencing feel simple.",
+      "tags": [
+        "farm",
+        "hardware",
+        "global"
+      ],
+      "category": "agriculture-farms",
+      "added": "2026-11-30",
+      "favorite": false,
+      "palette": [
+        "#F7F5F1"
+      ],
+      "stack": [
+        "webflow"
+      ],
+      "region": "global"
+    },
+    {
+      "id": "hotwired-dev-6fe8b1",
+      "url": "https://hotwired.dev/",
+      "title": "Hotwire",
+      "why": "37signals' HTML-over-the-wire toolkit; clear docs for Turbo and Stimulus without heavy JavaScript.",
+      "tags": [
+        "dev",
+        "open-source",
+        "frontend",
+        "reference",
+        "global"
+      ],
+      "category": "resources",
+      "added": "2026-11-30",
+      "favorite": false,
+      "region": "global"
+    },
+    {
+      "id": "intelligencelab-net-dbd775",
+      "url": "https://intelligencelab.net/",
+      "title": "Intelligence Lab",
+      "why": "Italian AI studio; content, image and agent tools for small teams in one platform.",
+      "tags": [
+        "ai",
+        "saas",
+        "tool",
+        "global"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-30",
+      "favorite": false,
+      "stack": [
+        "wordpress"
+      ],
+      "region": "global"
+    },
+    {
+      "id": "lobste-rs-7b5bcb",
+      "url": "https://lobste.rs/",
+      "title": "Lobsters",
+      "why": "Computing-focused link aggregator with a quiet, text-first interface and an engaged community.",
+      "tags": [
+        "dev",
+        "reading",
+        "global"
+      ],
+      "category": "reading",
+      "added": "2026-11-30",
+      "favorite": false,
+      "palette": [
+        "#AC130D"
+      ],
+      "stack": [
+        "ghost"
+      ],
+      "region": "global"
+    },
+    {
+      "id": "modernmeadow-com-d47e5c",
+      "url": "https://modernmeadow.com/",
+      "title": "Modern Meadow",
+      "why": "Biofabricated leather from plant proteins and recycled rubber, presented in a clean science-led layout.",
+      "tags": [
+        "design",
+        "global"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-30",
+      "favorite": false,
+      "fonts": [
+        "Abhaya Libre",
+        "Hind",
+        "Jost",
+        "Sarabun"
+      ],
+      "region": "global"
+    },
+    {
+      "id": "optimizerx-com-99fae0",
+      "url": "https://www.optimizerx.com/",
+      "title": "OptimizeRx",
+      "why": "Pharma marketing platform; a dense healthcare-tech site that still reads clearly.",
+      "tags": [
+        "health",
+        "marketing",
+        "saas",
+        "global"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-11-30",
+      "favorite": false,
+      "stack": [
+        "webflow",
+        "ghost"
+      ],
+      "region": "global"
+    },
+    {
+      "id": "tighten-com-362ca3",
+      "url": "https://tighten.com/",
+      "title": "Tighten",
+      "why": "Laravel consultancy; a confident services site with clear writing and strong client proof.",
+      "tags": [
+        "dev",
+        "agency",
+        "software-engineer",
+        "global"
+      ],
+      "category": "landing-pages",
+      "added": "2026-11-30",
+      "favorite": false,
+      "region": "global"
+    },
     {
       "id": "brevo-com-1fbe09",
       "url": "https://www.brevo.com/",

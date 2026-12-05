@@ -10,7 +10,7 @@
 [![website](https://img.shields.io/website?url=https%3A%2F%2Fzuck30.github.io%2Framani%2F&label=website)](https://zuck30.github.io/ramani/)
 [![jekyll](https://img.shields.io/badge/jekyll-3.9-cc0000?logo=jekyll&logoColor=white)](https://jekyllrb.com/)
 [![ruby](https://img.shields.io/badge/ruby-3.x%20%7C%204.x-cc342d?logo=ruby&logoColor=white)](https://www.ruby-lang.org/)
-[![links](https://img.shields.io/badge/links-529-161616)](data/links.json)
+[![links](https://img.shields.io/badge/links-551-161616)](data/links.json)
 [![email](https://img.shields.io/badge/email-mwalyangashadrack%40gmail.com-3b5cf6)](mailto:mwalyangashadrack@gmail.com)
 [![license](https://img.shields.io/badge/license-mit-black)](LICENSE)
 [![prs welcome](https://img.shields.io/badge/prs-welcome-black)](CONTRIBUTION.md)
@@ -25,7 +25,7 @@ visit the [website](https://zuck30.github.io/ramani/) or browse the [tags](https
   </a>
 </p>
 
-**529 links**, last updated 2026-11-29
+**551 links**, last updated 2026-12-05
 
 > the link tables below are generated from [data/links.json](data/links.json). edit that file, not the tables.
 
@@ -279,6 +279,7 @@ beautifully made with love by [shadrackovsky](https://github.com/zuck30).
 | [7-eleven careers](https://careers.7-eleven.com/) | retail careers site; plain listing pages and a strong brand block. | `editorial` `global` |
 | [airis:net](https://airisnet.com/) | computer vision company; restrained technical presentation. | `ai` `global` |
 | [ajazz store](https://ajazzstore.com/) | keyboard gear store; enthusiast hardware shop. | `ecommerce` `hardware` |
+| [alcor life extension foundation](https://www.alcor.org/) | cryonics nonprofit founded in 1972; a plain, information-dense site about cryopreservation. | `nonprofit` `health` `reference` `global` |
 | [amazon careers](https://www.amazon.jobs/en) | large-scale job board; search-first header and three clear pathways. | `editorial` `global` |
 | [antaira](https://www.antaira.com/) | industrial networking gear; engineering-spec landing. | `hardware` `global` |
 | [awana digital](https://awana.digital/) | non-profit studio; co-developing technology for social justice. | `nonprofit` `design` `global` |
@@ -290,12 +291,16 @@ beautifully made with love by [shadrackovsky](https://github.com/zuck30).
 | [coco wyo](https://cocowyo.com/) | cozy coloring brand; gentle, playful commerce. | `playful` `ecommerce` `colorful` |
 | [codiste](https://www.codiste.com) | dev agency landing; clear services storytelling. | `agency` `ai` `dev` |
 | [cofounder](https://cofounder.co/) | startup product pitch; confident, minimal type. | `minimal` `saas` |
+| [costco](https://www.costco.com/) | membership warehouse chain; bulk groceries, electronics and home goods at warehouse prices, with delivery online. | `ecommerce` `global` |
 | [craft](https://www.craft.do/) | notes and docs app; soft product-led storytelling with a disciplined visual system. | `saas` `design` `minimal` |
+| [dear audio twin](https://dearaudiotwin.com/) | spotify wrapped companion; add clues about your audio twin and check for a match when they join, with a private card. | `playful` `global` |
 | [deeplead](https://www.deeplead.io/) | lead timeline predictor; one input, one blunt promise. | `saas` `tool` |
 | [digitalocean](https://www.digitalocean.com/) | ai-native cloud pitch; technical storytelling and a clean developer funnel. | `cloud` `ai` `dev` `global` |
+| [enhanced](https://www.enhanced.com/) | the enhanced games; a bold, editorial pitch for science-led sport and higher human performance. | `sports` `health` `global` |
 | [finn.no](https://www.finn.no/) | norwegian classifieds marketplace; dense listings with clear hierarchy. | `ecommerce` `global` `minimal` |
 | [fintie](https://www.fintie.com/) | device case store; clear category merchandising and a light product grid. | `ecommerce` `colorful` `global` |
 | [first orion](https://firstorion.com/) | branded calling and caller id; a dense b2b product site. | `saas` `global` |
+| [foundable](https://foundable.com/) | ai employee service; tell it your idea and it builds and runs the business for you. | `ai` `saas` `global` |
 | [general intelligence company](https://www.generalintelligencecompany.com/) | ai outfit; sharp, modern product landing. | `ai` `minimal` `global` |
 | [getmyboat](https://www.getmyboat.com/) | boat rental marketplace; map-first browsing done well. | `ecommerce` `global` |
 | [glovo](https://glovoapp.com/en) | delivery app marketing; energetic color-blocked sections. | `food` `ecommerce` `colorful` `global` |
@@ -313,13 +318,16 @@ beautifully made with love by [shadrackovsky](https://github.com/zuck30).
 | [jiji africa](https://www.jiji.africa/) | african classifieds marketplace; dense listings with a direct, utility-first layout. | `ecommerce` `africa` `global` |
 | [kid disco](https://kiddisco.asmallgame.com/) | webgl browser game with a boy vs bacteria soundtrack; playful arcade energy. | `playful` `colorful` `motion` |
 | [kpmg](https://kpmg.com/xx/en.html) | big four global; sober professional identity at scale. | `global` `editorial` |
+| [kuzachap](https://kuzachap.com/) | social media marketing panel selling likes, followers and views for instagram, tiktok, facebook, youtube and x. | `marketing` `global` `saas` |
 | [logitech g](https://www.logitechg.com/) | gaming gear brand site; product lineup and category merchandising for mice, keyboards, and racing setups. | `hardware` `ecommerce` `gaming` `global` |
 | [machinetutors](https://machinetutors.com/) | ai consultancy; quiet, engineering-led presentation. | `ai` `agency` `global` |
+| [madison's country q106](https://www.q106.com/) | country radio station for madison, wisconsin; playlists, local news and station updates from wwqm. | `media` `global` |
 | [mailtape](https://www.mailta.pe/) | music discovery; illustrated weekly playlists. | `media` `colorful` `playful` |
 | [mall of the emirates](https://www.malloftheemirates.com/en) | mall site; store directories and wayfinding patterns. | `ecommerce` `global` |
 | [mckesson careers](https://careers.mckesson.com/en) | healthcare careers site; search-led hero and clear role categories. | `editorial` `global` |
 | [micron](https://www.micron.com/) | memory chip maker; precise engineering corporate site. | `hardware` `global` |
 | [mindmarket](https://mindmarket.com/) | global qualitative research agency; one-partner positioning and clean sector navigation. | `agency` `global` |
+| [modern meadow](https://modernmeadow.com/) | biofabricated leather from plant proteins and recycled rubber, presented in a clean science-led layout. | `design` `global` |
 | [moma](https://www.moma.org/) | museum of modern art; exhibition-led editorial layout. | `editorial` `global` |
 | [nékter juice bar](https://www.nekterjuicebar.com/) | juice bar chain; fresh, colorful franchise marketing. | `food` `colorful` `playful` |
 | [netflix](https://www.netflix.com/tz/) | streaming landing page; poster-led rows and a dark canvas. | `media` `cinematic` `dark` |
@@ -329,12 +337,14 @@ beautifully made with love by [shadrackovsky](https://github.com/zuck30).
 | [porsche racing](https://racing.porsche.com/?locale=en) | motorsport storytelling; cinematic scroll-driven pages. | `cinematic` `motion` `scroll-driven` `editorial` `dark` |
 | [rabbit](https://www.rabbit.tech/) | rabbit os3 and r1; pocket ai hardware with an agentic web interface. | `hardware` `ai` `minimal` |
 | [realtor.ca](https://www.realtor.ca/) | canadian listings; map-driven search ux reference. | `ecommerce` `global` |
+| [relay](https://www.relay.com/) | lagardère travel retail brand; station and airport shops for books, snacks, tech accessories and local souvenirs. | `ecommerce` `travel` `global` |
 | [rocket](https://www.rocket.new/) | ai app builder; bold launch-style landing. | `ai` `saas` `tool` |
 | [sequoia capital](https://sequoiacap.com/) | vc site with editorial calm; type-driven pages. | `editorial` `minimal` `fintech` |
 | [slush](https://slush.org/) | founder-focused startup event; dense editorial grid and a bold countdown. | `editorial` `global` |
 | [somewhere](https://somewhere.com/) | remote talent hiring platform; confident saas marketing. | `saas` `global` `marketing` |
 | [sydney new year's eve](https://www.sydneynewyearseve.com/) | event site; cinematic countdown and a bold typographic lockup. | `cinematic` `colorful` `global` |
 | [teguar](https://teguar.com/) | industrial computers; spec-driven hardware catalogue. | `hardware` `global` |
+| [tighten](https://tighten.com/) | laravel consultancy; a confident services site with clear writing and strong client proof. | `dev` `agency` `software-engineer` `global` |
 | [toppa solutions](https://toppa.vn/) | software studio site; a straightforward services story with a clean technical tone. | `agency` `dev` `global` |
 | [trappers](https://www.trappers.co.za/) | south african outdoor retailer; rugged catalogue pages. | `ecommerce` `africa` |
 | [twitchcon](https://www.twitchcon.com/) | creator convention site; loud, event-first energy. | `playful` `colorful` `global` |
@@ -358,6 +368,7 @@ beautifully made with love by [shadrackovsky](https://github.com/zuck30).
 | [arize ai](https://arize.com/) | agent observability and evaluation platform; trace, eval, and improve ai systems. | `ai` `saas` `dev` `tool` |
 | [ashby](https://www.ashbyhq.com/) | all-in-one recruiting suite; ats, scheduling and analytics in one place. | `saas` `tool` `global` |
 | [base44](https://base44.com/) | ai app builder; colorful vibecoding energy. | `ai` `saas` `playful` |
+| [basecamp](https://basecamp.com/) | 37signals' project management tool; plainspoken copy and a calm case for simple, organized work. | `saas` `tool` `global` |
 | [bayesian health](https://www.bayesianhealth.com/) | clinical ai; trustworthy healthcare enterprise pages. | `ai` `saas` |
 | [bloomreach](https://www.bloomreach.com/en) | ai personalization platform; real-time customer experiences across channels. | `ai` `saas` `ecommerce` |
 | [braintrust](https://www.braintrust.dev/) | ai eval platform; developer-grade design. | `ai` `dev` `saas` |
@@ -389,11 +400,13 @@ beautifully made with love by [shadrackovsky](https://github.com/zuck30).
 | [hio](https://hio.ai/) | ai business partner for small businesses; handles messages, marketing, and insights. | `ai` `saas` `tool` |
 | [hubspot](https://www.hubspot.com/) | marketing suite; orange brand done at scale. | `saas` `colorful` `playful` `global` |
 | [ideogram](https://ideogram.ai/) | image generation that actually nails typography. | `ai` `saas` `playful` |
+| [intelligence lab](https://intelligencelab.net/) | italian ai studio; content, image and agent tools for small teams in one platform. | `ai` `saas` `tool` `global` |
 | [kilo](https://kilo.ai/) | ai coding platform; agent marketplace energy. | `ai` `dev` `saas` |
 | [kimi code](https://www.kimi.com/code/en) | kimi's coding agent; clean dev-facing landing. | `ai` `dev` `saas` |
 | [landoffer](https://landoffer.ai/) | ai job search; resume-based alerts and autofilled applications. | `ai` `saas` `tool` |
 | [lattice](https://lattice.com/) | hr platform; structured, people-first marketing. | `saas` `tool` `global` |
 | [lever](https://www.lever.co/) | recruiting software; ats and crm in a calm, readable interface. | `saas` `tool` `global` |
+| [linger](https://heylinger.com/) | open-source personal agent workspace; bring your tools, keep your context and run ai on your own computer. | `ai` `saas` `dev` `global` `open-source` |
 | [localcan](https://www.localcan.com/) | local tunneling tool; expose localhost to the internet. | `dev` `tool` |
 | [ludo.ai](https://ludo.ai/) | ai game asset pipeline; sprites, icons, textures, music and 3d in one place. | `ai` `tool` `dev` |
 | [meetkai](https://meetkai.com/) | conversational ai; friendly product tour. | `ai` `saas` |
@@ -405,6 +418,7 @@ beautifully made with love by [shadrackovsky](https://github.com/zuck30).
 | [notion](https://www.notion.com/) | ai workspace; documents, databases and agents on one surface. | `saas` `tool` |
 | [odoo](https://www.odoo.com/) | open erp suite; clean modular product pages. | `saas` `oss` `tool` |
 | [openai codex](https://openai.com/codex/) | openai's coding agent; big-lab product polish. | `ai` `dev` `saas` |
+| [optimizerx](https://www.optimizerx.com/) | pharma marketing platform; a dense healthcare-tech site that still reads clearly. | `health` `marketing` `saas` `global` |
 | [papermark](https://www.papermark.com/) | secure virtual data room and document sharing for m&a and fundraising. | `saas` `tool` `security` |
 | [pawa ai](https://pawa-ai.com/) | ai for african languages and voices; chat, agents, and builder platform. | `ai` `saas` `dev` `africa` |
 | [planetscale](https://planetscale.com/) | serverless mysql; crisp developer infra brand. | `saas` `dev` `cloud` |
@@ -446,6 +460,7 @@ beautifully made with love by [shadrackovsky](https://github.com/zuck30).
 
 | site | why | tags |
 |------|-----|------|
+| [agentaos](https://agentaos.ai/) | agentic billing and tax os; cross-border billing and tax so you can sell saas and digital products in over 190 countries. | `fintech` `ai` `global` `saas` |
 | [akoya](https://akoya.com/) | financial data network; understated b2b design. | `fintech` `saas` `dev` |
 | [atfinity](https://www.atfinity.swiss/) | swiss regtech; calm, rule-based compliance ui. | `fintech` `saas` `minimal` |
 | [bank of america](https://www.bankofamerica.com/) | mega-bank; study the scale and accessibility. | `fintech` `global` |
@@ -471,6 +486,7 @@ beautifully made with love by [shadrackovsky](https://github.com/zuck30).
 | [stripe](https://stripe.com/) | the reference for developer-first finance design. | `fintech` `saas` `dev` `minimal` |
 | [stripe financial connections](https://stripe.com/financial-connections) | bank-linking product; great feature page anatomy. | `fintech` `saas` `dev` |
 | [teller](https://teller.io/) | bank api startup; sparse, precise developer story. | `fintech` `dev` `minimal` |
+| [textify africa](https://textify.africa/) | white-label bulk sms platform; launch branded messaging with your own domain, pricing and payments in tanzania, uganda and nigeria. | `africa` `fintech` `saas` `communications` `tanzania` |
 | [truelayer](https://truelayer.com/) | open banking apis; bold, confident fintech brand. | `fintech` `saas` `dev` |
 | [upstart](https://www.upstart.com/) | ai lending marketplace; credit decisions and partner origination. | `fintech` `ai` `global` |
 | [yodlee](https://www.yodlee.com/) | og data aggregation; enterprise finance veteran. | `fintech` `saas` `global` |
@@ -498,6 +514,7 @@ beautifully made with love by [shadrackovsky](https://github.com/zuck30).
 | [edenmoor](https://www.edenmoor.com/) | farm estate; calm pastoral branding. | `farm` `minimal` |
 | [farm africa](https://www.farmafrica.org/) | agri ngo; credible field programs, clear comms. | `farm` `nonprofit` `africa` |
 | [great lakes farms](https://www.greatlakesfarms.ca/) | orchard farm; cheerful apple-season marketing. | `farm` `food` `playful` |
+| [halter](https://www.halterhq.com/) | satellite-connected cattle collars; a warm, photo-led agtech site that makes virtual fencing feel simple. | `farm` `hardware` `global` |
 | [magicland farms](https://www.magiclandfarms.com/) | family farm market; friendly seasonal info. | `farm` `food` `playful` |
 | [positively grown](https://www.positivelygrownllc.com/) | small grower; simple, sincere farm page. | `farm` `food` `minimal` |
 | [pure land organic](https://www.purelandorganic.com/) | organic farm; earthy, straightforward offering. | `farm` `food` |
@@ -534,6 +551,7 @@ beautifully made with love by [shadrackovsky](https://github.com/zuck30).
 | [alverno college](https://www.alverno.edu/) | women's college site highlighting ability-based education, programs, and admissions. | `education` `reference` |
 | [amberton university](https://amberton.edu/) | university site offering flexible, affordable degree programs for working adults. | `education` `reference` |
 | [aquinas college](https://www.aquinas.edu/) | liberal arts college site in grand rapids covering academics, admissions, and student life. | `education` `reference` |
+| [berta codes](https://www.bertacodes.com/) | practical ai adoption sessions; bring a real task, practise together and leave knowing what to try next. | `ai` `education` `global` |
 | [building multimodal data pipelines](https://www.deeplearning.ai/courses/building-multimodal-data-pipelines) | multimodal pipelines course; practical short format. | `ai` `education` `dev` |
 | [caltech](https://www.caltech.edu/) | california institute of technology's site highlighting research, academics, news, and campus resources. | `education` `reference` `global` |
 | [chowan university](https://www.chowan.edu/) | faith-centered university site in north carolina with academics, admissions, and campus life. | `education` `reference` |
@@ -637,6 +655,7 @@ beautifully made with love by [shadrackovsky](https://github.com/zuck30).
 | [sabertooth marketing](https://sabertoothmarketing.co.ke/) | kenyan marketing agency; bold local branding. | `agency` `kenya` `africa` |
 | [serhant.](https://serhant.com) | real estate as showbiz; loud cinematic listings. | `editorial` `motion` `colorful` |
 | [shadrackovsky](https://zuck30.github.io/zuck30) | ai/ml & software engineer from tanzania, obsessed with chinese open-source ai (deepseek, qwen, etc.). builds web applications, ml systems, rag pipelines, and has pre-trained swahili-gpt. self-taught with a focus on chinese ai tools. | `ai` `ml` `software-engineer` `portfolio` `tanzania` `chinese-ai` `open-source` |
+| [shadrinsky](https://www.shadrinsky.com/) | paris creative duo making cinematic music videos and commercials with surreal storytelling and stunt-driven filmmaking. | `design` `portfolio` `cinematic` `global` |
 | [six feet up](https://sixfeetup.com/) | python dev shop; confident, colorful agency site. | `agency` `dev` |
 | [the web kitchen](https://www.thewebkitchen.co.uk/) | uk studio; restrained, typographic agency site. | `agency` `minimal` `editorial` |
 | [toolbox creative](https://toolboxcreative.com/) | creative agency; bold work showcase. | `agency` `colorful` |
@@ -750,6 +769,7 @@ beautifully made with love by [shadrackovsky](https://github.com/zuck30).
 | [google labs](https://labs.google/) | google's experiments hub; playful product grid. | `ai` `global` `playful` |
 | [gov.uk](https://www.gov.uk/) | uk government services and information portal; benchmark for clear public digital design. | `reference` `global` `minimal` |
 | [gpui kit](https://gpui-kit.com/) | zed's gpui components; native ui kit for rust. | `dev` `oss` `tool` `minimal` |
+| [hotwire](https://hotwired.dev/) | 37signals' html-over-the-wire toolkit; clear docs for turbo and stimulus without heavy javascript. | `dev` `open-source` `frontend` `reference` `global` |
 | [icann](https://www.icann.org/en) | internet governance body; dry but authoritative. | `gov` `reference` `global` |
 | [iced](https://iced.rs/) | rust gui library; elm-inspired and tidy. | `dev` `oss` `tool` |
 | [imagga](https://imagga.com/) | image and video recognition apis; tagging, moderation and visual search. | `ai` `api` `tool` |
@@ -763,6 +783,7 @@ beautifully made with love by [shadrackovsky](https://github.com/zuck30).
 | [kyoto travel](https://kyoto.travel/en/) | kyoto city official guide; deep wayfinding across areas, seasons and itineraries. | `travel` `reference` `global` |
 | [lalal.ai](https://www.lalal.ai/) | stem splitter and vocal remover; one upload, one job, no clutter. | `ai` `tool` |
 | [land-book](https://land-book.com/) | landing page gallery; hand-picked design references. | `reference` `minimal` `tool` |
+| [lanfrica](https://lanfrica.com/en) | open catalog mapping ai in africa; the languages, datasets, models and research shaping the continent in one place. | `ai` `africa` `reference` |
 | [liners](https://liners.com/) | ai reading assistant; highlight-and-summarize tool. | `ai` `tool` `saas` |
 | [lummi](https://www.lummi.ai/) | ai stock image library; generous and fast. | `ai` `tool` |
 | [macports ports](https://ports.macports.org/) | package browser; utilitarian dev reference. | `dev` `oss` `reference` `tool` |
@@ -833,6 +854,7 @@ beautifully made with love by [shadrackovsky](https://github.com/zuck30).
 | [gci world 2026 student guide](https://curved-rambutan-a71.notion.site/GCI-World-2026-September-Student-Guide-971cfa7cece78245925781c15c64559b) | student guide doc; keep for reference. | `education` `reference` |
 | [hugo](https://hugoinc.com/) | unclassified - revisit. | `reference` |
 | [human.md](https://www.human-md.ai/) | briana may's manifesto on what humans bring to creative work with ai. | `ai` `reading` |
+| [lobsters](https://lobste.rs/) | computing-focused link aggregator with a quiet, text-first interface and an engaged community. | `dev` `reading` `global` |
 | [lucumr](https://lucumr.pocoo.org/) | armin ronacher's blog; essential longform on software. | `dev` `editorial` `oss` |
 | [macrumors](https://www.macrumors.com/) | apple news, rumors, and product coverage; long-running enthusiast pulse. | `editorial` `reference` `global` |
 | [mental models](https://mentalmodels.co/) | mental models reference; clear thinking tool. | `reference` `reading` |
