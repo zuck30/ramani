@@ -7266,5 +7266,54 @@
       "webflow"
     ],
     "region": "global"
+  },
+  {
+    "url": "https://www.granola.ai/",
+    "title": "Granola",
+    "why": "AI notepad for back-to-back meetings; on-device audio with no bot, and notes enhanced from your own typing.",
+    "tags": [
+      "ai",
+      "saas",
+      "tool",
+      "global"
+    ],
+    "category": "saas-dashboards",
+    "added": "2026-12-06",
+    "favorite": false
+  },
+  {
+    "url": "https://www.paypal.com/tz/home",
+    "title": "PayPal Tanzania",
+    "why": "Global payments brand's Tanzania home; a dense, localized reference for transfers and checkout flows.",
+    "tags": [
+      "fintech",
+      "global"
+    ],
+    "category": "fintech",
+    "added": "2026-12-06",
+    "favorite": false
+  },
+  {
+    "url": "https://eigenrobotics.ai/",
+    "title": "Eigen Robotics | Real-Home Training Data for Physical AI",
+    "why": "Research-quality human data from real homes. Egocentric video, hand pose, and 3D space, synced for training physical AI.",
+    "tags": [
+      "ai",
+      "hardware",
+      "global"
+    ],
+    "category": "landing-pages",
+    "added": "2026-12-06",
+    "favorite": false,
+    "stack": [
+      "wordpress"
+    ],
+    "fonts": [
+      "Open Sans",
+      "Michroma",
+      "Geist",
+      "Geist Mono"
+    ],
+    "region": "global"
   }
 ]
