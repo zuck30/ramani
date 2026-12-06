@@ -10,7 +10,7 @@
 [![website](https://img.shields.io/website?url=https%3A%2F%2Fzuck30.github.io%2Framani%2F&label=website)](https://zuck30.github.io/ramani/)
 [![jekyll](https://img.shields.io/badge/jekyll-3.9-cc0000?logo=jekyll&logoColor=white)](https://jekyllrb.com/)
 [![ruby](https://img.shields.io/badge/ruby-3.x%20%7C%204.x-cc342d?logo=ruby&logoColor=white)](https://www.ruby-lang.org/)
-[![links](https://img.shields.io/badge/links-552-161616)](data/links.json)
+[![links](https://img.shields.io/badge/links-555-161616)](data/links.json)
 [![email](https://img.shields.io/badge/email-mwalyangashadrack%40gmail.com-3b5cf6)](mailto:mwalyangashadrack@gmail.com)
 [![license](https://img.shields.io/badge/license-mit-black)](LICENSE)
 [![prs welcome](https://img.shields.io/badge/prs-welcome-black)](CONTRIBUTION.md)
@@ -25,7 +25,7 @@ visit the [website](https://zuck30.github.io/ramani/) or browse the [tags](https
   </a>
 </p>
 
-**552 links**, last updated 2026-12-05
+**555 links**, last updated 2026-12-06
 
 > the link tables below are generated from [data/links.json](data/links.json). edit that file, not the tables.
 
@@ -296,6 +296,7 @@ beautifully made with love by [shadrackovsky](https://github.com/zuck30).
 | [dear audio twin](https://dearaudiotwin.com/) | spotify wrapped companion; add clues about your audio twin and check for a match when they join, with a private card. | `playful` `global` |
 | [deeplead](https://www.deeplead.io/) | lead timeline predictor; one input, one blunt promise. | `saas` `tool` |
 | [digitalocean](https://www.digitalocean.com/) | ai-native cloud pitch; technical storytelling and a clean developer funnel. | `cloud` `ai` `dev` `global` |
+| [eigen robotics \| real-home training data for physical ai](https://eigenrobotics.ai/) | research-quality human data from real homes. egocentric video, hand pose, and 3d space, synced for training physical ai. | `ai` `hardware` `global` |
 | [enhanced](https://www.enhanced.com/) | the enhanced games; a bold, editorial pitch for science-led sport and higher human performance. | `sports` `health` `global` |
 | [finn.no](https://www.finn.no/) | norwegian classifieds marketplace; dense listings with clear hierarchy. | `ecommerce` `global` `minimal` |
 | [fintie](https://www.fintie.com/) | device case store; clear category merchandising and a light product grid. | `ecommerce` `colorful` `global` |
@@ -393,6 +394,7 @@ beautifully made with love by [shadrackovsky](https://github.com/zuck30).
 | [fly.io](https://fly.io/) | infra marketing with actual taste; docs-like vibe. | `dev` `cloud` `saas` `dark` |
 | [giga](https://giga.ai/) | ai platform; modern agent and automation tooling. | `ai` `saas` `tool` |
 | [glide](https://www.glideapps.com/) | no-code app builder; turn spreadsheets into apps. | `saas` `tool` `dev` |
+| [granola](https://www.granola.ai/) | ai notepad for back-to-back meetings; on-device audio with no bot, and notes enhanced from your own typing. | `ai` `saas` `tool` `global` |
 | [greenhouse](https://www.greenhouse.com/) | hiring platform; structured interviews and pipeline tracking. | `saas` `tool` `global` |
 | [griffin](https://www.griffin.com/) | banking-as-a-service platform; embedded finance apis. | `saas` `dev` `cloud` |
 | [gumloop](https://www.gumloop.com/) | no-code ai workflow builder; automate tasks with llms. | `ai` `saas` `tool` `dev` |
@@ -479,6 +481,7 @@ beautifully made with love by [shadrackovsky](https://github.com/zuck30).
 | [method](https://methodfi.com/) | debt repayment api; clean modern fintech pitch. | `fintech` `saas` `dev` |
 | [mx](https://www.mx.com/) | financial data platform; quiet enterprise polish. | `fintech` `saas` `dev` |
 | [nmb bank](https://www.nmbbank.co.tz/) | tanzania's bank; practical everyday banking ui. | `fintech` `tanzania` `africa` |
+| [paypal tanzania](https://www.paypal.com/tz/home) | global payments brand's tanzania home; a dense, localized reference for transfers and checkout flows. | `fintech` `global` |
 | [plaid](https://plaid.com/en-gb/) | bank api standard; developer-first finance design. | `fintech` `saas` `dev` |
 | [relay](https://relayfi.com/) | business banking; friendly, clear money ui. | `fintech` `saas` `minimal` |
 | [selcom developers](https://developers.selcommobile.com/%23introduction) | tanzanian payment api docs; local fintech in the open. | `fintech` `tanzania` `dev` `africa` |

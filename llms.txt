@@ -1,6 +1,6 @@
 # ramani
 
-> ramani is a hand-curated map of 552 good, unsloppy, tasteful websites across 11 categories and 52 tags. every entry has a one-line note on why it is worth keeping. the data is released under the mit licence.
+> ramani is a hand-curated map of 555 good, unsloppy, tasteful websites across 11 categories and 52 tags. every entry has a one-line note on why it is worth keeping. the data is released under the mit licence.
 
 ramani is a static site. the source data is at https://zuck30.github.io/ramani/data/links.json, the full index is at https://zuck30.github.io/ramani/llms-full.txt, and a compact json api is under https://zuck30.github.io/ramani/api/.
 
@@ -27,9 +27,9 @@ ramani is a static site. the source data is at https://zuck30.github.io/ramani/d
 
 # categories
 
-- landing pages: 80 links
-- saas dashboards: 95 links
-- fintech: 30 links
+- landing pages: 81 links
+- saas dashboards: 96 links
+- fintech: 31 links
 - corporate defence: 7 links
 - agriculture farms: 15 links
 - food beverage: 7 links
@@ -54,4 +54,4 @@ ramani is a static site. the source data is at https://zuck30.github.io/ramani/d
 - made by shadrackovsky.
 - licence: mit.
 - contact: mwalyangashadrack@gmail.com.
-- last data update: 2026-12-05.
+- last data update: 2026-12-06.

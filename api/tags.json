@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generated_by": "scripts/build-api.js",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "groups": [
     {
       "name": "theme",
@@ -98,7 +98,7 @@
   "tags": [
     {
       "name": "global",
-      "count": 154,
+      "count": 157,
       "categories": [
         "landing-pages",
         "resources",
@@ -128,7 +128,7 @@
     },
     {
       "name": "saas",
-      "count": 144,
+      "count": 145,
       "categories": [
         "saas-dashboards",
         "fintech",
@@ -141,7 +141,7 @@
     },
     {
       "name": "tool",
-      "count": 143,
+      "count": 144,
       "categories": [
         "resources",
         "saas-dashboards",
@@ -166,7 +166,7 @@
     },
     {
       "name": "ai",
-      "count": 102,
+      "count": 104,
       "categories": [
         "saas-dashboards",
         "resources",
@@ -266,7 +266,7 @@
     },
     {
       "name": "fintech",
-      "count": 35,
+      "count": 36,
       "categories": [
         "fintech",
         "local-tanzania",
@@ -351,6 +351,18 @@
       ]
     },
     {
+      "name": "hardware",
+      "count": 17,
+      "categories": [
+        "landing-pages",
+        "saas-dashboards",
+        "corporate-defence",
+        "agriculture-farms",
+        "local-tanzania",
+        "resources"
+      ]
+    },
+    {
       "name": "cloud",
       "count": 16,
       "categories": [
@@ -365,18 +377,6 @@
       "count": 16,
       "categories": [
         "agriculture-farms",
-        "resources"
-      ]
-    },
-    {
-      "name": "hardware",
-      "count": 16,
-      "categories": [
-        "landing-pages",
-        "saas-dashboards",
-        "corporate-defence",
-        "agriculture-farms",
-        "local-tanzania",
         "resources"
       ]
     },

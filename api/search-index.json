@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generated_by": "scripts/build-api.js",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "fields": [
     "id",
     "title",
@@ -12,6 +12,45 @@
     "favorite"
   ],
   "links": [
+    [
+      "eigenrobotics-ai-b387ce",
+      "Eigen Robotics | Real-Home Training Data for Physical AI",
+      "https://eigenrobotics.ai/",
+      "Research-quality human data from real homes. Egocentric video, hand pose, and 3D space, synced for training physical AI.",
+      [
+        "ai",
+        "hardware",
+        "global"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "granola-ai-50a72a",
+      "Granola",
+      "https://www.granola.ai/",
+      "AI notepad for back-to-back meetings; on-device audio with no bot, and notes enhanced from your own typing.",
+      [
+        "ai",
+        "saas",
+        "tool",
+        "global"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "paypal-com-tz-home-227c57",
+      "PayPal Tanzania",
+      "https://www.paypal.com/tz/home",
+      "Global payments brand's Tanzania home; a dense, localized reference for transfers and checkout flows.",
+      [
+        "fintech",
+        "global"
+      ],
+      "fintech",
+      false
+    ],
     [
       "agentaos-ai-3c6bf1",
       "AgentaOS",

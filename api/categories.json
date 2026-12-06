@@ -1,23 +1,23 @@
 {
   "version": 1,
   "generated_by": "scripts/build-api.js",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "count": 11,
   "categories": [
     {
       "slug": "landing-pages",
       "label": "landing pages",
-      "count": 80
+      "count": 81
     },
     {
       "slug": "saas-dashboards",
       "label": "saas dashboards",
-      "count": 95
+      "count": 96
     },
     {
       "slug": "fintech",
       "label": "fintech",
-      "count": 30
+      "count": 31
     },
     {
       "slug": "corporate-defence",

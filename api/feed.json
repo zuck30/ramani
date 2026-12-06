@@ -8,6 +8,44 @@
   "generated_by": "scripts/build-api.js",
   "items": [
     {
+      "id": "https://eigenrobotics.ai/",
+      "url": "https://eigenrobotics.ai/",
+      "title": "Eigen Robotics | Real-Home Training Data for Physical AI",
+      "content_text": "Research-quality human data from real homes. Egocentric video, hand pose, and 3D space, synced for training physical AI.\n\ncategory: landing pages\ntags: ai, hardware, global",
+      "date_published": "2026-12-06T00:00:00Z",
+      "tags": [
+        "landing-pages",
+        "ai",
+        "hardware",
+        "global"
+      ]
+    },
+    {
+      "id": "https://www.granola.ai/",
+      "url": "https://www.granola.ai/",
+      "title": "Granola",
+      "content_text": "AI notepad for back-to-back meetings; on-device audio with no bot, and notes enhanced from your own typing.\n\ncategory: saas dashboards\ntags: ai, saas, tool, global",
+      "date_published": "2026-12-06T00:00:00Z",
+      "tags": [
+        "saas-dashboards",
+        "ai",
+        "saas",
+        "tool",
+        "global"
+      ]
+    },
+    {
+      "id": "https://www.paypal.com/tz/home",
+      "url": "https://www.paypal.com/tz/home",
+      "title": "PayPal Tanzania",
+      "content_text": "Global payments brand's Tanzania home; a dense, localized reference for transfers and checkout flows.\n\ncategory: fintech\ntags: fintech, global",
+      "date_published": "2026-12-06T00:00:00Z",
+      "tags": [
+        "fintech",
+        "global"
+      ]
+    },
+    {
       "id": "https://agentaos.ai/",
       "url": "https://agentaos.ai/",
       "title": "AgentaOS",
@@ -361,45 +399,6 @@
         "landing-pages",
         "ecommerce",
         "africa",
-        "global"
-      ]
-    },
-    {
-      "id": "https://designx.mit.edu/",
-      "url": "https://designx.mit.edu/",
-      "title": "MIT DesignX",
-      "content_text": "MIT design and entrepreneurship program; quiet academic layout with a clear program structure.\n\ncategory: education\ntags: education, design, global",
-      "date_published": "2026-11-29T00:00:00Z",
-      "tags": [
-        "education",
-        "design",
-        "global"
-      ]
-    },
-    {
-      "id": "https://nawwiwellness.com/",
-      "url": "https://nawwiwellness.com/",
-      "title": "Nawwi Wellness",
-      "content_text": "Dar es Salaam candle studio; scent-led storytelling with a calm, tactile brand.\n\ncategory: local tanzania\ntags: tanzania, africa, health, design",
-      "date_published": "2026-11-29T00:00:00Z",
-      "tags": [
-        "local-tanzania",
-        "tanzania",
-        "africa",
-        "health",
-        "design"
-      ]
-    },
-    {
-      "id": "https://sqlbolt.com/",
-      "url": "https://sqlbolt.com/",
-      "title": "SQLBolt",
-      "content_text": "Interactive SQL lessons; a plain, focused learning interface that gets out of the way.\n\ncategory: education\ntags: education, tool, dev, global",
-      "date_published": "2026-11-29T00:00:00Z",
-      "tags": [
-        "education",
-        "tool",
-        "dev",
         "global"
       ]
     }

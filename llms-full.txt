@@ -1,8 +1,8 @@
 # ramani full index
 
-> ramani is a hand-curated map of 552 good, unsloppy, tasteful websites. every entry has a one-line note on why it is worth keeping, one category, and tags from a controlled vocabulary.
+> ramani is a hand-curated map of 555 good, unsloppy, tasteful websites. every entry has a one-line note on why it is worth keeping, one category, and tags from a controlled vocabulary.
 
-552 links, updated 2026-12-05. source: https://zuck30.github.io/ramani/api/links.json. licence: mit.
+555 links, updated 2026-12-06. source: https://zuck30.github.io/ramani/api/links.json. licence: mit.
 
 # landing pages
 
@@ -26,6 +26,7 @@
 - [Dear Audio Twin](<https://dearaudiotwin.com/>): Spotify Wrapped companion; add clues about your audio twin and check for a match when they join, with a private card. (tags: playful, global; added: 2026-12-05)
 - [DeepLead](<https://www.deeplead.io/>): lead timeline predictor; one input, one blunt promise. (tags: saas, tool; added: 2026-11-22)
 - [DigitalOcean](<https://www.digitalocean.com/>): AI-native cloud pitch; technical storytelling and a clean developer funnel. (tags: cloud, ai, dev, global; added: 2026-11-29)
+- [Eigen Robotics | Real-Home Training Data for Physical AI](<https://eigenrobotics.ai/>): Research-quality human data from real homes. Egocentric video, hand pose, and 3D space, synced for training physical AI. (tags: ai, hardware, global; added: 2026-12-06)
 - [Enhanced](<https://www.enhanced.com/>): The Enhanced Games; a bold, editorial pitch for science-led sport and higher human performance. (tags: sports, health, global; added: 2026-11-30)
 - [Finn.no](<https://www.finn.no/>): Norwegian classifieds marketplace; dense listings with clear hierarchy. (tags: ecommerce, global, minimal; added: 2026-11-21)
 - [Fintie](<https://www.fintie.com/>): device case store; clear category merchandising and a light product grid. (tags: ecommerce, colorful, global; added: 2026-11-22)
@@ -121,6 +122,7 @@
 - [Fly.io](<https://fly.io/>): Infra marketing with actual taste; docs-like vibe. (tags: dev, cloud, saas, dark; added: 2026-11-12)
 - [Giga](<https://giga.ai/>): AI platform; modern agent and automation tooling. (tags: ai, saas, tool; added: 2026-11-23)
 - [Glide](<https://www.glideapps.com/>): No-code app builder; turn spreadsheets into apps. (tags: saas, tool, dev; added: 2026-11-23)
+- [Granola](<https://www.granola.ai/>): AI notepad for back-to-back meetings; on-device audio with no bot, and notes enhanced from your own typing. (tags: ai, saas, tool, global; added: 2026-12-06)
 - [Greenhouse](<https://www.greenhouse.com/>): hiring platform; structured interviews and pipeline tracking. (tags: saas, tool, global; added: 2026-11-22)
 - [Griffin](<https://www.griffin.com/>): Banking-as-a-service platform; embedded finance APIs. (tags: saas, dev, cloud; added: 2026-11-23)
 - [Gumloop](<https://www.gumloop.com/>): No-code AI workflow builder; automate tasks with LLMs. (tags: ai, saas, tool, dev; added: 2026-11-23)
@@ -205,6 +207,7 @@
 - [Method](<https://methodfi.com/>): Debt repayment API; clean modern fintech pitch. (tags: fintech, saas, dev; added: 2026-11-12)
 - [MX](<https://www.mx.com/>): Financial data platform; quiet enterprise polish. (tags: fintech, saas, dev; added: 2026-11-12)
 - [NMB Bank](<https://www.nmbbank.co.tz/>): Tanzania's bank; practical everyday banking UI. (tags: fintech, tanzania, africa; added: 2026-11-12)
+- [PayPal Tanzania](<https://www.paypal.com/tz/home>): Global payments brand's Tanzania home; a dense, localized reference for transfers and checkout flows. (tags: fintech, global; added: 2026-12-06)
 - [Plaid](<https://plaid.com/en-gb/>): Bank API standard; developer-first finance design. (tags: fintech, saas, dev; added: 2026-11-12)
 - [Relay](<https://relayfi.com/>): Business banking; friendly, clear money UI. (tags: fintech, saas, minimal; added: 2026-11-12)
 - [Selcom Developers](<https://developers.selcommobile.com/#introduction>): Tanzanian payment API docs; local fintech in the open. (tags: fintech, tanzania, dev, africa; added: 2026-11-12)
