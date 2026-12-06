@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generated_by": "scripts/build-api.js",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "groups": [
     {
       "name": "theme",
@@ -141,7 +141,7 @@
     },
     {
       "name": "tool",
-      "count": 143,
+      "count": 144,
       "categories": [
         "resources",
         "saas-dashboards",
@@ -153,7 +153,7 @@
     },
     {
       "name": "reference",
-      "count": 126,
+      "count": 127,
       "categories": [
         "education",
         "resources",
@@ -166,7 +166,7 @@
     },
     {
       "name": "ai",
-      "count": 102,
+      "count": 103,
       "categories": [
         "saas-dashboards",
         "resources",
@@ -484,9 +484,10 @@
     },
     {
       "name": "open-source",
-      "count": 4,
+      "count": 5,
       "categories": [
         "resources",
+        "landing-pages",
         "portfolios-creative",
         "saas-dashboards"
       ]

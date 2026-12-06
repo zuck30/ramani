@@ -8,6 +8,20 @@
   "generated_by": "scripts/build-api.js",
   "items": [
     {
+      "id": "https://orkas.ai/",
+      "url": "https://orkas.ai/",
+      "title": "Orkas",
+      "content_text": "ai workspace homepage with tabbed work examples that show what each workflow produces and link to the complete walkthrough.\n\ncategory: landing pages\ntags: ai, tool, open-source, reference",
+      "date_published": "2026-12-06T00:00:00Z",
+      "tags": [
+        "landing-pages",
+        "ai",
+        "tool",
+        "open-source",
+        "reference"
+      ]
+    },
+    {
       "id": "https://agentaos.ai/",
       "url": "https://agentaos.ai/",
       "title": "AgentaOS",
@@ -388,19 +402,6 @@
         "africa",
         "health",
         "design"
-      ]
-    },
-    {
-      "id": "https://sqlbolt.com/",
-      "url": "https://sqlbolt.com/",
-      "title": "SQLBolt",
-      "content_text": "Interactive SQL lessons; a plain, focused learning interface that gets out of the way.\n\ncategory: education\ntags: education, tool, dev, global",
-      "date_published": "2026-11-29T00:00:00Z",
-      "tags": [
-        "education",
-        "tool",
-        "dev",
-        "global"
       ]
     }
   ]

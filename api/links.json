@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generated_by": "scripts/build-api.js",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "title": "ramani",
   "description": "a map of the good, unsloppy, tasteful web.",
   "home_page_url": "https://zuck30.github.io/ramani/",
@@ -9,8 +9,23 @@
   "schema": "https://zuck30.github.io/ramani/data/links.schema.json",
   "license": "MIT",
   "order": "added descending, then title",
-  "count": 552,
+  "count": 553,
   "links": [
+    {
+      "id": "orkas-ai-221d6f",
+      "url": "https://orkas.ai/",
+      "title": "Orkas",
+      "why": "ai workspace homepage with tabbed work examples that show what each workflow produces and link to the complete walkthrough.",
+      "tags": [
+        "ai",
+        "tool",
+        "open-source",
+        "reference"
+      ],
+      "category": "landing-pages",
+      "added": "2026-12-06",
+      "favorite": false
+    },
     {
       "id": "agentaos-ai-3c6bf1",
       "url": "https://agentaos.ai/",

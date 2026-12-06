@@ -1,8 +1,8 @@
 # ramani full index
 
-> ramani is a hand-curated map of 552 good, unsloppy, tasteful websites. every entry has a one-line note on why it is worth keeping, one category, and tags from a controlled vocabulary.
+> ramani is a hand-curated map of 553 good, unsloppy, tasteful websites. every entry has a one-line note on why it is worth keeping, one category, and tags from a controlled vocabulary.
 
-552 links, updated 2026-12-05. source: https://zuck30.github.io/ramani/api/links.json. licence: mit.
+553 links, updated 2026-12-06. source: https://zuck30.github.io/ramani/api/links.json. licence: mit.
 
 # landing pages
 
@@ -61,6 +61,7 @@
 - [MoMA](<https://www.moma.org/>): museum of modern art; exhibition-led editorial layout. (tags: editorial, global; added: 2026-11-23)
 - [Netflix](<https://www.netflix.com/tz/>): streaming landing page; poster-led rows and a dark canvas. (tags: media, cinematic, dark; added: 2026-11-23)
 - [Nékter Juice Bar](<https://www.nekterjuicebar.com/>): Juice bar chain; fresh, colorful franchise marketing. (tags: food, colorful, playful; added: 2026-11-12)
+- [Orkas](<https://orkas.ai/>): ai workspace homepage with tabbed work examples that show what each workflow produces and link to the complete walkthrough. (tags: ai, tool, open-source, reference; added: 2026-12-06)
 - [Outlier](<https://outlier.ai/>): Expert marketplace from Scale AI; humans writing and grading the prompts that train models. (tags: ai, saas, global; added: 2026-11-28)
 - [Palmeiras](<https://palmeiras.com.br/>): Brazilian football club; bold editorial matchday storytelling. (tags: sports, global, media, editorial; added: 2026-11-20)
 - [Passion Labs](<https://www.passionlabs.ai/>): Applied AI laboratory; agentic systems and custom machine learning models for enterprise clients. (tags: ai, ml, global; added: 2026-12-05)
