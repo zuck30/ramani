@@ -1,23 +1,23 @@
 {
   "version": 1,
   "generated_by": "scripts/build-api.js",
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "count": 11,
   "categories": [
     {
       "slug": "landing-pages",
       "label": "landing pages",
-      "count": 81
+      "count": 83
     },
     {
       "slug": "saas-dashboards",
       "label": "saas dashboards",
-      "count": 96
+      "count": 110
     },
     {
       "slug": "fintech",
       "label": "fintech",
-      "count": 31
+      "count": 32
     },
     {
       "slug": "corporate-defence",
@@ -37,7 +37,7 @@
     {
       "slug": "education",
       "label": "education",
-      "count": 81
+      "count": 83
     },
     {
       "slug": "portfolios-creative",
@@ -52,7 +52,7 @@
     {
       "slug": "resources",
       "label": "resources",
-      "count": 113
+      "count": 121
     },
     {
       "slug": "reading",

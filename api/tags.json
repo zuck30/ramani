@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generated_by": "scripts/build-api.js",
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "groups": [
     {
       "name": "theme",
@@ -98,11 +98,11 @@
   "tags": [
     {
       "name": "global",
-      "count": 157,
+      "count": 184,
       "categories": [
         "landing-pages",
-        "resources",
         "saas-dashboards",
+        "resources",
         "education",
         "portfolios-creative",
         "fintech",
@@ -113,22 +113,8 @@
       ]
     },
     {
-      "name": "dev",
-      "count": 147,
-      "categories": [
-        "resources",
-        "saas-dashboards",
-        "education",
-        "fintech",
-        "portfolios-creative",
-        "local-tanzania",
-        "reading",
-        "landing-pages"
-      ]
-    },
-    {
       "name": "saas",
-      "count": 145,
+      "count": 163,
       "categories": [
         "saas-dashboards",
         "fintech",
@@ -140,8 +126,22 @@
       ]
     },
     {
+      "name": "dev",
+      "count": 160,
+      "categories": [
+        "resources",
+        "saas-dashboards",
+        "education",
+        "fintech",
+        "portfolios-creative",
+        "local-tanzania",
+        "landing-pages",
+        "reading"
+      ]
+    },
+    {
       "name": "tool",
-      "count": 144,
+      "count": 155,
       "categories": [
         "resources",
         "saas-dashboards",
@@ -153,7 +153,7 @@
     },
     {
       "name": "reference",
-      "count": 126,
+      "count": 131,
       "categories": [
         "education",
         "resources",
@@ -166,7 +166,7 @@
     },
     {
       "name": "ai",
-      "count": 104,
+      "count": 124,
       "categories": [
         "saas-dashboards",
         "resources",
@@ -181,12 +181,13 @@
     },
     {
       "name": "education",
-      "count": 84,
+      "count": 87,
       "categories": [
         "education",
         "agriculture-farms",
         "local-tanzania",
-        "reading"
+        "reading",
+        "resources"
       ]
     },
     {
@@ -266,7 +267,7 @@
     },
     {
       "name": "fintech",
-      "count": 36,
+      "count": 37,
       "categories": [
         "fintech",
         "local-tanzania",
@@ -331,6 +332,25 @@
       ]
     },
     {
+      "name": "cloud",
+      "count": 20,
+      "categories": [
+        "saas-dashboards",
+        "resources",
+        "landing-pages",
+        "local-tanzania"
+      ]
+    },
+    {
+      "name": "api",
+      "count": 19,
+      "categories": [
+        "resources",
+        "fintech",
+        "local-tanzania"
+      ]
+    },
+    {
       "name": "gov",
       "count": 18,
       "categories": [
@@ -342,17 +362,8 @@
       ]
     },
     {
-      "name": "api",
-      "count": 17,
-      "categories": [
-        "resources",
-        "fintech",
-        "local-tanzania"
-      ]
-    },
-    {
       "name": "hardware",
-      "count": 17,
+      "count": 18,
       "categories": [
         "landing-pages",
         "saas-dashboards",
@@ -360,16 +371,6 @@
         "agriculture-farms",
         "local-tanzania",
         "resources"
-      ]
-    },
-    {
-      "name": "cloud",
-      "count": 16,
-      "categories": [
-        "saas-dashboards",
-        "resources",
-        "landing-pages",
-        "local-tanzania"
       ]
     },
     {
@@ -408,6 +409,15 @@
         "landing-pages",
         "resources",
         "reading"
+      ]
+    },
+    {
+      "name": "open-source",
+      "count": 10,
+      "categories": [
+        "resources",
+        "saas-dashboards",
+        "portfolios-creative"
       ]
     },
     {
@@ -483,11 +493,46 @@
       ]
     },
     {
-      "name": "open-source",
+      "name": "ml",
+      "count": 5,
+      "categories": [
+        "resources",
+        "landing-pages",
+        "portfolios-creative",
+        "saas-dashboards"
+      ]
+    },
+    {
+      "name": "software-engineer",
+      "count": 5,
+      "categories": [
+        "portfolios-creative",
+        "saas-dashboards",
+        "landing-pages"
+      ]
+    },
+    {
+      "name": "communications",
+      "count": 4,
+      "categories": [
+        "saas-dashboards",
+        "fintech",
+        "local-tanzania"
+      ]
+    },
+    {
+      "name": "edtech",
+      "count": 4,
+      "categories": [
+        "education",
+        "resources"
+      ]
+    },
+    {
+      "name": "privacy",
       "count": 4,
       "categories": [
         "resources",
-        "portfolios-creative",
         "saas-dashboards"
       ]
     },
@@ -505,22 +550,6 @@
       "categories": [
         "landing-pages",
         "saas-dashboards"
-      ]
-    },
-    {
-      "name": "software-engineer",
-      "count": 3,
-      "categories": [
-        "portfolios-creative",
-        "landing-pages"
-      ]
-    },
-    {
-      "name": "communications",
-      "count": 2,
-      "categories": [
-        "fintech",
-        "local-tanzania"
       ]
     },
     {
@@ -547,26 +576,18 @@
       ]
     },
     {
-      "name": "ml",
-      "count": 2,
-      "categories": [
-        "landing-pages",
-        "portfolios-creative"
-      ]
-    },
-    {
-      "name": "privacy",
-      "count": 2,
-      "categories": [
-        "resources"
-      ]
-    },
-    {
       "name": "scroll-driven",
       "count": 2,
       "categories": [
         "landing-pages",
         "portfolios-creative"
+      ]
+    },
+    {
+      "name": "security",
+      "count": 2,
+      "categories": [
+        "saas-dashboards"
       ]
     },
     {
@@ -595,20 +616,6 @@
       "count": 1,
       "categories": [
         "portfolios-creative"
-      ]
-    },
-    {
-      "name": "edtech",
-      "count": 1,
-      "categories": [
-        "education"
-      ]
-    },
-    {
-      "name": "security",
-      "count": 1,
-      "categories": [
-        "saas-dashboards"
       ]
     },
     {

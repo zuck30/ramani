@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generated_by": "scripts/build-api.js",
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "fields": [
     "id",
     "title",
@@ -12,6 +12,400 @@
     "favorite"
   ],
   "links": [
+    [
+      "bolna-ai-ed6c58",
+      "Bolna",
+      "https://www.bolna.ai/",
+      "voice agents for phone calls in indian languages; pay per minute.",
+      [
+        "ai",
+        "saas",
+        "communications",
+        "global"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "coco-rs-en-29a4da",
+      "Coco AI",
+      "https://coco.rs/en",
+      "ai search across connected workplace tools; tidy product page.",
+      [
+        "ai",
+        "saas",
+        "tool",
+        "global"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "coderabbit-ai-ba7602",
+      "CodeRabbit",
+      "https://www.coderabbit.ai/",
+      "ai code review on pull requests; clear triage and security pitch.",
+      [
+        "ai",
+        "dev",
+        "saas",
+        "software-engineer",
+        "global"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "devin-ai-aea7ec",
+      "Devin",
+      "https://devin.ai/",
+      "autonomous coding agent for engineering teams; bold product page.",
+      [
+        "ai",
+        "saas",
+        "dev",
+        "software-engineer",
+        "cloud",
+        "global"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "dify-ai-afab77",
+      "Dify",
+      "https://dify.ai/",
+      "build and monitor ai agents across teams; flexible deployment.",
+      [
+        "ai",
+        "saas",
+        "dev",
+        "open-source",
+        "global"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "dingtalk-com-f58fef",
+      "DingTalk",
+      "https://www.dingtalk.com/",
+      "enterprise workspace from alibaba; dense but organized marketing.",
+      [
+        "saas",
+        "communications",
+        "ai",
+        "global"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "intellibar-app-486a1c",
+      "IntelliBar",
+      "https://intellibar.app/",
+      "menu bar ai assistant for mac; focused product page.",
+      [
+        "ai",
+        "tool",
+        "saas",
+        "global"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "intellij-translation-yiiguxing-top-3174f4",
+      "IntelliJ Translation Plugin",
+      "https://intellij-translation.yiiguxing.top/",
+      "translation plugin for jetbrains ides; multilingual docs and speech.",
+      [
+        "dev",
+        "tool",
+        "reference",
+        "global"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "langfuse-com-f78e87",
+      "Langfuse",
+      "https://langfuse.com/",
+      "open-source tracing and evals for ai agents; developer-first docs.",
+      [
+        "ai",
+        "open-source",
+        "dev",
+        "saas",
+        "global"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "librechat-ai-5c88b4",
+      "LibreChat",
+      "https://www.librechat.ai/",
+      "open-source chat ui for several ai providers; self-hostable.",
+      [
+        "ai",
+        "open-source",
+        "saas",
+        "dev",
+        "global"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "llm4ad-com-36f5c2",
+      "LLM4AD",
+      "https://www.llm4ad.com/",
+      "open-source llm framework for algorithm design; research docs and papers.",
+      [
+        "ai",
+        "open-source",
+        "dev",
+        "ml",
+        "reference",
+        "global"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "lobehub-com-03989d",
+      "LobeHub",
+      "https://lobehub.com/",
+      "ai agents that pick up chat requests and hand off coding work.",
+      [
+        "ai",
+        "saas",
+        "dev",
+        "global"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "paloaltonetworks-com-6c4709",
+      "Palo Alto Networks",
+      "https://www.paloaltonetworks.com/",
+      "zero trust and network security for enterprises; dense corporate marketing.",
+      [
+        "security",
+        "cloud",
+        "saas",
+        "privacy",
+        "global"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "pot-app-com-a64f23",
+      "Pot",
+      "https://pot-app.com/",
+      "cross-platform screen translation and ocr; offline option.",
+      [
+        "tool",
+        "reference",
+        "privacy",
+        "global"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "ragflow-io-a52855",
+      "RAGFlow",
+      "https://ragflow.io/",
+      "open-source rag engine with an agent platform; enterprise docs.",
+      [
+        "ai",
+        "open-source",
+        "dev",
+        "ml",
+        "global"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "relingo-net-en-adebb0",
+      "Relingo",
+      "https://relingo.net/en",
+      "highlights unfamiliar words while you browse and watch videos.",
+      [
+        "education",
+        "edtech",
+        "ai",
+        "tool",
+        "global"
+      ],
+      "education",
+      false
+    ],
+    [
+      "resend-com-0a0803",
+      "Resend",
+      "https://resend.com/",
+      "transactional email api for developers; docs-first product page.",
+      [
+        "api",
+        "dev",
+        "saas",
+        "tool",
+        "global"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "sauna-ai-8cbec8",
+      "Sauna",
+      "https://www.sauna.ai/",
+      "agents that research, follow up and build apps; chat-first workspace.",
+      [
+        "ai",
+        "saas",
+        "tool",
+        "global"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "serpapi-com-42c16f",
+      "SerpApi",
+      "https://serpapi.com/",
+      "search results api with proxies and parsing handled; clear developer docs.",
+      [
+        "api",
+        "dev",
+        "tool",
+        "reference",
+        "global"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "simplismart-ai-04a4c5",
+      "Simplismart",
+      "https://simplismart.ai/",
+      "llm fine-tuning and inference deployment; multi-cloud pitch.",
+      [
+        "ai",
+        "cloud",
+        "saas",
+        "ml",
+        "global"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "skypilot-ai-36cff5",
+      "SkyPilot",
+      "https://skypilot.ai/",
+      "multi-cloud gpu orchestration for ai workloads; sharp product page.",
+      [
+        "ai",
+        "cloud",
+        "saas",
+        "dev",
+        "global"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "itiger-com-766ec2",
+      "Tiger Brokers",
+      "https://www.itiger.com/",
+      "global stock and options brokerage; bright trading-app marketing.",
+      [
+        "fintech",
+        "saas",
+        "global"
+      ],
+      "fintech",
+      false
+    ],
+    [
+      "tractian-com-en-261e5c",
+      "Tractian",
+      "https://tractian.com/en",
+      "sensors and software for predictive maintenance; industrial focus.",
+      [
+        "ai",
+        "saas",
+        "hardware",
+        "global"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "trancy-org-357ae7",
+      "Trancy",
+      "https://www.trancy.org/",
+      "bilingual subtitles and page translation for language learning.",
+      [
+        "ai",
+        "education",
+        "edtech",
+        "tool",
+        "global"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "wordware-ai-391210",
+      "Wordware",
+      "https://www.wordware.ai/",
+      "natural-language ai workflows for teams; now part of sauna.",
+      [
+        "ai",
+        "saas",
+        "dev",
+        "global"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "youmind-com-2b518c",
+      "YouMind",
+      "https://youmind.com/",
+      "turns saved sources into notes, slides and pages; study workspace.",
+      [
+        "ai",
+        "education",
+        "edtech",
+        "tool",
+        "global"
+      ],
+      "education",
+      false
+    ],
+    [
+      "zotero-org-5ea770",
+      "Zotero",
+      "https://www.zotero.org/",
+      "free reference manager for collecting and citing research.",
+      [
+        "reference",
+        "tool",
+        "open-source",
+        "global"
+      ],
+      "resources",
+      false
+    ],
     [
       "eigenrobotics-ai-b387ce",
       "Eigen Robotics | Real-Home Training Data for Physical AI",
