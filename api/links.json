@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generated_by": "scripts/build-api.js",
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "title": "ramani",
   "description": "a map of the good, unsloppy, tasteful web.",
   "home_page_url": "https://zuck30.github.io/ramani/",
@@ -9,8 +9,429 @@
   "schema": "https://zuck30.github.io/ramani/data/links.schema.json",
   "license": "MIT",
   "order": "added descending, then title",
-  "count": 555,
+  "count": 582,
   "links": [
+    {
+      "id": "bolna-ai-ed6c58",
+      "url": "https://www.bolna.ai/",
+      "title": "Bolna",
+      "why": "voice agents for phone calls in indian languages; pay per minute.",
+      "tags": [
+        "ai",
+        "saas",
+        "communications",
+        "global"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-12-07",
+      "favorite": false
+    },
+    {
+      "id": "coco-rs-en-29a4da",
+      "url": "https://coco.rs/en",
+      "title": "Coco AI",
+      "why": "ai search across connected workplace tools; tidy product page.",
+      "tags": [
+        "ai",
+        "saas",
+        "tool",
+        "global"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-12-07",
+      "favorite": false
+    },
+    {
+      "id": "coderabbit-ai-ba7602",
+      "url": "https://www.coderabbit.ai/",
+      "title": "CodeRabbit",
+      "why": "ai code review on pull requests; clear triage and security pitch.",
+      "tags": [
+        "ai",
+        "dev",
+        "saas",
+        "software-engineer",
+        "global"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-12-07",
+      "favorite": false
+    },
+    {
+      "id": "devin-ai-aea7ec",
+      "url": "https://devin.ai/",
+      "title": "Devin",
+      "why": "autonomous coding agent for engineering teams; bold product page.",
+      "tags": [
+        "ai",
+        "saas",
+        "dev",
+        "software-engineer",
+        "cloud",
+        "global"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-12-07",
+      "favorite": false
+    },
+    {
+      "id": "dify-ai-afab77",
+      "url": "https://dify.ai/",
+      "title": "Dify",
+      "why": "build and monitor ai agents across teams; flexible deployment.",
+      "tags": [
+        "ai",
+        "saas",
+        "dev",
+        "open-source",
+        "global"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-12-07",
+      "favorite": false
+    },
+    {
+      "id": "dingtalk-com-f58fef",
+      "url": "https://www.dingtalk.com/",
+      "title": "DingTalk",
+      "why": "enterprise workspace from alibaba; dense but organized marketing.",
+      "tags": [
+        "saas",
+        "communications",
+        "ai",
+        "global"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-12-07",
+      "favorite": false
+    },
+    {
+      "id": "intellibar-app-486a1c",
+      "url": "https://intellibar.app/",
+      "title": "IntelliBar",
+      "why": "menu bar ai assistant for mac; focused product page.",
+      "tags": [
+        "ai",
+        "tool",
+        "saas",
+        "global"
+      ],
+      "category": "landing-pages",
+      "added": "2026-12-07",
+      "favorite": false
+    },
+    {
+      "id": "intellij-translation-yiiguxing-top-3174f4",
+      "url": "https://intellij-translation.yiiguxing.top/",
+      "title": "IntelliJ Translation Plugin",
+      "why": "translation plugin for jetbrains ides; multilingual docs and speech.",
+      "tags": [
+        "dev",
+        "tool",
+        "reference",
+        "global"
+      ],
+      "category": "resources",
+      "added": "2026-12-07",
+      "favorite": false
+    },
+    {
+      "id": "langfuse-com-f78e87",
+      "url": "https://langfuse.com/",
+      "title": "Langfuse",
+      "why": "open-source tracing and evals for ai agents; developer-first docs.",
+      "tags": [
+        "ai",
+        "open-source",
+        "dev",
+        "saas",
+        "global"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-12-07",
+      "favorite": false
+    },
+    {
+      "id": "librechat-ai-5c88b4",
+      "url": "https://www.librechat.ai/",
+      "title": "LibreChat",
+      "why": "open-source chat ui for several ai providers; self-hostable.",
+      "tags": [
+        "ai",
+        "open-source",
+        "saas",
+        "dev",
+        "global"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-12-07",
+      "favorite": false
+    },
+    {
+      "id": "llm4ad-com-36f5c2",
+      "url": "https://www.llm4ad.com/",
+      "title": "LLM4AD",
+      "why": "open-source llm framework for algorithm design; research docs and papers.",
+      "tags": [
+        "ai",
+        "open-source",
+        "dev",
+        "ml",
+        "reference",
+        "global"
+      ],
+      "category": "resources",
+      "added": "2026-12-07",
+      "favorite": false
+    },
+    {
+      "id": "lobehub-com-03989d",
+      "url": "https://lobehub.com/",
+      "title": "LobeHub",
+      "why": "ai agents that pick up chat requests and hand off coding work.",
+      "tags": [
+        "ai",
+        "saas",
+        "dev",
+        "global"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-12-07",
+      "favorite": false
+    },
+    {
+      "id": "paloaltonetworks-com-6c4709",
+      "url": "https://www.paloaltonetworks.com/",
+      "title": "Palo Alto Networks",
+      "why": "zero trust and network security for enterprises; dense corporate marketing.",
+      "tags": [
+        "security",
+        "cloud",
+        "saas",
+        "privacy",
+        "global"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-12-07",
+      "favorite": false
+    },
+    {
+      "id": "pot-app-com-a64f23",
+      "url": "https://pot-app.com/",
+      "title": "Pot",
+      "why": "cross-platform screen translation and ocr; offline option.",
+      "tags": [
+        "tool",
+        "reference",
+        "privacy",
+        "global"
+      ],
+      "category": "resources",
+      "added": "2026-12-07",
+      "favorite": false
+    },
+    {
+      "id": "ragflow-io-a52855",
+      "url": "https://ragflow.io/",
+      "title": "RAGFlow",
+      "why": "open-source rag engine with an agent platform; enterprise docs.",
+      "tags": [
+        "ai",
+        "open-source",
+        "dev",
+        "ml",
+        "global"
+      ],
+      "category": "resources",
+      "added": "2026-12-07",
+      "favorite": false
+    },
+    {
+      "id": "relingo-net-en-adebb0",
+      "url": "https://relingo.net/en",
+      "title": "Relingo",
+      "why": "highlights unfamiliar words while you browse and watch videos.",
+      "tags": [
+        "education",
+        "edtech",
+        "ai",
+        "tool",
+        "global"
+      ],
+      "category": "education",
+      "added": "2026-12-07",
+      "favorite": false
+    },
+    {
+      "id": "resend-com-0a0803",
+      "url": "https://resend.com/",
+      "title": "Resend",
+      "why": "transactional email api for developers; docs-first product page.",
+      "tags": [
+        "api",
+        "dev",
+        "saas",
+        "tool",
+        "global"
+      ],
+      "category": "resources",
+      "added": "2026-12-07",
+      "favorite": false
+    },
+    {
+      "id": "sauna-ai-8cbec8",
+      "url": "https://www.sauna.ai/",
+      "title": "Sauna",
+      "why": "agents that research, follow up and build apps; chat-first workspace.",
+      "tags": [
+        "ai",
+        "saas",
+        "tool",
+        "global"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-12-07",
+      "favorite": false
+    },
+    {
+      "id": "serpapi-com-42c16f",
+      "url": "https://serpapi.com/",
+      "title": "SerpApi",
+      "why": "search results api with proxies and parsing handled; clear developer docs.",
+      "tags": [
+        "api",
+        "dev",
+        "tool",
+        "reference",
+        "global"
+      ],
+      "category": "resources",
+      "added": "2026-12-07",
+      "favorite": false
+    },
+    {
+      "id": "simplismart-ai-04a4c5",
+      "url": "https://simplismart.ai/",
+      "title": "Simplismart",
+      "why": "llm fine-tuning and inference deployment; multi-cloud pitch.",
+      "tags": [
+        "ai",
+        "cloud",
+        "saas",
+        "ml",
+        "global"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-12-07",
+      "favorite": false
+    },
+    {
+      "id": "skypilot-ai-36cff5",
+      "url": "https://skypilot.ai/",
+      "title": "SkyPilot",
+      "why": "multi-cloud gpu orchestration for ai workloads; sharp product page.",
+      "tags": [
+        "ai",
+        "cloud",
+        "saas",
+        "dev",
+        "global"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-12-07",
+      "favorite": false
+    },
+    {
+      "id": "itiger-com-766ec2",
+      "url": "https://www.itiger.com/",
+      "title": "Tiger Brokers",
+      "why": "global stock and options brokerage; bright trading-app marketing.",
+      "tags": [
+        "fintech",
+        "saas",
+        "global"
+      ],
+      "category": "fintech",
+      "added": "2026-12-07",
+      "favorite": false
+    },
+    {
+      "id": "tractian-com-en-261e5c",
+      "url": "https://tractian.com/en",
+      "title": "Tractian",
+      "why": "sensors and software for predictive maintenance; industrial focus.",
+      "tags": [
+        "ai",
+        "saas",
+        "hardware",
+        "global"
+      ],
+      "category": "saas-dashboards",
+      "added": "2026-12-07",
+      "favorite": false
+    },
+    {
+      "id": "trancy-org-357ae7",
+      "url": "https://www.trancy.org/",
+      "title": "Trancy",
+      "why": "bilingual subtitles and page translation for language learning.",
+      "tags": [
+        "ai",
+        "education",
+        "edtech",
+        "tool",
+        "global"
+      ],
+      "category": "resources",
+      "added": "2026-12-07",
+      "favorite": false
+    },
+    {
+      "id": "wordware-ai-391210",
+      "url": "https://www.wordware.ai/",
+      "title": "Wordware",
+      "why": "natural-language ai workflows for teams; now part of sauna.",
+      "tags": [
+        "ai",
+        "saas",
+        "dev",
+        "global"
+      ],
+      "category": "landing-pages",
+      "added": "2026-12-07",
+      "favorite": false
+    },
+    {
+      "id": "youmind-com-2b518c",
+      "url": "https://youmind.com/",
+      "title": "YouMind",
+      "why": "turns saved sources into notes, slides and pages; study workspace.",
+      "tags": [
+        "ai",
+        "education",
+        "edtech",
+        "tool",
+        "global"
+      ],
+      "category": "education",
+      "added": "2026-12-07",
+      "favorite": false
+    },
+    {
+      "id": "zotero-org-5ea770",
+      "url": "https://www.zotero.org/",
+      "title": "Zotero",
+      "why": "free reference manager for collecting and citing research.",
+      "tags": [
+        "reference",
+        "tool",
+        "open-source",
+        "global"
+      ],
+      "category": "resources",
+      "added": "2026-12-07",
+      "favorite": false
+    },
     {
       "id": "eigenrobotics-ai-b387ce",
       "url": "https://eigenrobotics.ai/",
