@@ -426,14 +426,17 @@
       ]
     },
     {
-      "id": "https://www.paypal.com/tz/home",
-      "url": "https://www.paypal.com/tz/home",
-      "title": "PayPal Tanzania",
-      "content_text": "Global payments brand's Tanzania home; a dense, localized reference for transfers and checkout flows.\n\ncategory: fintech\ntags: fintech, global",
+      "id": "https://orkas.ai/",
+      "url": "https://orkas.ai/",
+      "title": "Orkas",
+      "content_text": "ai workspace homepage with tabbed work examples that show what each workflow produces and link to the complete walkthrough.\n\ncategory: landing pages\ntags: ai, tool, open-source, reference",
       "date_published": "2026-12-06T00:00:00Z",
       "tags": [
-        "fintech",
-        "global"
+        "landing-pages",
+        "ai",
+        "tool",
+        "open-source",
+        "reference"
       ]
     }
   ]

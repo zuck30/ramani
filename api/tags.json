@@ -141,7 +141,7 @@
     },
     {
       "name": "tool",
-      "count": 155,
+      "count": 156,
       "categories": [
         "resources",
         "saas-dashboards",
@@ -153,7 +153,7 @@
     },
     {
       "name": "reference",
-      "count": 131,
+      "count": 132,
       "categories": [
         "education",
         "resources",
@@ -166,7 +166,7 @@
     },
     {
       "name": "ai",
-      "count": 124,
+      "count": 125,
       "categories": [
         "saas-dashboards",
         "resources",
@@ -413,10 +413,11 @@
     },
     {
       "name": "open-source",
-      "count": 10,
+      "count": 11,
       "categories": [
         "resources",
         "saas-dashboards",
+        "landing-pages",
         "portfolios-creative"
       ]
     },
