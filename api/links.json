@@ -9,7 +9,7 @@
   "schema": "https://zuck30.github.io/ramani/data/links.schema.json",
   "license": "MIT",
   "order": "added descending, then title",
-  "count": 648,
+  "count": 649,
   "links": [
     {
       "id": "dotnet-microsoft-com-en-us-f76843",
@@ -1417,6 +1417,21 @@
         "global"
       ],
       "category": "saas-dashboards",
+      "added": "2026-12-06",
+      "favorite": false
+    },
+    {
+      "id": "orkas-ai-221d6f",
+      "url": "https://orkas.ai/",
+      "title": "Orkas",
+      "why": "ai workspace homepage with tabbed work examples that show what each workflow produces and link to the complete walkthrough.",
+      "tags": [
+        "ai",
+        "tool",
+        "open-source",
+        "reference"
+      ],
+      "category": "landing-pages",
       "added": "2026-12-06",
       "favorite": false
     },

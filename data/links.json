@@ -8592,5 +8592,19 @@
     "category": "resources",
     "added": "2026-12-11",
     "favorite": false
+  },
+  {
+    "url": "https://orkas.ai/",
+    "title": "Orkas",
+    "why": "ai workspace homepage with tabbed work examples that show what each workflow produces and link to the complete walkthrough.",
+    "tags": [
+      "ai",
+      "tool",
+      "open-source",
+      "reference"
+    ],
+    "category": "landing-pages",
+    "added": "2026-12-06",
+    "favorite": false
   }
 ]
