@@ -1,23 +1,23 @@
 {
   "version": 1,
   "generated_by": "scripts/build-api.js",
-  "updated": "2026-12-07",
+  "updated": "2026-12-11",
   "count": 11,
   "categories": [
     {
       "slug": "landing-pages",
       "label": "landing pages",
-      "count": 83
+      "count": 99
     },
     {
       "slug": "saas-dashboards",
       "label": "saas dashboards",
-      "count": 110
+      "count": 132
     },
     {
       "slug": "fintech",
       "label": "fintech",
-      "count": 32
+      "count": 35
     },
     {
       "slug": "corporate-defence",
@@ -32,17 +32,17 @@
     {
       "slug": "food-beverage",
       "label": "food beverage",
-      "count": 7
+      "count": 8
     },
     {
       "slug": "education",
       "label": "education",
-      "count": 83
+      "count": 84
     },
     {
       "slug": "portfolios-creative",
       "label": "portfolios creative",
-      "count": 38
+      "count": 41
     },
     {
       "slug": "local-tanzania",
@@ -52,12 +52,12 @@
     {
       "slug": "resources",
       "label": "resources",
-      "count": 121
+      "count": 139
     },
     {
       "slug": "reading",
       "label": "reading",
-      "count": 37
+      "count": 39
     }
   ]
 }

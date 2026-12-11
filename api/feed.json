@@ -8,431 +8,404 @@
   "generated_by": "scripts/build-api.js",
   "items": [
     {
-      "id": "https://www.bolna.ai/",
-      "url": "https://www.bolna.ai/",
-      "title": "Bolna",
-      "content_text": "voice agents for phone calls in indian languages; pay per minute.\n\ncategory: saas dashboards\ntags: ai, saas, communications, global",
-      "date_published": "2026-12-07T00:00:00Z",
+      "id": "https://dotnet.microsoft.com/en-us/",
+      "url": "https://dotnet.microsoft.com/en-us/",
+      "title": ".NET",
+      "content_text": "Microsoft's developer platform and libraries for web, mobile, cloud and games.\n\ncategory: resources\ntags: dev, developer, oss, reference",
+      "date_published": "2026-12-11T00:00:00Z",
+      "tags": [
+        "resources",
+        "dev",
+        "developer",
+        "oss",
+        "reference"
+      ]
+    },
+    {
+      "id": "https://www.activecampaign.com/",
+      "url": "https://www.activecampaign.com/",
+      "title": "ActiveCampaign",
+      "content_text": "Marketing automation platform now built around AI agents for email, SMS and WhatsApp.\n\ncategory: saas dashboards\ntags: saas, marketing, ai, global",
+      "date_published": "2026-12-11T00:00:00Z",
       "tags": [
         "saas-dashboards",
-        "ai",
         "saas",
-        "communications",
+        "marketing",
+        "ai",
         "global"
       ]
     },
     {
-      "id": "https://coco.rs/en",
-      "url": "https://coco.rs/en",
-      "title": "Coco AI",
-      "content_text": "ai search across connected workplace tools; tidy product page.\n\ncategory: saas dashboards\ntags: ai, saas, tool, global",
-      "date_published": "2026-12-07T00:00:00Z",
+      "id": "https://aerotalon.com/",
+      "url": "https://aerotalon.com/",
+      "title": "Aerotalon",
+      "content_text": "Aviation operations software for airline scheduling, charter flights and duty compliance.\n\ncategory: saas dashboards\ntags: saas, tool, travel, global",
+      "date_published": "2026-12-11T00:00:00Z",
+      "tags": [
+        "saas-dashboards",
+        "saas",
+        "tool",
+        "travel",
+        "global"
+      ]
+    },
+    {
+      "id": "https://www.aimincorp.com/",
+      "url": "https://www.aimincorp.com/",
+      "title": "AIM India",
+      "content_text": "India-based wealth advisory firm offering accounting, tax, insurance and internships.\n\ncategory: landing pages\ntags: fintech, global",
+      "date_published": "2026-12-11T00:00:00Z",
+      "tags": [
+        "landing-pages",
+        "fintech",
+        "global"
+      ]
+    },
+    {
+      "id": "https://alan.com/",
+      "url": "https://alan.com/",
+      "title": "Alan",
+      "content_text": "French insurer pairing prevention and health cover in one member experience.\n\ncategory: fintech\ntags: fintech, health, saas, global",
+      "date_published": "2026-12-11T00:00:00Z",
+      "tags": [
+        "fintech",
+        "health",
+        "saas",
+        "global"
+      ]
+    },
+    {
+      "id": "https://alpinejs.dev/",
+      "url": "https://alpinejs.dev/",
+      "title": "Alpine.js",
+      "content_text": "Minimal JavaScript framework for adding behavior directly in your markup.\n\ncategory: resources\ntags: frontend, oss, tool, dev",
+      "date_published": "2026-12-11T00:00:00Z",
+      "tags": [
+        "resources",
+        "frontend",
+        "oss",
+        "tool",
+        "dev"
+      ]
+    },
+    {
+      "id": "https://ampcode.com/",
+      "url": "https://ampcode.com/",
+      "title": "Amp",
+      "content_text": "Coding agent aimed at how companies build, ship and operate software.\n\ncategory: saas dashboards\ntags: ai, dev, saas, global",
+      "date_published": "2026-12-11T00:00:00Z",
       "tags": [
         "saas-dashboards",
         "ai",
+        "dev",
+        "saas",
+        "global"
+      ]
+    },
+    {
+      "id": "https://astro.build/",
+      "url": "https://astro.build/",
+      "title": "Astro",
+      "content_text": "Web framework for fast content sites, web apps and server APIs.\n\ncategory: resources\ntags: frontend, oss, dev, tool",
+      "date_published": "2026-12-11T00:00:00Z",
+      "tags": [
+        "resources",
+        "frontend",
+        "oss",
+        "dev",
+        "tool"
+      ]
+    },
+    {
+      "id": "https://www.audiense.com/",
+      "url": "https://www.audiense.com/",
+      "title": "Audiense",
+      "content_text": "Audience intelligence platform for smarter campaigns, location strategy and AI marketing.\n\ncategory: saas dashboards\ntags: saas, marketing, ai, global",
+      "date_published": "2026-12-11T00:00:00Z",
+      "tags": [
+        "saas-dashboards",
+        "saas",
+        "marketing",
+        "ai",
+        "global"
+      ]
+    },
+    {
+      "id": "https://www.bairesdev.com/",
+      "url": "https://www.bairesdev.com/",
+      "title": "BairesDev",
+      "content_text": "Software development outsourcing firm connecting companies with nearshore engineering teams.\n\ncategory: landing pages\ntags: agency, dev, global",
+      "date_published": "2026-12-11T00:00:00Z",
+      "tags": [
+        "landing-pages",
+        "agency",
+        "dev",
+        "global"
+      ]
+    },
+    {
+      "id": "https://www.betterup.com/",
+      "url": "https://www.betterup.com/",
+      "title": "BetterUp",
+      "content_text": "Leadership development platform blending human and AI coaching with behavioral science.\n\ncategory: saas dashboards\ntags: saas, ai, global",
+      "date_published": "2026-12-11T00:00:00Z",
+      "tags": [
+        "saas-dashboards",
+        "saas",
+        "ai",
+        "global"
+      ]
+    },
+    {
+      "id": "https://www.builder.io/",
+      "url": "https://www.builder.io/",
+      "title": "Builder.io",
+      "content_text": "Visual development platform where engineers, designers and AI agents share one codebase.\n\ncategory: saas dashboards\ntags: dev, frontend, ai, saas",
+      "date_published": "2026-12-11T00:00:00Z",
+      "tags": [
+        "saas-dashboards",
+        "dev",
+        "frontend",
+        "ai",
+        "saas"
+      ]
+    },
+    {
+      "id": "https://bytes.dev/",
+      "url": "https://bytes.dev/",
+      "title": "Bytes",
+      "content_text": "Twice-weekly JavaScript newsletter with a playful take on web dev news.\n\ncategory: reading\ntags: dev, frontend, reading",
+      "date_published": "2026-12-11T00:00:00Z",
+      "tags": [
+        "reading",
+        "dev",
+        "frontend"
+      ]
+    },
+    {
+      "id": "https://close.com/",
+      "url": "https://close.com/",
+      "title": "Close",
+      "content_text": "CRM with a built-in AI teammate that calls leads and keeps records updated.\n\ncategory: saas dashboards\ntags: saas, ai, marketing, global",
+      "date_published": "2026-12-11T00:00:00Z",
+      "tags": [
+        "saas-dashboards",
+        "saas",
+        "ai",
+        "marketing",
+        "global"
+      ]
+    },
+    {
+      "id": "https://conveyhealthsolutions.com/",
+      "url": "https://conveyhealthsolutions.com/",
+      "title": "Convey Health Solutions",
+      "content_text": "Medicare health plan software for enrollment, benefits, agent management and risk adjustment.\n\ncategory: saas dashboards\ntags: saas, health, gov",
+      "date_published": "2026-12-11T00:00:00Z",
+      "tags": [
+        "saas-dashboards",
+        "saas",
+        "health",
+        "gov"
+      ]
+    },
+    {
+      "id": "https://databalk.nu/",
+      "url": "https://databalk.nu/",
+      "title": "DataBalk",
+      "content_text": "Dutch GRIP platform for housing associations, built on Dynamics 365 and Copilot.\n\ncategory: saas dashboards\ntags: saas, tool, global",
+      "date_published": "2026-12-11T00:00:00Z",
+      "tags": [
+        "saas-dashboards",
         "saas",
         "tool",
         "global"
       ]
     },
     {
-      "id": "https://www.coderabbit.ai/",
-      "url": "https://www.coderabbit.ai/",
-      "title": "CodeRabbit",
-      "content_text": "ai code review on pull requests; clear triage and security pitch.\n\ncategory: saas dashboards\ntags: ai, dev, saas, software-engineer, global",
-      "date_published": "2026-12-07T00:00:00Z",
+      "id": "https://www.datarobot.com/",
+      "url": "https://www.datarobot.com/",
+      "title": "DataRobot",
+      "content_text": "Enterprise AI platform for building and running models with impact and risk controls.\n\ncategory: saas dashboards\ntags: ai, ml, saas, cloud, global",
+      "date_published": "2026-12-11T00:00:00Z",
       "tags": [
         "saas-dashboards",
         "ai",
-        "dev",
+        "ml",
         "saas",
+        "cloud",
+        "global"
+      ]
+    },
+    {
+      "id": "https://hamardikan.com/",
+      "url": "https://hamardikan.com/",
+      "title": "Dika",
+      "content_text": "Personal site of a Jakarta software engineer and SRE focused on reliable systems.\n\ncategory: portfolios creative\ntags: portfolio, dev, software-engineer, global",
+      "date_published": "2026-12-11T00:00:00Z",
+      "tags": [
+        "portfolios-creative",
+        "portfolio",
+        "dev",
         "software-engineer",
         "global"
       ]
     },
     {
-      "id": "https://devin.ai/",
-      "url": "https://devin.ai/",
-      "title": "Devin",
-      "content_text": "autonomous coding agent for engineering teams; bold product page.\n\ncategory: saas dashboards\ntags: ai, saas, dev, software-engineer, cloud, global",
-      "date_published": "2026-12-07T00:00:00Z",
+      "id": "https://evanbacon.dev/",
+      "url": "https://evanbacon.dev/",
+      "title": "Evan Bacon",
+      "content_text": "Personal site of an artist and engineer working on mobile software with Expo.\n\ncategory: portfolios creative\ntags: portfolio, dev, frontend, global",
+      "date_published": "2026-12-11T00:00:00Z",
       "tags": [
-        "saas-dashboards",
-        "ai",
-        "saas",
+        "portfolios-creative",
+        "portfolio",
         "dev",
-        "software-engineer",
-        "cloud",
+        "frontend",
         "global"
       ]
     },
     {
-      "id": "https://dify.ai/",
-      "url": "https://dify.ai/",
-      "title": "Dify",
-      "content_text": "build and monitor ai agents across teams; flexible deployment.\n\ncategory: saas dashboards\ntags: ai, saas, dev, open-source, global",
-      "date_published": "2026-12-07T00:00:00Z",
-      "tags": [
-        "saas-dashboards",
-        "ai",
-        "saas",
-        "dev",
-        "open-source",
-        "global"
-      ]
-    },
-    {
-      "id": "https://www.dingtalk.com/",
-      "url": "https://www.dingtalk.com/",
-      "title": "DingTalk",
-      "content_text": "enterprise workspace from alibaba; dense but organized marketing.\n\ncategory: saas dashboards\ntags: saas, communications, ai, global",
-      "date_published": "2026-12-07T00:00:00Z",
-      "tags": [
-        "saas-dashboards",
-        "saas",
-        "communications",
-        "ai",
-        "global"
-      ]
-    },
-    {
-      "id": "https://intellibar.app/",
-      "url": "https://intellibar.app/",
-      "title": "IntelliBar",
-      "content_text": "menu bar ai assistant for mac; focused product page.\n\ncategory: landing pages\ntags: ai, tool, saas, global",
-      "date_published": "2026-12-07T00:00:00Z",
+      "id": "https://justgetflux.com/",
+      "url": "https://justgetflux.com/",
+      "title": "f.lux",
+      "content_text": "Software that warms your display at night to match indoor lighting.\n\ncategory: landing pages\ntags: tool, global",
+      "date_published": "2026-12-11T00:00:00Z",
       "tags": [
         "landing-pages",
-        "ai",
         "tool",
-        "saas",
         "global"
       ]
     },
     {
-      "id": "https://intellij-translation.yiiguxing.top/",
-      "url": "https://intellij-translation.yiiguxing.top/",
-      "title": "IntelliJ Translation Plugin",
-      "content_text": "translation plugin for jetbrains ides; multilingual docs and speech.\n\ncategory: resources\ntags: dev, tool, reference, global",
-      "date_published": "2026-12-07T00:00:00Z",
+      "id": "https://fireship.dev/",
+      "url": "https://fireship.dev/",
+      "title": "Fireship",
+      "content_text": "Developer education site with short, fast-paced JavaScript and web dev videos.\n\ncategory: resources\ntags: dev, frontend, media",
+      "date_published": "2026-12-11T00:00:00Z",
       "tags": [
         "resources",
         "dev",
+        "frontend",
+        "media"
+      ]
+    },
+    {
+      "id": "https://fleetbase.io/",
+      "url": "https://fleetbase.io/",
+      "title": "Fleetbase",
+      "content_text": "Open-source logistics platform for fleets, fulfillment and warehouses with no per-delivery fee.\n\ncategory: saas dashboards\ntags: oss, saas, tool, global",
+      "date_published": "2026-12-11T00:00:00Z",
+      "tags": [
+        "saas-dashboards",
+        "oss",
+        "saas",
         "tool",
-        "reference",
         "global"
       ]
     },
     {
-      "id": "https://langfuse.com/",
-      "url": "https://langfuse.com/",
-      "title": "Langfuse",
-      "content_text": "open-source tracing and evals for ai agents; developer-first docs.\n\ncategory: saas dashboards\ntags: ai, open-source, dev, saas, global",
-      "date_published": "2026-12-07T00:00:00Z",
-      "tags": [
-        "saas-dashboards",
-        "ai",
-        "open-source",
-        "dev",
-        "saas",
-        "global"
-      ]
-    },
-    {
-      "id": "https://www.librechat.ai/",
-      "url": "https://www.librechat.ai/",
-      "title": "LibreChat",
-      "content_text": "open-source chat ui for several ai providers; self-hostable.\n\ncategory: saas dashboards\ntags: ai, open-source, saas, dev, global",
-      "date_published": "2026-12-07T00:00:00Z",
-      "tags": [
-        "saas-dashboards",
-        "ai",
-        "open-source",
-        "saas",
-        "dev",
-        "global"
-      ]
-    },
-    {
-      "id": "https://www.llm4ad.com/",
-      "url": "https://www.llm4ad.com/",
-      "title": "LLM4AD",
-      "content_text": "open-source llm framework for algorithm design; research docs and papers.\n\ncategory: resources\ntags: ai, open-source, dev, ml, reference, global",
-      "date_published": "2026-12-07T00:00:00Z",
+      "id": "https://flutter.dev/",
+      "url": "https://flutter.dev/",
+      "title": "Flutter",
+      "content_text": "Google's toolkit for building mobile, web and desktop apps from one codebase.\n\ncategory: resources\ntags: dev, frontend, oss, reference",
+      "date_published": "2026-12-11T00:00:00Z",
       "tags": [
         "resources",
-        "ai",
-        "open-source",
         "dev",
-        "ml",
-        "reference",
-        "global"
+        "frontend",
+        "oss",
+        "reference"
       ]
     },
     {
-      "id": "https://lobehub.com/",
-      "url": "https://lobehub.com/",
-      "title": "LobeHub",
-      "content_text": "ai agents that pick up chat requests and hand off coding work.\n\ncategory: saas dashboards\ntags: ai, saas, dev, global",
-      "date_published": "2026-12-07T00:00:00Z",
+      "id": "https://www.flux.ai/p",
+      "url": "https://www.flux.ai/p",
+      "title": "Flux",
+      "content_text": "AI hardware engineer that designs electronics, mechanics and firmware from an idea.\n\ncategory: saas dashboards\ntags: ai, hardware, tool, global",
+      "date_published": "2026-12-11T00:00:00Z",
       "tags": [
         "saas-dashboards",
-        "ai",
-        "saas",
-        "dev",
-        "global"
-      ]
-    },
-    {
-      "id": "https://www.paloaltonetworks.com/",
-      "url": "https://www.paloaltonetworks.com/",
-      "title": "Palo Alto Networks",
-      "content_text": "zero trust and network security for enterprises; dense corporate marketing.\n\ncategory: saas dashboards\ntags: security, cloud, saas, privacy, global",
-      "date_published": "2026-12-07T00:00:00Z",
-      "tags": [
-        "saas-dashboards",
-        "security",
-        "cloud",
-        "saas",
-        "privacy",
-        "global"
-      ]
-    },
-    {
-      "id": "https://pot-app.com/",
-      "url": "https://pot-app.com/",
-      "title": "Pot",
-      "content_text": "cross-platform screen translation and ocr; offline option.\n\ncategory: resources\ntags: tool, reference, privacy, global",
-      "date_published": "2026-12-07T00:00:00Z",
-      "tags": [
-        "resources",
-        "tool",
-        "reference",
-        "privacy",
-        "global"
-      ]
-    },
-    {
-      "id": "https://ragflow.io/",
-      "url": "https://ragflow.io/",
-      "title": "RAGFlow",
-      "content_text": "open-source rag engine with an agent platform; enterprise docs.\n\ncategory: resources\ntags: ai, open-source, dev, ml, global",
-      "date_published": "2026-12-07T00:00:00Z",
-      "tags": [
-        "resources",
-        "ai",
-        "open-source",
-        "dev",
-        "ml",
-        "global"
-      ]
-    },
-    {
-      "id": "https://relingo.net/en",
-      "url": "https://relingo.net/en",
-      "title": "Relingo",
-      "content_text": "highlights unfamiliar words while you browse and watch videos.\n\ncategory: education\ntags: education, edtech, ai, tool, global",
-      "date_published": "2026-12-07T00:00:00Z",
-      "tags": [
-        "education",
-        "edtech",
-        "ai",
-        "tool",
-        "global"
-      ]
-    },
-    {
-      "id": "https://resend.com/",
-      "url": "https://resend.com/",
-      "title": "Resend",
-      "content_text": "transactional email api for developers; docs-first product page.\n\ncategory: resources\ntags: api, dev, saas, tool, global",
-      "date_published": "2026-12-07T00:00:00Z",
-      "tags": [
-        "resources",
-        "api",
-        "dev",
-        "saas",
-        "tool",
-        "global"
-      ]
-    },
-    {
-      "id": "https://www.sauna.ai/",
-      "url": "https://www.sauna.ai/",
-      "title": "Sauna",
-      "content_text": "agents that research, follow up and build apps; chat-first workspace.\n\ncategory: saas dashboards\ntags: ai, saas, tool, global",
-      "date_published": "2026-12-07T00:00:00Z",
-      "tags": [
-        "saas-dashboards",
-        "ai",
-        "saas",
-        "tool",
-        "global"
-      ]
-    },
-    {
-      "id": "https://serpapi.com/",
-      "url": "https://serpapi.com/",
-      "title": "SerpApi",
-      "content_text": "search results api with proxies and parsing handled; clear developer docs.\n\ncategory: resources\ntags: api, dev, tool, reference, global",
-      "date_published": "2026-12-07T00:00:00Z",
-      "tags": [
-        "resources",
-        "api",
-        "dev",
-        "tool",
-        "reference",
-        "global"
-      ]
-    },
-    {
-      "id": "https://simplismart.ai/",
-      "url": "https://simplismart.ai/",
-      "title": "Simplismart",
-      "content_text": "llm fine-tuning and inference deployment; multi-cloud pitch.\n\ncategory: saas dashboards\ntags: ai, cloud, saas, ml, global",
-      "date_published": "2026-12-07T00:00:00Z",
-      "tags": [
-        "saas-dashboards",
-        "ai",
-        "cloud",
-        "saas",
-        "ml",
-        "global"
-      ]
-    },
-    {
-      "id": "https://skypilot.ai/",
-      "url": "https://skypilot.ai/",
-      "title": "SkyPilot",
-      "content_text": "multi-cloud gpu orchestration for ai workloads; sharp product page.\n\ncategory: saas dashboards\ntags: ai, cloud, saas, dev, global",
-      "date_published": "2026-12-07T00:00:00Z",
-      "tags": [
-        "saas-dashboards",
-        "ai",
-        "cloud",
-        "saas",
-        "dev",
-        "global"
-      ]
-    },
-    {
-      "id": "https://www.itiger.com/",
-      "url": "https://www.itiger.com/",
-      "title": "Tiger Brokers",
-      "content_text": "global stock and options brokerage; bright trading-app marketing.\n\ncategory: fintech\ntags: fintech, saas, global",
-      "date_published": "2026-12-07T00:00:00Z",
-      "tags": [
-        "fintech",
-        "saas",
-        "global"
-      ]
-    },
-    {
-      "id": "https://tractian.com/en",
-      "url": "https://tractian.com/en",
-      "title": "Tractian",
-      "content_text": "sensors and software for predictive maintenance; industrial focus.\n\ncategory: saas dashboards\ntags: ai, saas, hardware, global",
-      "date_published": "2026-12-07T00:00:00Z",
-      "tags": [
-        "saas-dashboards",
-        "ai",
-        "saas",
-        "hardware",
-        "global"
-      ]
-    },
-    {
-      "id": "https://www.trancy.org/",
-      "url": "https://www.trancy.org/",
-      "title": "Trancy",
-      "content_text": "bilingual subtitles and page translation for language learning.\n\ncategory: resources\ntags: ai, education, edtech, tool, global",
-      "date_published": "2026-12-07T00:00:00Z",
-      "tags": [
-        "resources",
-        "ai",
-        "education",
-        "edtech",
-        "tool",
-        "global"
-      ]
-    },
-    {
-      "id": "https://www.wordware.ai/",
-      "url": "https://www.wordware.ai/",
-      "title": "Wordware",
-      "content_text": "natural-language ai workflows for teams; now part of sauna.\n\ncategory: landing pages\ntags: ai, saas, dev, global",
-      "date_published": "2026-12-07T00:00:00Z",
-      "tags": [
-        "landing-pages",
-        "ai",
-        "saas",
-        "dev",
-        "global"
-      ]
-    },
-    {
-      "id": "https://youmind.com/",
-      "url": "https://youmind.com/",
-      "title": "YouMind",
-      "content_text": "turns saved sources into notes, slides and pages; study workspace.\n\ncategory: education\ntags: ai, education, edtech, tool, global",
-      "date_published": "2026-12-07T00:00:00Z",
-      "tags": [
-        "education",
-        "ai",
-        "edtech",
-        "tool",
-        "global"
-      ]
-    },
-    {
-      "id": "https://www.zotero.org/",
-      "url": "https://www.zotero.org/",
-      "title": "Zotero",
-      "content_text": "free reference manager for collecting and citing research.\n\ncategory: resources\ntags: reference, tool, open-source, global",
-      "date_published": "2026-12-07T00:00:00Z",
-      "tags": [
-        "resources",
-        "reference",
-        "tool",
-        "open-source",
-        "global"
-      ]
-    },
-    {
-      "id": "https://eigenrobotics.ai/",
-      "url": "https://eigenrobotics.ai/",
-      "title": "Eigen Robotics | Real-Home Training Data for Physical AI",
-      "content_text": "Research-quality human data from real homes. Egocentric video, hand pose, and 3D space, synced for training physical AI.\n\ncategory: landing pages\ntags: ai, hardware, global",
-      "date_published": "2026-12-06T00:00:00Z",
-      "tags": [
-        "landing-pages",
         "ai",
         "hardware",
-        "global"
-      ]
-    },
-    {
-      "id": "https://www.granola.ai/",
-      "url": "https://www.granola.ai/",
-      "title": "Granola",
-      "content_text": "AI notepad for back-to-back meetings; on-device audio with no bot, and notes enhanced from your own typing.\n\ncategory: saas dashboards\ntags: ai, saas, tool, global",
-      "date_published": "2026-12-06T00:00:00Z",
-      "tags": [
-        "saas-dashboards",
-        "ai",
-        "saas",
         "tool",
         "global"
       ]
     },
     {
-      "id": "https://www.paypal.com/tz/home",
-      "url": "https://www.paypal.com/tz/home",
-      "title": "PayPal Tanzania",
-      "content_text": "Global payments brand's Tanzania home; a dense, localized reference for transfers and checkout flows.\n\ncategory: fintech\ntags: fintech, global",
-      "date_published": "2026-12-06T00:00:00Z",
+      "id": "https://flux-1.ai/",
+      "url": "https://flux-1.ai/",
+      "title": "Flux 1 AI",
+      "content_text": "Free online image generator built on the FLUX.1 model.\n\ncategory: landing pages\ntags: ai, tool, global",
+      "date_published": "2026-12-11T00:00:00Z",
       "tags": [
-        "fintech",
+        "landing-pages",
+        "ai",
+        "tool",
+        "global"
+      ]
+    },
+    {
+      "id": "https://gemini.google/about/",
+      "url": "https://gemini.google/about/",
+      "title": "Gemini",
+      "content_text": "Google's AI assistant with real-time conversation and task handling.\n\ncategory: landing pages\ntags: ai, ml, global",
+      "date_published": "2026-12-11T00:00:00Z",
+      "tags": [
+        "landing-pages",
+        "ai",
+        "ml",
+        "global"
+      ]
+    },
+    {
+      "id": "https://geo-jobe.com/",
+      "url": "https://geo-jobe.com/",
+      "title": "GEO Jobe",
+      "content_text": "GIS consultancy simplifying Esri cloud migration, geospatial data and application development.\n\ncategory: landing pages\ntags: agency, tool, global",
+      "date_published": "2026-12-11T00:00:00Z",
+      "tags": [
+        "landing-pages",
+        "agency",
+        "tool",
+        "global"
+      ]
+    },
+    {
+      "id": "https://www.happycog.com/",
+      "url": "https://www.happycog.com/",
+      "title": "Happy Cog",
+      "content_text": "Full-service digital agency for web design, branding, development and marketing.\n\ncategory: portfolios creative\ntags: agency, design, global",
+      "date_published": "2026-12-11T00:00:00Z",
+      "tags": [
+        "portfolios-creative",
+        "agency",
+        "design",
+        "global"
+      ]
+    },
+    {
+      "id": "https://www.hmc.edu/",
+      "url": "https://www.hmc.edu/",
+      "title": "Harvey Mudd College",
+      "content_text": "Undergraduate science and engineering college known for a rigorous, collaborative curriculum.\n\ncategory: education\ntags: education, global",
+      "date_published": "2026-12-11T00:00:00Z",
+      "tags": [
+        "education",
+        "global"
+      ]
+    },
+    {
+      "id": "https://imagen-ai.com/",
+      "url": "https://imagen-ai.com/",
+      "title": "Imagen",
+      "content_text": "AI photo culling and editing for photographers, trained on your own style.\n\ncategory: saas dashboards\ntags: ai, tool, design, global",
+      "date_published": "2026-12-11T00:00:00Z",
+      "tags": [
+        "saas-dashboards",
+        "ai",
+        "tool",
+        "design",
         "global"
       ]
     }

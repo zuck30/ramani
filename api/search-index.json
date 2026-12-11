@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generated_by": "scripts/build-api.js",
-  "updated": "2026-12-07",
+  "updated": "2026-12-11",
   "fields": [
     "id",
     "title",
@@ -12,6 +12,889 @@
     "favorite"
   ],
   "links": [
+    [
+      "dotnet-microsoft-com-en-us-f76843",
+      ".NET",
+      "https://dotnet.microsoft.com/en-us/",
+      "Microsoft's developer platform and libraries for web, mobile, cloud and games.",
+      [
+        "dev",
+        "developer",
+        "oss",
+        "reference"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "activecampaign-com-1d0f62",
+      "ActiveCampaign",
+      "https://www.activecampaign.com/",
+      "Marketing automation platform now built around AI agents for email, SMS and WhatsApp.",
+      [
+        "saas",
+        "marketing",
+        "ai",
+        "global"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "aerotalon-com-1e5288",
+      "Aerotalon",
+      "https://aerotalon.com/",
+      "Aviation operations software for airline scheduling, charter flights and duty compliance.",
+      [
+        "saas",
+        "tool",
+        "travel",
+        "global"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "aimincorp-com-5e99dc",
+      "AIM India",
+      "https://www.aimincorp.com/",
+      "India-based wealth advisory firm offering accounting, tax, insurance and internships.",
+      [
+        "fintech",
+        "global"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "alan-com-f0dd5c",
+      "Alan",
+      "https://alan.com/",
+      "French insurer pairing prevention and health cover in one member experience.",
+      [
+        "fintech",
+        "health",
+        "saas",
+        "global"
+      ],
+      "fintech",
+      false
+    ],
+    [
+      "alpinejs-dev-5e207a",
+      "Alpine.js",
+      "https://alpinejs.dev/",
+      "Minimal JavaScript framework for adding behavior directly in your markup.",
+      [
+        "frontend",
+        "oss",
+        "tool",
+        "dev"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "ampcode-com-739ee5",
+      "Amp",
+      "https://ampcode.com/",
+      "Coding agent aimed at how companies build, ship and operate software.",
+      [
+        "ai",
+        "dev",
+        "saas",
+        "global"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "astro-build-0fedbe",
+      "Astro",
+      "https://astro.build/",
+      "Web framework for fast content sites, web apps and server APIs.",
+      [
+        "frontend",
+        "oss",
+        "dev",
+        "tool"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "audiense-com-475ff2",
+      "Audiense",
+      "https://www.audiense.com/",
+      "Audience intelligence platform for smarter campaigns, location strategy and AI marketing.",
+      [
+        "saas",
+        "marketing",
+        "ai",
+        "global"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "bairesdev-com-c87076",
+      "BairesDev",
+      "https://www.bairesdev.com/",
+      "Software development outsourcing firm connecting companies with nearshore engineering teams.",
+      [
+        "agency",
+        "dev",
+        "global"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "betterup-com-b18f34",
+      "BetterUp",
+      "https://www.betterup.com/",
+      "Leadership development platform blending human and AI coaching with behavioral science.",
+      [
+        "saas",
+        "ai",
+        "global"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "builder-io-0d399f",
+      "Builder.io",
+      "https://www.builder.io/",
+      "Visual development platform where engineers, designers and AI agents share one codebase.",
+      [
+        "dev",
+        "frontend",
+        "ai",
+        "saas"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "bytes-dev-4b861f",
+      "Bytes",
+      "https://bytes.dev/",
+      "Twice-weekly JavaScript newsletter with a playful take on web dev news.",
+      [
+        "dev",
+        "frontend",
+        "reading"
+      ],
+      "reading",
+      false
+    ],
+    [
+      "close-com-e95582",
+      "Close",
+      "https://close.com/",
+      "CRM with a built-in AI teammate that calls leads and keeps records updated.",
+      [
+        "saas",
+        "ai",
+        "marketing",
+        "global"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "conveyhealthsolutions-com-886246",
+      "Convey Health Solutions",
+      "https://conveyhealthsolutions.com/",
+      "Medicare health plan software for enrollment, benefits, agent management and risk adjustment.",
+      [
+        "saas",
+        "health",
+        "gov"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "databalk-nu-2fc1f6",
+      "DataBalk",
+      "https://databalk.nu/",
+      "Dutch GRIP platform for housing associations, built on Dynamics 365 and Copilot.",
+      [
+        "saas",
+        "tool",
+        "global"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "datarobot-com-f0553b",
+      "DataRobot",
+      "https://www.datarobot.com/",
+      "Enterprise AI platform for building and running models with impact and risk controls.",
+      [
+        "ai",
+        "ml",
+        "saas",
+        "cloud",
+        "global"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "hamardikan-com-6fde62",
+      "Dika",
+      "https://hamardikan.com/",
+      "Personal site of a Jakarta software engineer and SRE focused on reliable systems.",
+      [
+        "portfolio",
+        "dev",
+        "software-engineer",
+        "global"
+      ],
+      "portfolios-creative",
+      false
+    ],
+    [
+      "evanbacon-dev-908fba",
+      "Evan Bacon",
+      "https://evanbacon.dev/",
+      "Personal site of an artist and engineer working on mobile software with Expo.",
+      [
+        "portfolio",
+        "dev",
+        "frontend",
+        "global"
+      ],
+      "portfolios-creative",
+      false
+    ],
+    [
+      "justgetflux-com-b4cf9a",
+      "f.lux",
+      "https://justgetflux.com/",
+      "Software that warms your display at night to match indoor lighting.",
+      [
+        "tool",
+        "global"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "fireship-dev-f83731",
+      "Fireship",
+      "https://fireship.dev/",
+      "Developer education site with short, fast-paced JavaScript and web dev videos.",
+      [
+        "dev",
+        "frontend",
+        "media"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "fleetbase-io-7520bd",
+      "Fleetbase",
+      "https://fleetbase.io/",
+      "Open-source logistics platform for fleets, fulfillment and warehouses with no per-delivery fee.",
+      [
+        "oss",
+        "saas",
+        "tool",
+        "global"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "flutter-dev-046def",
+      "Flutter",
+      "https://flutter.dev/",
+      "Google's toolkit for building mobile, web and desktop apps from one codebase.",
+      [
+        "dev",
+        "frontend",
+        "oss",
+        "reference"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "flux-ai-p-624f60",
+      "Flux",
+      "https://www.flux.ai/p",
+      "AI hardware engineer that designs electronics, mechanics and firmware from an idea.",
+      [
+        "ai",
+        "hardware",
+        "tool",
+        "global"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "flux-1-ai-f036f0",
+      "Flux 1 AI",
+      "https://flux-1.ai/",
+      "Free online image generator built on the FLUX.1 model.",
+      [
+        "ai",
+        "tool",
+        "global"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "gemini-google-about-ed47ee",
+      "Gemini",
+      "https://gemini.google/about/",
+      "Google's AI assistant with real-time conversation and task handling.",
+      [
+        "ai",
+        "ml",
+        "global"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "geo-jobe-com-6a6a74",
+      "GEO Jobe",
+      "https://geo-jobe.com/",
+      "GIS consultancy simplifying Esri cloud migration, geospatial data and application development.",
+      [
+        "agency",
+        "tool",
+        "global"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "happycog-com-5a500e",
+      "Happy Cog",
+      "https://www.happycog.com/",
+      "Full-service digital agency for web design, branding, development and marketing.",
+      [
+        "agency",
+        "design",
+        "global"
+      ],
+      "portfolios-creative",
+      false
+    ],
+    [
+      "hmc-edu-eca5de",
+      "Harvey Mudd College",
+      "https://www.hmc.edu/",
+      "Undergraduate science and engineering college known for a rigorous, collaborative curriculum.",
+      [
+        "education",
+        "global"
+      ],
+      "education",
+      false
+    ],
+    [
+      "imagen-ai-com-72e57b",
+      "Imagen",
+      "https://imagen-ai.com/",
+      "AI photo culling and editing for photographers, trained on your own style.",
+      [
+        "ai",
+        "tool",
+        "design",
+        "global"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "instant-ai-956e36",
+      "Instant",
+      "https://instant.ai/",
+      "At-cost domains, a website builder and analytics launching with no renewal markup.",
+      [
+        "tool",
+        "global"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "instantly-ai-6fe7b8",
+      "Instantly",
+      "https://instantly.ai/",
+      "Sales engagement platform for automated outreach, lead data and email deliverability.",
+      [
+        "saas",
+        "marketing",
+        "ai",
+        "global"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "interviewpal-com-d4a2b3",
+      "InterviewPal",
+      "https://interviewpal.com/",
+      "AI interview prep with ATS resume scans and practice questions.",
+      [
+        "ai",
+        "tool",
+        "education",
+        "global"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "jigsol-com-8959eb",
+      "Jigsol",
+      "https://jigsol.com/",
+      "Accountancy practice with its own real-time analytics, rota and payroll software for hospitality teams.",
+      [
+        "fintech",
+        "saas",
+        "tool"
+      ],
+      "fintech",
+      false
+    ],
+    [
+      "katharos-syncwhite-com-c5831b",
+      "Katharos",
+      "https://katharos.syncwhite.com/",
+      "Mac cleanup utility that reviews caches and leftovers before removing anything.",
+      [
+        "tool",
+        "global"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "khazanapos-com-6f4f91",
+      "Khazana",
+      "https://www.khazanapos.com/",
+      "Free POS and inventory app for shops with offline billing in 23 languages.",
+      [
+        "tool",
+        "saas",
+        "global"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "kotlinlang-org-1257c2",
+      "Kotlin",
+      "https://kotlinlang.org/",
+      "JetBrains' concise, multiplatform language for backend, mobile, web and desktop.",
+      [
+        "dev",
+        "developer",
+        "oss",
+        "reference"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "llvm-org-bd1261",
+      "LLVM",
+      "https://llvm.org/",
+      "Open compiler infrastructure project behind a modular toolchain used across the industry.",
+      [
+        "oss",
+        "dev",
+        "reference",
+        "global"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "meiro-elianiva-com-44b01d",
+      "Meiro",
+      "https://meiro.elianiva.com/",
+      "Lightweight native desktop player for YouTube Music with synced lyrics and no browser engine.",
+      [
+        "tool",
+        "oss",
+        "media",
+        "global"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "midjourney-com-home-b83a3d",
+      "Midjourney",
+      "https://www.midjourney.com/home",
+      "Image generator that turns text prompts into stylized images from a research lab.",
+      [
+        "ai",
+        "design",
+        "global"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "moniker-com-en-227ee2",
+      "Moniker",
+      "https://www.moniker.com/en/",
+      "Domain registrar built for investors managing large portfolios at wholesale pricing.",
+      [
+        "tool",
+        "global"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "neovim-io-249fc5",
+      "Neovim",
+      "https://neovim.io/",
+      "Hyperextensible Vim-based text editor built for modern plugin ecosystems.",
+      [
+        "tool",
+        "oss",
+        "dev",
+        "global"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "newly-app-47e9a5",
+      "Newly",
+      "https://newly.app/",
+      "AI app builder that turns a description into native React Native apps for iOS and Android.",
+      [
+        "ai",
+        "saas",
+        "dev",
+        "tool",
+        "global"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "npmjs-com-208169",
+      "npm",
+      "https://www.npmjs.com/",
+      "The package registry and CLI at the center of the JavaScript ecosystem.",
+      [
+        "dev",
+        "oss",
+        "tool",
+        "reference"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "openart-ai-f36e60",
+      "OpenArt",
+      "https://openart.ai/",
+      "All-in-one AI studio for images, video and audio using models from Google and OpenAI.",
+      [
+        "ai",
+        "tool",
+        "global"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "speedtest-uen-net-e14f00",
+      "OpenSpeedTest",
+      "https://speedtest.uen.net/",
+      "Self-hosted HTML5 network speed test you can run on your own server.",
+      [
+        "tool",
+        "oss",
+        "global"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "panda-css-com-4bcd21",
+      "Panda CSS",
+      "https://panda-css.com/",
+      "Build-time, type-safe CSS-in-JS framework for modern websites.",
+      [
+        "frontend",
+        "oss",
+        "tool",
+        "dev"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "pizzahut-co-tz-ef1ed9",
+      "Pizza Hut Tanzania",
+      "https://www.pizzahut.co.tz/",
+      "Pizza Hut's Tanzanian site for ordering pizza online and booking delivery.",
+      [
+        "food",
+        "tanzania",
+        "africa"
+      ],
+      "food-beverage",
+      false
+    ],
+    [
+      "proton-me-00c069",
+      "Proton",
+      "https://proton.me/",
+      "Privacy-first suite of email, VPN and cloud services used by over 100 million people.",
+      [
+        "privacy",
+        "security",
+        "saas",
+        "global"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "reactnative-dev-229ef2",
+      "React Native",
+      "https://reactnative.dev/",
+      "Meta's framework for building native Android and iOS apps with React.",
+      [
+        "dev",
+        "frontend",
+        "oss",
+        "reference"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "reelshort-com-6f34ac",
+      "ReelShort",
+      "https://www.reelshort.com/",
+      "Streaming app for short vertical dramas, from werewolf romances to billionaire tales.",
+      [
+        "media",
+        "global"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "relaypayments-com-69a390",
+      "Relay Payments",
+      "https://www.relaypayments.com/",
+      "Digital payment network for logistics, covering fuel, scales and lumper fees.",
+      [
+        "fintech",
+        "saas",
+        "global"
+      ],
+      "fintech",
+      false
+    ],
+    [
+      "about-roblox-com-f32c2a",
+      "Roblox",
+      "https://about.roblox.com/",
+      "Roblox's company page for its platform of user-built 3D worlds and experiences.",
+      [
+        "gaming",
+        "global"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "runna-com-580c03",
+      "Runna",
+      "https://www.runna.com/",
+      "Personalized running coach app with training plans for every distance and level.",
+      [
+        "health",
+        "saas",
+        "global"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "salesforce-com-8decbb",
+      "Salesforce",
+      "https://www.salesforce.com/",
+      "AI CRM that unifies customer data, apps and agents across the business.",
+      [
+        "saas",
+        "ai",
+        "marketing",
+        "global"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "saucelabs-com-e8f020",
+      "Sauce Labs",
+      "https://saucelabs.com/",
+      "Cross-browser and mobile test automation on real devices, now with agentic AI.",
+      [
+        "dev",
+        "tool",
+        "ai",
+        "saas"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "savannafibre-co-tz-7bcaff",
+      "Savanna Fibre",
+      "https://www.savannafibre.co.tz/",
+      "Tanzanian home fibre internet provider with unlimited plans and coverage checks.",
+      [
+        "tanzania",
+        "africa"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "speedtest-net-74f077",
+      "Speedtest by Ookla",
+      "https://www.speedtest.net/",
+      "Ookla's global broadband speed test with apps across desktop and mobile.",
+      [
+        "tool",
+        "global"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "stablediffusionxl-com-27f241",
+      "Stable Diffusion XL",
+      "https://stablediffusionxl.com/",
+      "Home of the SDXL image model, tuned for photorealistic and detailed images.",
+      [
+        "ai",
+        "ml",
+        "global"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "stuxf-dev-ea0800",
+      "Stephen's Blog",
+      "https://stuxf.dev/",
+      "Personal blog on cybersecurity and other curious technical topics.",
+      [
+        "security",
+        "reading",
+        "dev"
+      ],
+      "reading",
+      false
+    ],
+    [
+      "subq-ai-78563b",
+      "Subquadratic",
+      "https://subq.ai/",
+      "Frontier AI research company building a new class of efficient language models.",
+      [
+        "ai",
+        "ml",
+        "global"
+      ],
+      "landing-pages",
+      false
+    ],
+    [
+      "typst-app-9cadd1",
+      "Typst",
+      "https://typst.app/",
+      "Modern document system that compiles markup into PDFs with a focus on speed and automation.",
+      [
+        "tool",
+        "reference",
+        "oss",
+        "global"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "typst-app-universe-b880ec",
+      "Typst Universe",
+      "https://typst.app/universe/",
+      "Curated package registry of templates and plugins for the Typst document system.",
+      [
+        "tool",
+        "reference",
+        "oss",
+        "global"
+      ],
+      "resources",
+      false
+    ],
+    [
+      "verialabs-com-788a9f",
+      "Veria Labs",
+      "https://verialabs.com/",
+      "Autonomous pentesting agent that maps attack surfaces, proves exploits and drafts fixes.",
+      [
+        "security",
+        "ai",
+        "saas",
+        "global"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "wisprflow-ai-348a38",
+      "Wispr Flow",
+      "https://wisprflow.ai/",
+      "Voice dictation and AI notetaker that makes typing by voice quick and clear.",
+      [
+        "ai",
+        "tool",
+        "saas",
+        "global"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "zamzar-com-dec6f7",
+      "Zamzar",
+      "https://www.zamzar.com/",
+      "Free online converter for video, audio, images and ebooks without an account.",
+      [
+        "tool",
+        "global"
+      ],
+      "resources",
+      false
+    ],
     [
       "bolna-ai-ed6c58",
       "Bolna",

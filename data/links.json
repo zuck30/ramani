@@ -7709,5 +7709,888 @@
     "category": "resources",
     "added": "2026-12-07",
     "favorite": false
+  },
+  {
+    "url": "https://about.roblox.com/",
+    "title": "Roblox",
+    "why": "Roblox's company page for its platform of user-built 3D worlds and experiences.",
+    "tags": [
+      "gaming",
+      "global"
+    ],
+    "category": "landing-pages",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://jigsol.com/",
+    "title": "Jigsol",
+    "why": "Accountancy practice with its own real-time analytics, rota and payroll software for hospitality teams.",
+    "tags": [
+      "fintech",
+      "saas",
+      "tool"
+    ],
+    "category": "fintech",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://databalk.nu/",
+    "title": "DataBalk",
+    "why": "Dutch GRIP platform for housing associations, built on Dynamics 365 and Copilot.",
+    "tags": [
+      "saas",
+      "tool",
+      "global"
+    ],
+    "category": "saas-dashboards",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://www.pizzahut.co.tz/",
+    "title": "Pizza Hut Tanzania",
+    "why": "Pizza Hut's Tanzanian site for ordering pizza online and booking delivery.",
+    "tags": [
+      "food",
+      "tanzania",
+      "africa"
+    ],
+    "category": "food-beverage",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://www.runna.com/",
+    "title": "Runna",
+    "why": "Personalized running coach app with training plans for every distance and level.",
+    "tags": [
+      "health",
+      "saas",
+      "global"
+    ],
+    "category": "landing-pages",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://www.reelshort.com/",
+    "title": "ReelShort",
+    "why": "Streaming app for short vertical dramas, from werewolf romances to billionaire tales.",
+    "tags": [
+      "media",
+      "global"
+    ],
+    "category": "landing-pages",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://reactnative.dev/",
+    "title": "React Native",
+    "why": "Meta's framework for building native Android and iOS apps with React.",
+    "tags": [
+      "dev",
+      "frontend",
+      "oss",
+      "reference"
+    ],
+    "category": "resources",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://flutter.dev/",
+    "title": "Flutter",
+    "why": "Google's toolkit for building mobile, web and desktop apps from one codebase.",
+    "tags": [
+      "dev",
+      "frontend",
+      "oss",
+      "reference"
+    ],
+    "category": "resources",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://kotlinlang.org/",
+    "title": "Kotlin",
+    "why": "JetBrains' concise, multiplatform language for backend, mobile, web and desktop.",
+    "tags": [
+      "dev",
+      "developer",
+      "oss",
+      "reference"
+    ],
+    "category": "resources",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://evanbacon.dev/",
+    "title": "Evan Bacon",
+    "why": "Personal site of an artist and engineer working on mobile software with Expo.",
+    "tags": [
+      "portfolio",
+      "dev",
+      "frontend",
+      "global"
+    ],
+    "category": "portfolios-creative",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://www.aimincorp.com/",
+    "title": "AIM India",
+    "why": "India-based wealth advisory firm offering accounting, tax, insurance and internships.",
+    "tags": [
+      "fintech",
+      "global"
+    ],
+    "category": "landing-pages",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://www.activecampaign.com/",
+    "title": "ActiveCampaign",
+    "why": "Marketing automation platform now built around AI agents for email, SMS and WhatsApp.",
+    "tags": [
+      "saas",
+      "marketing",
+      "ai",
+      "global"
+    ],
+    "category": "saas-dashboards",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://www.betterup.com/",
+    "title": "BetterUp",
+    "why": "Leadership development platform blending human and AI coaching with behavioral science.",
+    "tags": [
+      "saas",
+      "ai",
+      "global"
+    ],
+    "category": "saas-dashboards",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://www.bairesdev.com/",
+    "title": "BairesDev",
+    "why": "Software development outsourcing firm connecting companies with nearshore engineering teams.",
+    "tags": [
+      "agency",
+      "dev",
+      "global"
+    ],
+    "category": "landing-pages",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://www.audiense.com/",
+    "title": "Audiense",
+    "why": "Audience intelligence platform for smarter campaigns, location strategy and AI marketing.",
+    "tags": [
+      "saas",
+      "marketing",
+      "ai",
+      "global"
+    ],
+    "category": "saas-dashboards",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://alan.com/",
+    "title": "Alan",
+    "why": "French insurer pairing prevention and health cover in one member experience.",
+    "tags": [
+      "fintech",
+      "health",
+      "saas",
+      "global"
+    ],
+    "category": "fintech",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://close.com/",
+    "title": "Close",
+    "why": "CRM with a built-in AI teammate that calls leads and keeps records updated.",
+    "tags": [
+      "saas",
+      "ai",
+      "marketing",
+      "global"
+    ],
+    "category": "saas-dashboards",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://www.datarobot.com/",
+    "title": "DataRobot",
+    "why": "Enterprise AI platform for building and running models with impact and risk controls.",
+    "tags": [
+      "ai",
+      "ml",
+      "saas",
+      "cloud",
+      "global"
+    ],
+    "category": "saas-dashboards",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://www.happycog.com/",
+    "title": "Happy Cog",
+    "why": "Full-service digital agency for web design, branding, development and marketing.",
+    "tags": [
+      "agency",
+      "design",
+      "global"
+    ],
+    "category": "portfolios-creative",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://conveyhealthsolutions.com/",
+    "title": "Convey Health Solutions",
+    "why": "Medicare health plan software for enrollment, benefits, agent management and risk adjustment.",
+    "tags": [
+      "saas",
+      "health",
+      "gov"
+    ],
+    "category": "saas-dashboards",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://newly.app/",
+    "title": "Newly",
+    "why": "AI app builder that turns a description into native React Native apps for iOS and Android.",
+    "tags": [
+      "ai",
+      "saas",
+      "dev",
+      "tool",
+      "global"
+    ],
+    "category": "saas-dashboards",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://www.relaypayments.com/",
+    "title": "Relay Payments",
+    "why": "Digital payment network for logistics, covering fuel, scales and lumper fees.",
+    "tags": [
+      "fintech",
+      "saas",
+      "global"
+    ],
+    "category": "fintech",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://gemini.google/about/",
+    "title": "Gemini",
+    "why": "Google's AI assistant with real-time conversation and task handling.",
+    "tags": [
+      "ai",
+      "ml",
+      "global"
+    ],
+    "category": "landing-pages",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://www.flux.ai/p",
+    "title": "Flux",
+    "why": "AI hardware engineer that designs electronics, mechanics and firmware from an idea.",
+    "tags": [
+      "ai",
+      "hardware",
+      "tool",
+      "global"
+    ],
+    "category": "saas-dashboards",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://justgetflux.com/",
+    "title": "f.lux",
+    "why": "Software that warms your display at night to match indoor lighting.",
+    "tags": [
+      "tool",
+      "global"
+    ],
+    "category": "landing-pages",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://flux-1.ai/",
+    "title": "Flux 1 AI",
+    "why": "Free online image generator built on the FLUX.1 model.",
+    "tags": [
+      "ai",
+      "tool",
+      "global"
+    ],
+    "category": "landing-pages",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://stablediffusionxl.com/",
+    "title": "Stable Diffusion XL",
+    "why": "Home of the SDXL image model, tuned for photorealistic and detailed images.",
+    "tags": [
+      "ai",
+      "ml",
+      "global"
+    ],
+    "category": "resources",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://www.midjourney.com/home",
+    "title": "Midjourney",
+    "why": "Image generator that turns text prompts into stylized images from a research lab.",
+    "tags": [
+      "ai",
+      "design",
+      "global"
+    ],
+    "category": "landing-pages",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://imagen-ai.com/",
+    "title": "Imagen",
+    "why": "AI photo culling and editing for photographers, trained on your own style.",
+    "tags": [
+      "ai",
+      "tool",
+      "design",
+      "global"
+    ],
+    "category": "saas-dashboards",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://openart.ai/",
+    "title": "OpenArt",
+    "why": "All-in-one AI studio for images, video and audio using models from Google and OpenAI.",
+    "tags": [
+      "ai",
+      "tool",
+      "global"
+    ],
+    "category": "resources",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://subq.ai/",
+    "title": "Subquadratic",
+    "why": "Frontier AI research company building a new class of efficient language models.",
+    "tags": [
+      "ai",
+      "ml",
+      "global"
+    ],
+    "category": "landing-pages",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://www.salesforce.com/",
+    "title": "Salesforce",
+    "why": "AI CRM that unifies customer data, apps and agents across the business.",
+    "tags": [
+      "saas",
+      "ai",
+      "marketing",
+      "global"
+    ],
+    "category": "saas-dashboards",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://fireship.dev/",
+    "title": "Fireship",
+    "why": "Developer education site with short, fast-paced JavaScript and web dev videos.",
+    "tags": [
+      "dev",
+      "frontend",
+      "media"
+    ],
+    "category": "resources",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://bytes.dev/",
+    "title": "Bytes",
+    "why": "Twice-weekly JavaScript newsletter with a playful take on web dev news.",
+    "tags": [
+      "dev",
+      "frontend",
+      "reading"
+    ],
+    "category": "reading",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://proton.me/",
+    "title": "Proton",
+    "why": "Privacy-first suite of email, VPN and cloud services used by over 100 million people.",
+    "tags": [
+      "privacy",
+      "security",
+      "saas",
+      "global"
+    ],
+    "category": "saas-dashboards",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://interviewpal.com/",
+    "title": "InterviewPal",
+    "why": "AI interview prep with ATS resume scans and practice questions.",
+    "tags": [
+      "ai",
+      "tool",
+      "education",
+      "global"
+    ],
+    "category": "saas-dashboards",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://www.builder.io/",
+    "title": "Builder.io",
+    "why": "Visual development platform where engineers, designers and AI agents share one codebase.",
+    "tags": [
+      "dev",
+      "frontend",
+      "ai",
+      "saas"
+    ],
+    "category": "saas-dashboards",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://saucelabs.com/",
+    "title": "Sauce Labs",
+    "why": "Cross-browser and mobile test automation on real devices, now with agentic AI.",
+    "tags": [
+      "dev",
+      "tool",
+      "ai",
+      "saas"
+    ],
+    "category": "saas-dashboards",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://geo-jobe.com/",
+    "title": "GEO Jobe",
+    "why": "GIS consultancy simplifying Esri cloud migration, geospatial data and application development.",
+    "tags": [
+      "agency",
+      "tool",
+      "global"
+    ],
+    "category": "landing-pages",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://typst.app/universe/",
+    "title": "Typst Universe",
+    "why": "Curated package registry of templates and plugins for the Typst document system.",
+    "tags": [
+      "tool",
+      "reference",
+      "oss",
+      "global"
+    ],
+    "category": "resources",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://www.hmc.edu/",
+    "title": "Harvey Mudd College",
+    "why": "Undergraduate science and engineering college known for a rigorous, collaborative curriculum.",
+    "tags": [
+      "education",
+      "global"
+    ],
+    "category": "education",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://verialabs.com/",
+    "title": "Veria Labs",
+    "why": "Autonomous pentesting agent that maps attack surfaces, proves exploits and drafts fixes.",
+    "tags": [
+      "security",
+      "ai",
+      "saas",
+      "global"
+    ],
+    "category": "saas-dashboards",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://typst.app/",
+    "title": "Typst",
+    "why": "Modern document system that compiles markup into PDFs with a focus on speed and automation.",
+    "tags": [
+      "tool",
+      "reference",
+      "oss",
+      "global"
+    ],
+    "category": "resources",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://aerotalon.com/",
+    "title": "Aerotalon",
+    "why": "Aviation operations software for airline scheduling, charter flights and duty compliance.",
+    "tags": [
+      "saas",
+      "tool",
+      "travel",
+      "global"
+    ],
+    "category": "saas-dashboards",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://meiro.elianiva.com/",
+    "title": "Meiro",
+    "why": "Lightweight native desktop player for YouTube Music with synced lyrics and no browser engine.",
+    "tags": [
+      "tool",
+      "oss",
+      "media",
+      "global"
+    ],
+    "category": "resources",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://neovim.io/",
+    "title": "Neovim",
+    "why": "Hyperextensible Vim-based text editor built for modern plugin ecosystems.",
+    "tags": [
+      "tool",
+      "oss",
+      "dev",
+      "global"
+    ],
+    "category": "resources",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://ampcode.com/",
+    "title": "Amp",
+    "why": "Coding agent aimed at how companies build, ship and operate software.",
+    "tags": [
+      "ai",
+      "dev",
+      "saas",
+      "global"
+    ],
+    "category": "saas-dashboards",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://hamardikan.com/",
+    "title": "Dika",
+    "why": "Personal site of a Jakarta software engineer and SRE focused on reliable systems.",
+    "tags": [
+      "portfolio",
+      "dev",
+      "software-engineer",
+      "global"
+    ],
+    "category": "portfolios-creative",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://llvm.org/",
+    "title": "LLVM",
+    "why": "Open compiler infrastructure project behind a modular toolchain used across the industry.",
+    "tags": [
+      "oss",
+      "dev",
+      "reference",
+      "global"
+    ],
+    "category": "resources",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://panda-css.com/",
+    "title": "Panda CSS",
+    "why": "Build-time, type-safe CSS-in-JS framework for modern websites.",
+    "tags": [
+      "frontend",
+      "oss",
+      "tool",
+      "dev"
+    ],
+    "category": "resources",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://stuxf.dev/",
+    "title": "Stephen's Blog",
+    "why": "Personal blog on cybersecurity and other curious technical topics.",
+    "tags": [
+      "security",
+      "reading",
+      "dev"
+    ],
+    "category": "reading",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://astro.build/",
+    "title": "Astro",
+    "why": "Web framework for fast content sites, web apps and server APIs.",
+    "tags": [
+      "frontend",
+      "oss",
+      "dev",
+      "tool"
+    ],
+    "category": "resources",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://www.moniker.com/en/",
+    "title": "Moniker",
+    "why": "Domain registrar built for investors managing large portfolios at wholesale pricing.",
+    "tags": [
+      "tool",
+      "global"
+    ],
+    "category": "landing-pages",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://instant.ai/",
+    "title": "Instant",
+    "why": "At-cost domains, a website builder and analytics launching with no renewal markup.",
+    "tags": [
+      "tool",
+      "global"
+    ],
+    "category": "landing-pages",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://instantly.ai/",
+    "title": "Instantly",
+    "why": "Sales engagement platform for automated outreach, lead data and email deliverability.",
+    "tags": [
+      "saas",
+      "marketing",
+      "ai",
+      "global"
+    ],
+    "category": "saas-dashboards",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://wisprflow.ai/",
+    "title": "Wispr Flow",
+    "why": "Voice dictation and AI notetaker that makes typing by voice quick and clear.",
+    "tags": [
+      "ai",
+      "tool",
+      "saas",
+      "global"
+    ],
+    "category": "saas-dashboards",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://fleetbase.io/",
+    "title": "Fleetbase",
+    "why": "Open-source logistics platform for fleets, fulfillment and warehouses with no per-delivery fee.",
+    "tags": [
+      "oss",
+      "saas",
+      "tool",
+      "global"
+    ],
+    "category": "saas-dashboards",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://www.npmjs.com/",
+    "title": "npm",
+    "why": "The package registry and CLI at the center of the JavaScript ecosystem.",
+    "tags": [
+      "dev",
+      "oss",
+      "tool",
+      "reference"
+    ],
+    "category": "resources",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://www.savannafibre.co.tz/",
+    "title": "Savanna Fibre",
+    "why": "Tanzanian home fibre internet provider with unlimited plans and coverage checks.",
+    "tags": [
+      "tanzania",
+      "africa"
+    ],
+    "category": "landing-pages",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://www.khazanapos.com/",
+    "title": "Khazana",
+    "why": "Free POS and inventory app for shops with offline billing in 23 languages.",
+    "tags": [
+      "tool",
+      "saas",
+      "global"
+    ],
+    "category": "saas-dashboards",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://www.speedtest.net/",
+    "title": "Speedtest by Ookla",
+    "why": "Ookla's global broadband speed test with apps across desktop and mobile.",
+    "tags": [
+      "tool",
+      "global"
+    ],
+    "category": "landing-pages",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://speedtest.uen.net/",
+    "title": "OpenSpeedTest",
+    "why": "Self-hosted HTML5 network speed test you can run on your own server.",
+    "tags": [
+      "tool",
+      "oss",
+      "global"
+    ],
+    "category": "resources",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://www.zamzar.com/",
+    "title": "Zamzar",
+    "why": "Free online converter for video, audio, images and ebooks without an account.",
+    "tags": [
+      "tool",
+      "global"
+    ],
+    "category": "resources",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://dotnet.microsoft.com/en-us/",
+    "title": ".NET",
+    "why": "Microsoft's developer platform and libraries for web, mobile, cloud and games.",
+    "tags": [
+      "dev",
+      "developer",
+      "oss",
+      "reference"
+    ],
+    "category": "resources",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://katharos.syncwhite.com/",
+    "title": "Katharos",
+    "why": "Mac cleanup utility that reviews caches and leftovers before removing anything.",
+    "tags": [
+      "tool",
+      "global"
+    ],
+    "category": "landing-pages",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://alpinejs.dev/",
+    "title": "Alpine.js",
+    "why": "Minimal JavaScript framework for adding behavior directly in your markup.",
+    "tags": [
+      "frontend",
+      "oss",
+      "tool",
+      "dev"
+    ],
+    "category": "resources",
+    "added": "2026-12-11",
+    "favorite": false
   }
 ]
