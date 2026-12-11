@@ -10,7 +10,7 @@
 [![website](https://img.shields.io/website?url=https%3A%2F%2Fzuck30.github.io%2Framani%2F&label=website)](https://zuck30.github.io/ramani/)
 [![jekyll](https://img.shields.io/badge/jekyll-3.9-cc0000?logo=jekyll&logoColor=white)](https://jekyllrb.com/)
 [![ruby](https://img.shields.io/badge/ruby-3.x%20%7C%204.x-cc342d?logo=ruby&logoColor=white)](https://www.ruby-lang.org/)
-[![links](https://img.shields.io/badge/links-649-161616)](data/links.json)
+[![links](https://img.shields.io/badge/links-659-161616)](data/links.json)
 [![email](https://img.shields.io/badge/email-mwalyangashadrack%40gmail.com-3b5cf6)](mailto:mwalyangashadrack@gmail.com)
 [![license](https://img.shields.io/badge/license-mit-black)](LICENSE)
 [![prs welcome](https://img.shields.io/badge/prs-welcome-black)](CONTRIBUTION.md)
@@ -25,7 +25,7 @@ visit the [website](https://zuck30.github.io/ramani/) or browse the [tags](https
   </a>
 </p>
 
-**649 links**, last updated 2026-12-11
+**659 links**, last updated 2026-12-11
 
 > the link tables below are generated from [data/links.json](data/links.json). edit that file, not the tables.
 
@@ -387,6 +387,8 @@ beautifully made with love by [shadrackovsky](https://github.com/zuck30).
 | [adalat ai](https://www.adalat.ai/) | ai for legal systems; mission-led startup page. | `ai` `saas` |
 | [aerotalon](https://aerotalon.com/) | aviation operations software for airline scheduling, charter flights and duty compliance. | `saas` `tool` `travel` `global` |
 | [africa's talking](https://africastalking.com) | african communications platform; sms, voice, ussd and payments apis for developers. | `saas` `dev` `africa` `tool` |
+| [air](https://air.ai/) | enterprise readiness platform that treats readiness as a continuous, real-time condition. | `ai` `saas` `global` |
+| [ajua](https://ajua.com/) | african customer experience and analytics firm focused on nps and voice of the customer. | `africa` `saas` `marketing` |
 | [amazon web services](https://aws.amazon.com/?nc2=h_home) | amazon's cloud platform; the default breadth of infrastructure and ai services. | `cloud` `dev` `tool` `global` |
 | [amp](https://ampcode.com/) | coding agent aimed at how companies build, ship and operate software. | `ai` `dev` `saas` `global` |
 | [arize ai](https://arize.com/) | agent observability and evaluation platform; trace, eval, and improve ai systems. | `ai` `saas` `dev` `tool` |
@@ -418,6 +420,7 @@ beautifully made with love by [shadrackovsky](https://github.com/zuck30).
 | [customer.io](https://customer.io/) | customer engagement platform; messaging automation for saas. | `saas` `tool` `marketing` |
 | [databalk](https://databalk.nu/) | dutch grip platform for housing associations, built on dynamics 365 and copilot. | `saas` `tool` `global` |
 | [datarobot](https://www.datarobot.com/) | enterprise ai platform for building and running models with impact and risk controls. | `ai` `ml` `saas` `cloud` `global` |
+| [deepgram](https://deepgram.com/) | voice ai apis for speech to text, text to speech and voice agents at scale. | `ai` `api` `dev` `saas` `global` |
 | [deepnote](https://deepnote.com/) | data notebooks; collaborative, polished product tour. | `saas` `dev` `tool` |
 | [devin](https://devin.ai/) | autonomous coding agent for engineering teams; bold product page. | `ai` `saas` `dev` `software-engineer` `cloud` `global` |
 | [dify](https://dify.ai/) | build and monitor ai agents across teams; flexible deployment. | `ai` `saas` `dev` `open-source` `global` |
@@ -431,6 +434,7 @@ beautifully made with love by [shadrackovsky](https://github.com/zuck30).
 | [fly.io](https://fly.io/) | infra marketing with actual taste; docs-like vibe. | `dev` `cloud` `saas` `dark` |
 | [giga](https://giga.ai/) | ai platform; modern agent and automation tooling. | `ai` `saas` `tool` |
 | [glide](https://www.glideapps.com/) | no-code app builder; turn spreadsheets into apps. | `saas` `tool` `dev` |
+| [gohighlevel](https://www.gohighlevel.com/) | all-in-one sales and marketing platform agencies can white-label and resell. | `saas` `marketing` `agency` `global` |
 | [granola](https://www.granola.ai/) | ai notepad for back-to-back meetings; on-device audio with no bot, and notes enhanced from your own typing. | `ai` `saas` `tool` `global` |
 | [greenhouse](https://www.greenhouse.com/) | hiring platform; structured interviews and pipeline tracking. | `saas` `tool` `global` |
 | [griffin](https://www.griffin.com/) | banking-as-a-service platform; embedded finance apis. | `saas` `dev` `cloud` |
@@ -452,6 +456,7 @@ beautifully made with love by [shadrackovsky](https://github.com/zuck30).
 | [lattice](https://lattice.com/) | hr platform; structured, people-first marketing. | `saas` `tool` `global` |
 | [lever](https://www.lever.co/) | recruiting software; ats and crm in a calm, readable interface. | `saas` `tool` `global` |
 | [librechat](https://www.librechat.ai/) | open-source chat ui for several ai providers; self-hostable. | `ai` `open-source` `saas` `dev` `global` |
+| [lindy](https://www.lindy.ai/) | ai employee that connects to your tools and does real work across the whole team. | `ai` `saas` `tool` `global` |
 | [linger](https://heylinger.com/) | open-source personal agent workspace; bring your tools, keep your context and run ai on your own computer. | `ai` `saas` `dev` `global` `open-source` |
 | [lobehub](https://lobehub.com/) | ai agents that pick up chat requests and hand off coding work. | `ai` `saas` `dev` `global` |
 | [localcan](https://www.localcan.com/) | local tunneling tool; expose localhost to the internet. | `dev` `tool` |
@@ -471,14 +476,17 @@ beautifully made with love by [shadrackovsky](https://github.com/zuck30).
 | [papermark](https://www.papermark.com/) | secure virtual data room and document sharing for m&a and fundraising. | `saas` `tool` `security` |
 | [pawa ai](https://pawa-ai.com/) | ai for african languages and voices; chat, agents, and builder platform. | `ai` `saas` `dev` `africa` |
 | [planetscale](https://planetscale.com/) | serverless mysql; crisp developer infra brand. | `saas` `dev` `cloud` |
+| [podium](https://www.podium.com/) | ai employees for local businesses that answer conversations and book more appointments. | `ai` `saas` `marketing` `global` |
 | [poolside](https://poolside.ai) | ai code models; sleek dark landing. | `ai` `dark` `saas` |
 | [power bi consulting services](https://powerbiconsultingservices.com/) | bi consultancy; niche services, dashboards focus. | `saas` `agency` `tool` |
 | [primefold](https://primefold.ai/) | ai tool; compact modern launch page. | `ai` `saas` |
 | [proton](https://proton.me/) | privacy-first suite of email, vpn and cloud services used by over 100 million people. | `privacy` `security` `saas` `global` |
 | [protopie](https://www.protopie.io/) | prototyping tool; motion-first product story. | `tool` `motion` `saas` |
 | [qwen](https://qwen.ai/home) | alibaba's open models; research-brand landing. | `ai` `saas` `global` |
+| [regal](https://www.regal.ai/) | agent platform for customer experience, built to handle long-running business work. | `ai` `saas` `global` |
 | [relume](https://www.relume.ai/) | ai website builder; assembles marketing sites from human-built components. | `ai` `saas` `tool` |
 | [render](https://render.com/) | cloud platform for deploying and scaling apps; developer-first infrastructure. | `cloud` `dev` `saas` |
+| [retell ai](https://www.retellai.com/) | voice agent platform for inbound and outbound calls that books appointments and updates crms. | `ai` `dev` `saas` `tool` `global` |
 | [rezi](https://www.rezi.ai/) | ai resume builder; sharp conversion-focused pages. | `ai` `tool` `saas` |
 | [robin ai](https://robinai.com/) | legal ai copilot; confident enterprise pitch. | `ai` `saas` |
 | [roommaster](https://www.roommaster.com/) | all-in-one hotel management software; pms, booking, and revenue tools. | `saas` `tool` |
@@ -503,6 +511,7 @@ beautifully made with love by [shadrackovsky](https://github.com/zuck30).
 | [twin](https://twin.so/) | ai agent platform; build and run autonomous agents. | `ai` `saas` `tool` |
 | [typeform](https://www.typeform.com/) | form builder with ai automation; conversational one-question flow. | `saas` `tool` |
 | [valoris](https://www.valoris.ro/) | romanian bpo; clean corporate services presence. | `agency` `global` |
+| [vapi](https://vapi.ai/) | developer platform to build, test and deploy voice ai agents in minutes. | `ai` `dev` `api` `saas` |
 | [veria labs](https://verialabs.com/) | autonomous pentesting agent that maps attack surfaces, proves exploits and drafts fixes. | `security` `ai` `saas` `global` |
 | [vesence](https://www.vesence.com/) | agent-native cloud computer; agents work across email, files and terminal while you review. | `ai` `saas` `cloud` `tool` |
 | [vestra](https://vestra.ai/) | ai teammates for your own ai office; proactive agent-led workflows. | `ai` `saas` `tool` |
@@ -511,6 +520,7 @@ beautifully made with love by [shadrackovsky](https://github.com/zuck30).
 | [wispr flow](https://wisprflow.ai/) | voice dictation and ai notetaker that makes typing by voice quick and clear. | `ai` `tool` `saas` `global` |
 | [world labs](https://www.worldlabs.ai/) | spatial ai lab; research-forward landing. | `ai` `saas` `global` |
 | [z code](https://zcode.z.ai/en) | z.ai coding product; glm-powered ide play. | `ai` `dev` `saas` |
+| [zamp](https://www.zamp.ai/) | ai employee that learns your business and handles ongoing work within your guardrails. | `ai` `saas` `tool` `global` |
 | [zoho](https://www.zoho.com/) | app suite empire; sprawling but consistent branding. | `saas` `tool` `global` |
 | [zoominfo](https://zoominfo.com/) | b2b data platform; assertive enterprise sales site. | `saas` `tool` `global` |
 

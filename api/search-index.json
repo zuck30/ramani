@@ -67,6 +67,32 @@
       false
     ],
     [
+      "air-ai-acb1d3",
+      "Air",
+      "https://air.ai/",
+      "Enterprise readiness platform that treats readiness as a continuous, real-time condition.",
+      [
+        "ai",
+        "saas",
+        "global"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "ajua-com-958963",
+      "Ajua",
+      "https://ajua.com/",
+      "African customer experience and analytics firm focused on NPS and voice of the customer.",
+      [
+        "africa",
+        "saas",
+        "marketing"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
       "alan-com-f0dd5c",
       "Alan",
       "https://alan.com/",
@@ -245,6 +271,21 @@
       false
     ],
     [
+      "deepgram-com-22a335",
+      "Deepgram",
+      "https://deepgram.com/",
+      "Voice AI APIs for speech to text, text to speech and voice agents at scale.",
+      [
+        "ai",
+        "api",
+        "dev",
+        "saas",
+        "global"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
       "hamardikan-com-6fde62",
       "Dika",
       "https://hamardikan.com/",
@@ -379,6 +420,20 @@
       false
     ],
     [
+      "gohighlevel-com-5c91bc",
+      "GoHighLevel",
+      "https://www.gohighlevel.com/",
+      "All-in-one sales and marketing platform agencies can white-label and resell.",
+      [
+        "saas",
+        "marketing",
+        "agency",
+        "global"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
       "happycog-com-5a500e",
       "Happy Cog",
       "https://www.happycog.com/",
@@ -507,6 +562,20 @@
         "reference"
       ],
       "resources",
+      false
+    ],
+    [
+      "lindy-ai-84d649",
+      "Lindy",
+      "https://www.lindy.ai/",
+      "AI employee that connects to your tools and does real work across the whole team.",
+      [
+        "ai",
+        "saas",
+        "tool",
+        "global"
+      ],
+      "saas-dashboards",
       false
     ],
     [
@@ -659,6 +728,20 @@
       false
     ],
     [
+      "podium-com-3dc124",
+      "Podium",
+      "https://www.podium.com/",
+      "AI employees for local businesses that answer conversations and book more appointments.",
+      [
+        "ai",
+        "saas",
+        "marketing",
+        "global"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
       "proton-me-00c069",
       "Proton",
       "https://proton.me/",
@@ -699,6 +782,19 @@
       false
     ],
     [
+      "regal-ai-a3a387",
+      "Regal",
+      "https://www.regal.ai/",
+      "Agent platform for customer experience, built to handle long-running business work.",
+      [
+        "ai",
+        "saas",
+        "global"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
       "relaypayments-com-69a390",
       "Relay Payments",
       "https://www.relaypayments.com/",
@@ -709,6 +805,21 @@
         "global"
       ],
       "fintech",
+      false
+    ],
+    [
+      "retellai-com-27e08f",
+      "Retell AI",
+      "https://www.retellai.com/",
+      "Voice agent platform for inbound and outbound calls that books appointments and updates CRMs.",
+      [
+        "ai",
+        "dev",
+        "saas",
+        "tool",
+        "global"
+      ],
+      "saas-dashboards",
       false
     ],
     [
@@ -856,6 +967,20 @@
       false
     ],
     [
+      "vapi-ai-e54143",
+      "Vapi",
+      "https://vapi.ai/",
+      "Developer platform to build, test and deploy voice AI agents in minutes.",
+      [
+        "ai",
+        "dev",
+        "api",
+        "saas"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
       "verialabs-com-788a9f",
       "Veria Labs",
       "https://verialabs.com/",
@@ -878,6 +1003,20 @@
         "ai",
         "tool",
         "saas",
+        "global"
+      ],
+      "saas-dashboards",
+      false
+    ],
+    [
+      "zamp-ai-bbc6c9",
+      "Zamp",
+      "https://www.zamp.ai/",
+      "AI employee that learns your business and handles ongoing work within your guardrails.",
+      [
+        "ai",
+        "saas",
+        "tool",
         "global"
       ],
       "saas-dashboards",
