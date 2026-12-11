@@ -10,19 +10,19 @@ description: Explore Ramani, a map of 650+ websites for web design inspiration, 
 {% assign link_count = site.data.links | size %}
 {% assign tag_count = site.data.links | map: "tags" | join: "," | split: "," | uniq | size %}
 
-<section class="hero">
-  <h1>A map of the good, unsloppy, tasteful web</h1>
-  <p class="hero-tagline">Design inspiration, tools and standout sites worth keeping. Hand-indexed, tagged, and free of ranking noise.</p>
-  <p class="hero-stats">
-    <b>{{ link_count }}</b> links
-    <span class="sep">/</span>
-    <b>{{ tag_count }}</b> tags
-    <span class="sep">/</span>
-    updated {{ site.time | date: "%Y-%m-%d" }}
-  </p>
-</section>
-
-<div class="dither" aria-hidden="true"></div>
+<div class="hero-band">
+  <section class="hero">
+    <h1>A map of the good, unsloppy, tasteful web</h1>
+    <p class="hero-tagline">Design inspiration, tools and standout sites worth keeping. Hand-indexed, tagged, and free of ranking noise.</p>
+    <p class="hero-stats">
+      <b>{{ link_count }}</b> links
+      <span class="sep">/</span>
+      <b>{{ tag_count }}</b> tags
+      <span class="sep">/</span>
+      updated {{ site.time | date: "%Y-%m-%d" }}
+    </p>
+  </section>
+</div>
 
 <section class="toolbar" aria-label="Search and filter">
   <div class="toolbar-row">
@@ -243,19 +243,19 @@ description: Explore Ramani, a map of 650+ websites for web design inspiration, 
     chip.setAttribute('aria-pressed', 'true');
   });
 
-  // Dither band: a glow that follows the pointer across the scale texture.
-  var dither = document.querySelector('.dither');
-  if (dither && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  // Hero band: a ring glow that follows the pointer.
+  var band = document.querySelector('.hero-band');
+  if (band && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
     window.addEventListener('pointermove', function (event) {
-      var rect = dither.getBoundingClientRect();
-      var near = event.clientY >= rect.top - 72 && event.clientY <= rect.bottom + 72;
-      dither.classList.toggle('is-lit', near);
+      var rect = band.getBoundingClientRect();
+      var near = event.clientY >= rect.top - 40 && event.clientY <= rect.bottom + 40;
+      band.classList.toggle('is-lit', near);
       if (near) {
-        dither.style.setProperty('--mx', ((event.clientX - rect.left) / rect.width * 100) + '%');
-        dither.style.setProperty('--my', ((event.clientY - rect.top) / rect.height * 100) + '%');
+        band.style.setProperty('--mx', ((event.clientX - rect.left) / rect.width * 100) + '%');
+        band.style.setProperty('--my', ((event.clientY - rect.top) / rect.height * 100) + '%');
       }
     }, { passive: true });
-    function clearGlow() { dither.classList.remove('is-lit'); }
+    function clearGlow() { band.classList.remove('is-lit'); }
     document.addEventListener('pointerleave', clearGlow);
     window.addEventListener('blur', clearGlow);
   }

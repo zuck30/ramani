@@ -17,7 +17,7 @@ this document explains the design language and engineering conventions used in r
 - content is capped at 1600px wide.
 - at 64rem the sidebar becomes a 3.5rem topbar with a numbered menu sheet.
 - the card grid collapses to one column at 40rem.
-- page order: hero, dither divider, toolbar, section head, grid, footer.
+- page order: hero band, toolbar, section head, grid, footer.
 
 # colour
 
