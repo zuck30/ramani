@@ -98,7 +98,7 @@
   "tags": [
     {
       "name": "global",
-      "count": 233,
+      "count": 241,
       "categories": [
         "landing-pages",
         "saas-dashboards",
@@ -114,7 +114,7 @@
     },
     {
       "name": "saas",
-      "count": 186,
+      "count": 196,
       "categories": [
         "saas-dashboards",
         "fintech",
@@ -127,7 +127,7 @@
     },
     {
       "name": "tool",
-      "count": 185,
+      "count": 188,
       "categories": [
         "resources",
         "saas-dashboards",
@@ -140,7 +140,7 @@
     },
     {
       "name": "dev",
-      "count": 180,
+      "count": 183,
       "categories": [
         "resources",
         "saas-dashboards",
@@ -154,7 +154,7 @@
     },
     {
       "name": "ai",
-      "count": 147,
+      "count": 155,
       "categories": [
         "saas-dashboards",
         "resources",
@@ -194,16 +194,16 @@
     },
     {
       "name": "africa",
-      "count": 73,
+      "count": 74,
       "categories": [
         "local-tanzania",
         "fintech",
         "landing-pages",
         "education",
+        "saas-dashboards",
         "agriculture-farms",
         "food-beverage",
         "portfolios-creative",
-        "saas-dashboards",
         "resources"
       ]
     },
@@ -282,7 +282,7 @@
     },
     {
       "name": "agency",
-      "count": 34,
+      "count": 35,
       "categories": [
         "portfolios-creative",
         "landing-pages",
@@ -336,21 +336,22 @@
       ]
     },
     {
+      "name": "api",
+      "count": 21,
+      "categories": [
+        "resources",
+        "fintech",
+        "saas-dashboards",
+        "local-tanzania"
+      ]
+    },
+    {
       "name": "cloud",
       "count": 21,
       "categories": [
         "saas-dashboards",
         "resources",
         "landing-pages",
-        "local-tanzania"
-      ]
-    },
-    {
-      "name": "api",
-      "count": 19,
-      "categories": [
-        "resources",
-        "fintech",
         "local-tanzania"
       ]
     },
@@ -398,6 +399,15 @@
       ]
     },
     {
+      "name": "marketing",
+      "count": 14,
+      "categories": [
+        "saas-dashboards",
+        "landing-pages",
+        "portfolios-creative"
+      ]
+    },
+    {
       "name": "media",
       "count": 14,
       "categories": [
@@ -424,15 +434,6 @@
         "portfolios-creative",
         "reading",
         "saas-dashboards"
-      ]
-    },
-    {
-      "name": "marketing",
-      "count": 11,
-      "categories": [
-        "saas-dashboards",
-        "landing-pages",
-        "portfolios-creative"
       ]
     },
     {

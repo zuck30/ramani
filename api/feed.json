@@ -62,6 +62,32 @@
       ]
     },
     {
+      "id": "https://air.ai/",
+      "url": "https://air.ai/",
+      "title": "Air",
+      "content_text": "Enterprise readiness platform that treats readiness as a continuous, real-time condition.\n\ncategory: saas dashboards\ntags: ai, saas, global",
+      "date_published": "2026-12-11T00:00:00Z",
+      "tags": [
+        "saas-dashboards",
+        "ai",
+        "saas",
+        "global"
+      ]
+    },
+    {
+      "id": "https://ajua.com/",
+      "url": "https://ajua.com/",
+      "title": "Ajua",
+      "content_text": "African customer experience and analytics firm focused on NPS and voice of the customer.\n\ncategory: saas dashboards\ntags: africa, saas, marketing",
+      "date_published": "2026-12-11T00:00:00Z",
+      "tags": [
+        "saas-dashboards",
+        "africa",
+        "saas",
+        "marketing"
+      ]
+    },
+    {
       "id": "https://alan.com/",
       "url": "https://alan.com/",
       "title": "Alan",
@@ -238,6 +264,21 @@
       ]
     },
     {
+      "id": "https://deepgram.com/",
+      "url": "https://deepgram.com/",
+      "title": "Deepgram",
+      "content_text": "Voice AI APIs for speech to text, text to speech and voice agents at scale.\n\ncategory: saas dashboards\ntags: ai, api, dev, saas, global",
+      "date_published": "2026-12-11T00:00:00Z",
+      "tags": [
+        "saas-dashboards",
+        "ai",
+        "api",
+        "dev",
+        "saas",
+        "global"
+      ]
+    },
+    {
       "id": "https://hamardikan.com/",
       "url": "https://hamardikan.com/",
       "title": "Dika",
@@ -368,44 +409,6 @@
         "landing-pages",
         "agency",
         "tool",
-        "global"
-      ]
-    },
-    {
-      "id": "https://www.happycog.com/",
-      "url": "https://www.happycog.com/",
-      "title": "Happy Cog",
-      "content_text": "Full-service digital agency for web design, branding, development and marketing.\n\ncategory: portfolios creative\ntags: agency, design, global",
-      "date_published": "2026-12-11T00:00:00Z",
-      "tags": [
-        "portfolios-creative",
-        "agency",
-        "design",
-        "global"
-      ]
-    },
-    {
-      "id": "https://www.hmc.edu/",
-      "url": "https://www.hmc.edu/",
-      "title": "Harvey Mudd College",
-      "content_text": "Undergraduate science and engineering college known for a rigorous, collaborative curriculum.\n\ncategory: education\ntags: education, global",
-      "date_published": "2026-12-11T00:00:00Z",
-      "tags": [
-        "education",
-        "global"
-      ]
-    },
-    {
-      "id": "https://imagen-ai.com/",
-      "url": "https://imagen-ai.com/",
-      "title": "Imagen",
-      "content_text": "AI photo culling and editing for photographers, trained on your own style.\n\ncategory: saas dashboards\ntags: ai, tool, design, global",
-      "date_published": "2026-12-11T00:00:00Z",
-      "tags": [
-        "saas-dashboards",
-        "ai",
-        "tool",
-        "design",
         "global"
       ]
     }

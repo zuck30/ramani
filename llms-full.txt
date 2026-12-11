@@ -1,8 +1,8 @@
 # ramani full index
 
-> ramani is a hand-curated map of 649 good, unsloppy, tasteful websites. every entry has a one-line note on why it is worth keeping, one category, and tags from a controlled vocabulary.
+> ramani is a hand-curated map of 659 good, unsloppy, tasteful websites. every entry has a one-line note on why it is worth keeping, one category, and tags from a controlled vocabulary.
 
-649 links, updated 2026-12-11. source: https://zuck30.github.io/ramani/api/links.json. licence: mit.
+659 links, updated 2026-12-11. source: https://zuck30.github.io/ramani/api/links.json. licence: mit.
 
 # landing pages
 
@@ -115,6 +115,8 @@
 - [Adalat AI](<https://www.adalat.ai/>): AI for legal systems; mission-led startup page. (tags: ai, saas; added: 2026-11-12)
 - [Aerotalon](<https://aerotalon.com/>): Aviation operations software for airline scheduling, charter flights and duty compliance. (tags: saas, tool, travel, global; added: 2026-12-11)
 - [Africa's Talking](<https://africastalking.com>): African communications platform; sms, voice, ussd and payments apis for developers. (tags: saas, dev, africa, tool; added: 2026-11-25)
+- [Air](<https://air.ai/>): Enterprise readiness platform that treats readiness as a continuous, real-time condition. (tags: ai, saas, global; added: 2026-12-11)
+- [Ajua](<https://ajua.com/>): African customer experience and analytics firm focused on NPS and voice of the customer. (tags: africa, saas, marketing; added: 2026-12-11)
 - [Amazon Web Services](<https://aws.amazon.com/?nc2=h_home>): Amazon's cloud platform; the default breadth of infrastructure and AI services. (tags: cloud, dev, tool, global; added: 2026-11-26)
 - [Amp](<https://ampcode.com/>): Coding agent aimed at how companies build, ship and operate software. (tags: ai, dev, saas, global; added: 2026-12-11)
 - [Arize AI](<https://arize.com/>): Agent observability and evaluation platform; trace, eval, and improve AI systems. (tags: ai, saas, dev, tool; added: 2026-11-17)
@@ -146,6 +148,7 @@
 - [Customer.io](<https://customer.io/>): Customer engagement platform; messaging automation for SaaS. (tags: saas, tool, marketing; added: 2026-11-23)
 - [DataBalk](<https://databalk.nu/>): Dutch GRIP platform for housing associations, built on Dynamics 365 and Copilot. (tags: saas, tool, global; added: 2026-12-11)
 - [DataRobot](<https://www.datarobot.com/>): Enterprise AI platform for building and running models with impact and risk controls. (tags: ai, ml, saas, cloud, global; added: 2026-12-11)
+- [Deepgram](<https://deepgram.com/>): Voice AI APIs for speech to text, text to speech and voice agents at scale. (tags: ai, api, dev, saas, global; added: 2026-12-11)
 - [Deepnote](<https://deepnote.com/>): Data notebooks; collaborative, polished product tour. (tags: saas, dev, tool; added: 2026-11-12)
 - [Devin](<https://devin.ai/>): autonomous coding agent for engineering teams; bold product page. (tags: ai, saas, dev, software-engineer, cloud, global; added: 2026-12-07)
 - [Dify](<https://dify.ai/>): build and monitor ai agents across teams; flexible deployment. (tags: ai, saas, dev, open-source, global; added: 2026-12-07)
@@ -159,6 +162,7 @@
 - [Fly.io](<https://fly.io/>): Infra marketing with actual taste; docs-like vibe. (tags: dev, cloud, saas, dark; added: 2026-11-12)
 - [Giga](<https://giga.ai/>): AI platform; modern agent and automation tooling. (tags: ai, saas, tool; added: 2026-11-23)
 - [Glide](<https://www.glideapps.com/>): No-code app builder; turn spreadsheets into apps. (tags: saas, tool, dev; added: 2026-11-23)
+- [GoHighLevel](<https://www.gohighlevel.com/>): All-in-one sales and marketing platform agencies can white-label and resell. (tags: saas, marketing, agency, global; added: 2026-12-11)
 - [Granola](<https://www.granola.ai/>): AI notepad for back-to-back meetings; on-device audio with no bot, and notes enhanced from your own typing. (tags: ai, saas, tool, global; added: 2026-12-06)
 - [Greenhouse](<https://www.greenhouse.com/>): hiring platform; structured interviews and pipeline tracking. (tags: saas, tool, global; added: 2026-11-22)
 - [Griffin](<https://www.griffin.com/>): Banking-as-a-service platform; embedded finance APIs. (tags: saas, dev, cloud; added: 2026-11-23)
@@ -180,6 +184,7 @@
 - [Lattice](<https://lattice.com/>): hr platform; structured, people-first marketing. (tags: saas, tool, global; added: 2026-11-23)
 - [Lever](<https://www.lever.co/>): recruiting software; ats and crm in a calm, readable interface. (tags: saas, tool, global; added: 2026-11-22)
 - [LibreChat](<https://www.librechat.ai/>): open-source chat ui for several ai providers; self-hostable. (tags: ai, open-source, saas, dev, global; added: 2026-12-07)
+- [Lindy](<https://www.lindy.ai/>): AI employee that connects to your tools and does real work across the whole team. (tags: ai, saas, tool, global; added: 2026-12-11)
 - [Linger](<https://heylinger.com/>): Open-source personal agent workspace; bring your tools, keep your context and run AI on your own computer. (tags: ai, saas, dev, global, open-source; added: 2026-12-05)
 - [LobeHub](<https://lobehub.com/>): ai agents that pick up chat requests and hand off coding work. (tags: ai, saas, dev, global; added: 2026-12-07)
 - [LocalCan](<https://www.localcan.com/>): Local tunneling tool; expose localhost to the internet. (tags: dev, tool; added: 2026-11-23)
@@ -199,14 +204,17 @@
 - [Papermark](<https://www.papermark.com/>): Secure virtual data room and document sharing for M&A and fundraising. (tags: saas, tool, security; added: 2026-11-23)
 - [Pawa AI](<https://pawa-ai.com/>): AI for African languages and voices; chat, agents, and builder platform. (tags: ai, saas, dev, africa; added: 2026-11-17)
 - [PlanetScale](<https://planetscale.com/>): Serverless MySQL; crisp developer infra brand. (tags: saas, dev, cloud; added: 2026-11-12)
+- [Podium](<https://www.podium.com/>): AI employees for local businesses that answer conversations and book more appointments. (tags: ai, saas, marketing, global; added: 2026-12-11)
 - [Poolside](<https://poolside.ai>): AI code models; sleek dark landing. (tags: ai, dark, saas; added: 2026-11-12)
 - [Power BI Consulting Services](<https://powerbiconsultingservices.com/>): BI consultancy; niche services, dashboards focus. (tags: saas, agency, tool; added: 2026-11-12)
 - [Primefold](<https://primefold.ai/>): AI tool; compact modern launch page. (tags: ai, saas; added: 2026-11-12)
 - [Proton](<https://proton.me/>): Privacy-first suite of email, VPN and cloud services used by over 100 million people. (tags: privacy, security, saas, global; added: 2026-12-11)
 - [ProtoPie](<https://www.protopie.io/>): Prototyping tool; motion-first product story. (tags: tool, motion, saas; added: 2026-11-12)
 - [Qwen](<https://qwen.ai/home>): Alibaba's open models; research-brand landing. (tags: ai, saas, global; added: 2026-11-12)
+- [Regal](<https://www.regal.ai/>): Agent platform for customer experience, built to handle long-running business work. (tags: ai, saas, global; added: 2026-12-11)
 - [Relume](<https://www.relume.ai/>): AI website builder; assembles marketing sites from human-built components. (tags: ai, saas, tool; added: 2026-11-23)
 - [Render](<https://render.com/>): Cloud platform for deploying and scaling apps; developer-first infrastructure. (tags: cloud, dev, saas; added: 2026-11-26)
+- [Retell AI](<https://www.retellai.com/>): Voice agent platform for inbound and outbound calls that books appointments and updates CRMs. (tags: ai, dev, saas, tool, global; added: 2026-12-11)
 - [Rezi](<https://www.rezi.ai/>): AI resume builder; sharp conversion-focused pages. (tags: ai, tool, saas; added: 2026-11-12)
 - [Robin AI](<https://robinai.com/>): Legal AI copilot; confident enterprise pitch. (tags: ai, saas; added: 2026-11-12)
 - [roommaster](<https://www.roommaster.com/>): All-in-one hotel management software; PMS, booking, and revenue tools. (tags: saas, tool; added: 2026-11-23)
@@ -231,6 +239,7 @@
 - [Twin](<https://twin.so/>): AI agent platform; build and run autonomous agents. (tags: ai, saas, tool; added: 2026-11-23)
 - [Typeform](<https://www.typeform.com/>): form builder with ai automation; conversational one-question flow. (tags: saas, tool; added: 2026-11-22)
 - [Valoris](<https://www.valoris.ro/>): Romanian BPO; clean corporate services presence. (tags: agency, global; added: 2026-11-12)
+- [Vapi](<https://vapi.ai/>): Developer platform to build, test and deploy voice AI agents in minutes. (tags: ai, dev, api, saas; added: 2026-12-11)
 - [Veria Labs](<https://verialabs.com/>): Autonomous pentesting agent that maps attack surfaces, proves exploits and drafts fixes. (tags: security, ai, saas, global; added: 2026-12-11)
 - [Vesence](<https://www.vesence.com/>): Agent-native cloud computer; agents work across email, files and terminal while you review. (tags: ai, saas, cloud, tool; added: 2026-11-22)
 - [Vestra](<https://vestra.ai/>): AI teammates for your own AI office; proactive agent-led workflows. (tags: ai, saas, tool; added: 2026-11-26)
@@ -239,6 +248,7 @@
 - [Wispr Flow](<https://wisprflow.ai/>): Voice dictation and AI notetaker that makes typing by voice quick and clear. (tags: ai, tool, saas, global; added: 2026-12-11)
 - [World Labs](<https://www.worldlabs.ai/>): Spatial AI lab; research-forward landing. (tags: ai, saas, global; added: 2026-11-12)
 - [Z Code](<https://zcode.z.ai/en>): Z.ai coding product; GLM-powered IDE play. (tags: ai, dev, saas; added: 2026-11-12)
+- [Zamp](<https://www.zamp.ai/>): AI employee that learns your business and handles ongoing work within your guardrails. (tags: ai, saas, tool, global; added: 2026-12-11)
 - [Zoho](<https://www.zoho.com/>): App suite empire; sprawling but consistent branding. (tags: saas, tool, global; added: 2026-11-12)
 - [ZoomInfo](<https://zoominfo.com/>): B2B data platform; assertive enterprise sales site. (tags: saas, tool, global; added: 2026-11-12)
 

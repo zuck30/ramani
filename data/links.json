@@ -8606,5 +8606,144 @@
     "category": "landing-pages",
     "added": "2026-12-06",
     "favorite": false
+  },
+  {
+    "url": "https://www.lindy.ai/",
+    "title": "Lindy",
+    "why": "AI employee that connects to your tools and does real work across the whole team.",
+    "tags": [
+      "ai",
+      "saas",
+      "tool",
+      "global"
+    ],
+    "category": "saas-dashboards",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://www.regal.ai/",
+    "title": "Regal",
+    "why": "Agent platform for customer experience, built to handle long-running business work.",
+    "tags": [
+      "ai",
+      "saas",
+      "global"
+    ],
+    "category": "saas-dashboards",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://air.ai/",
+    "title": "Air",
+    "why": "Enterprise readiness platform that treats readiness as a continuous, real-time condition.",
+    "tags": [
+      "ai",
+      "saas",
+      "global"
+    ],
+    "category": "saas-dashboards",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://www.retellai.com/",
+    "title": "Retell AI",
+    "why": "Voice agent platform for inbound and outbound calls that books appointments and updates CRMs.",
+    "tags": [
+      "ai",
+      "dev",
+      "saas",
+      "tool",
+      "global"
+    ],
+    "category": "saas-dashboards",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://vapi.ai/",
+    "title": "Vapi",
+    "why": "Developer platform to build, test and deploy voice AI agents in minutes.",
+    "tags": [
+      "ai",
+      "dev",
+      "api",
+      "saas"
+    ],
+    "category": "saas-dashboards",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://www.podium.com/",
+    "title": "Podium",
+    "why": "AI employees for local businesses that answer conversations and book more appointments.",
+    "tags": [
+      "ai",
+      "saas",
+      "marketing",
+      "global"
+    ],
+    "category": "saas-dashboards",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://www.gohighlevel.com/",
+    "title": "GoHighLevel",
+    "why": "All-in-one sales and marketing platform agencies can white-label and resell.",
+    "tags": [
+      "saas",
+      "marketing",
+      "agency",
+      "global"
+    ],
+    "category": "saas-dashboards",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://ajua.com/",
+    "title": "Ajua",
+    "why": "African customer experience and analytics firm focused on NPS and voice of the customer.",
+    "tags": [
+      "africa",
+      "saas",
+      "marketing"
+    ],
+    "category": "saas-dashboards",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://deepgram.com/",
+    "title": "Deepgram",
+    "why": "Voice AI APIs for speech to text, text to speech and voice agents at scale.",
+    "tags": [
+      "ai",
+      "api",
+      "dev",
+      "saas",
+      "global"
+    ],
+    "category": "saas-dashboards",
+    "added": "2026-12-11",
+    "favorite": false
+  },
+  {
+    "url": "https://www.zamp.ai/",
+    "title": "Zamp",
+    "why": "AI employee that learns your business and handles ongoing work within your guardrails.",
+    "tags": [
+      "ai",
+      "saas",
+      "tool",
+      "global"
+    ],
+    "category": "saas-dashboards",
+    "added": "2026-12-11",
+    "favorite": false
   }
 ]
