@@ -8,21 +8,13 @@ description: Explore Ramani, a map of 650+ websites for web design inspiration, 
 {% assign the_rest = site.data.links | where_exp: "l", "l.favorite != true" | sort: "title" %}
 {% assign all_links = favorites | concat: the_rest %}
 {% assign link_count = site.data.links | size %}
-{% assign tag_count = site.data.links | map: "tags" | join: "," | split: "," | uniq | size %}
 
 <div class="hero-band">
   <div class="hero-ring" aria-hidden="true"></div>
   <section class="hero">
-    <p class="hero-note"><span class="hero-type">Taste is a new core skill. Give your AI design taste.</span></p>
+    <p class="hero-note">Taste is a new core skill. Give your AI design taste.</p>
     <h1>A map of the good, unsloppy, tasteful web</h1>
     <p class="hero-tagline">Design inspiration, tools and standout sites worth keeping. Hand-indexed, tagged, and free of ranking noise.</p>
-    <p class="hero-stats">
-      <b>{{ link_count }}</b> links
-      <span class="sep">/</span>
-      <b>{{ tag_count }}</b> tags
-      <span class="sep">/</span>
-      updated {{ site.time | date: "%Y-%m-%d" }}
-    </p>
   </section>
 </div>
 
@@ -264,23 +256,84 @@ description: Explore Ramani, a map of 650+ websites for web design inspiration, 
     window.addEventListener('blur', clearGlow);
   }
 
-  // Hero note: type the motto in, then let the caret rest.
-  var typed = document.querySelector('.hero-type');
-  if (typed && !reduceMotion) {
-    var full = typed.textContent;
-    var at = 0;
-    typed.textContent = '';
-    typed.classList.add('is-typing');
-    (function tick() {
-      typed.textContent = full.slice(0, at);
-      at += 1;
-      if (at <= full.length) {
-        window.setTimeout(tick, 28 + (at % 4) * 10);
-      } else {
-        typed.classList.remove('is-typing');
-      }
-    })();
+  // Hero: type every line in turn, then loop.
+  var heroEls = Array.prototype.slice.call(
+    document.querySelectorAll('.hero .hero-note, .hero h1, .hero .hero-tagline')
+  );
+  var heroFulls = [];
+  var heroTimers = [];
+  var heroGen = 0;
+  var heroStart = null;
+
+  function clearHeroTimers() {
+    heroTimers.forEach(window.clearTimeout);
+    heroTimers = [];
   }
+
+  function startHeroType() {
+    if (!heroEls.length || reduceMotion) return;
+    clearHeroTimers();
+    heroGen += 1;
+    var gen = heroGen;
+
+    // Remember the real copy, reserve its height, then clear it.
+    heroEls.forEach(function (el) { el.style.visibility = 'hidden'; });
+    heroFulls = heroEls.map(function (el) {
+      var text = el.dataset.full || el.textContent;
+      el.dataset.full = text;
+      el.setAttribute('aria-label', text);
+      el.textContent = text;
+      return text;
+    });
+    heroEls.forEach(function (el) { el.style.minHeight = el.offsetHeight + 'px'; });
+    heroEls.forEach(function (el) { el.style.visibility = ''; });
+
+    var caret = document.createElement('span');
+    caret.className = 'hero-caret';
+    caret.setAttribute('aria-hidden', 'true');
+
+    function later(fn, ms) {
+      var id = window.setTimeout(function () { if (gen === heroGen) fn(); }, ms);
+      heroTimers.push(id);
+    }
+
+    var line = 0;
+    var ch = 0;
+
+    function typeNext() {
+      var el = heroEls[line];
+      if (!el) return;
+      if (caret.parentNode) caret.parentNode.removeChild(caret);
+      ch += 1;
+      el.textContent = heroFulls[line].slice(0, ch);
+      el.appendChild(caret);
+      if (ch < heroFulls[line].length) {
+        later(typeNext, 24 + (ch % 5) * 7);
+      } else {
+        line += 1;
+        ch = 0;
+        later(line < heroEls.length ? typeNext : resetHero, line < heroEls.length ? 260 : 3400);
+      }
+    }
+
+    function resetHero() {
+      heroEls.forEach(function (el) { el.textContent = ''; });
+      line = 0;
+      ch = 0;
+      later(typeNext, 500);
+    }
+
+    heroEls.forEach(function (el) { el.textContent = ''; });
+    later(typeNext, heroStart === null ? 500 : 150);
+    heroStart = true;
+  }
+
+  startHeroType();
+  var heroResize;
+  window.addEventListener('resize', function () {
+    window.clearTimeout(heroResize);
+    heroResize = window.setTimeout(startHeroType, 250);
+  });
 
   filter(false);
 })();
