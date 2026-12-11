@@ -121,7 +121,7 @@ a{color:inherit}
   color:var(--text-faint);
 }
 
-/* hero band - dark field with a glowing green ring behind the copy */
+/* hero band - dark field with a thick animated green ring behind the copy */
 .hero-band{
   --mx:50%;
   --my:50%;
@@ -132,9 +132,40 @@ a{color:inherit}
   padding:2.25rem 1.75rem 2rem;
   color:var(--hero-ink);
   background:
-    radial-gradient(circle 620px at 32% 138%,transparent 56%,color-mix(in srgb,var(--dither-green) 55%,transparent) 58%,transparent 62%),
-    radial-gradient(110% 160% at 26% 128%,color-mix(in srgb,var(--dither-green) 18%,transparent),transparent 55%),
+    radial-gradient(110% 160% at 26% 128%,color-mix(in srgb,var(--dither-green) 14%,transparent),transparent 55%),
     linear-gradient(var(--dither-bg-a),var(--dither-bg-b));
+}
+.hero-ring{
+  position:absolute;
+  z-index:0;
+  inset-inline-start:4%;
+  top:34%;
+  width:min(840px,96vw);
+  aspect-ratio:1;
+  border-radius:50%;
+  pointer-events:none;
+  background:
+    radial-gradient(circle at 50% 50%,transparent 57%,color-mix(in srgb,var(--dither-green) 20%,transparent) 62%,var(--dither-green) 67%,color-mix(in srgb,var(--dither-green) 45%,transparent) 71%,transparent 75%),
+    radial-gradient(circle at 50% 50%,color-mix(in srgb,var(--dither-green) 12%,transparent),transparent 62%);
+  filter:blur(1.5px);
+  animation:ring-float 9s ease-in-out infinite alternate;
+}
+.hero-ring::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  border-radius:50%;
+  background:conic-gradient(from 200deg at 50% 50%,transparent 0deg,color-mix(in srgb,var(--dither-green) 60%,transparent) 55deg,transparent 120deg,transparent 300deg,color-mix(in srgb,var(--dither-green) 60%,transparent) 350deg,transparent 360deg);
+  -webkit-mask:radial-gradient(circle at 50% 50%,transparent 63%,#000 67%,#000 72%,transparent 76%);
+  mask:radial-gradient(circle at 50% 50%,transparent 63%,#000 67%,#000 72%,transparent 76%);
+  animation:ring-spin 16s linear infinite;
+}
+@keyframes ring-float{
+  from{transform:translateY(6px) scale(.985);opacity:.75}
+  to{transform:translateY(-12px) scale(1.02);opacity:1}
+}
+@keyframes ring-spin{
+  to{transform:rotate(360deg)}
 }
 .hero-band::before,
 .hero-band::after{
@@ -158,6 +189,29 @@ a{color:inherit}
 .hero-band .hero{
   position:relative;
   z-index:1;
+}
+.hero-note{
+  margin:0;
+  font-family:var(--font-mono);
+  font-size:var(--fs-micro);
+  letter-spacing:.02em;
+  color:var(--dither-green);
+}
+.hero-type.is-typing{
+  border-inline-end:1px solid currentColor;
+  padding-inline-end:.15em;
+  animation:caret-blink 1s steps(1) infinite;
+}
+@keyframes caret-blink{50%{border-color:transparent}}
+.hero-band .hero > *{
+  animation:hero-rise .8s var(--ease-out) both;
+}
+.hero-band .hero > :nth-child(2){animation-delay:.12s}
+.hero-band .hero > :nth-child(3){animation-delay:.24s}
+.hero-band .hero > :nth-child(4){animation-delay:.36s}
+@keyframes hero-rise{
+  from{opacity:0;transform:translateY(14px)}
+  to{opacity:1;transform:none}
 }
 .hero-band .hero h1,
 .hero-band .hero .hero-title{color:var(--hero-ink)}
@@ -198,14 +252,6 @@ a{color:inherit}
 }
 .brand:hover .brand-mark{background-color:var(--link)}
 .brand-word{display:none}
-.brand-note{
-  margin:.7rem 0 0;
-  max-width:17rem;
-  font-family:var(--font-mono);
-  font-size:10px;
-  line-height:1.55;
-  color:var(--text-faint);
-}
 
 .sidenav{margin-top:2.4rem}
 .sidenav ul{list-style:none;margin:0;padding:0}
@@ -912,7 +958,6 @@ html[data-theme="dark"] .theme-toggle .theme-icon[data-when="dark"]{display:bloc
     .sidebar{background:var(--bg)}
   }
   .brand-word{display:inline}
-  .brand-note{display:none}
   .sidenav{display:none}
   .sidebar-actions{
     position:static;
@@ -937,6 +982,7 @@ html[data-theme="dark"] .theme-toggle .theme-icon[data-when="dark"]{display:bloc
   .hero h1,.hero-title{font-size:min(2.2rem,8.6vw)}
   .hero-tagline{font-size:var(--fs-ui)}
   .hero-band{padding:1.5rem 1.15rem 1.5rem}
+  .hero-ring{width:150vw;inset-inline-start:-28%;top:40%}
   .search-field{flex-basis:100%}
   .grid{grid-template-columns:minmax(0,1fr)}
   .footer-nav ul{grid-template-columns:minmax(0,1fr)}

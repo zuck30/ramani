@@ -11,7 +11,9 @@ description: Explore Ramani, a map of 650+ websites for web design inspiration, 
 {% assign tag_count = site.data.links | map: "tags" | join: "," | split: "," | uniq | size %}
 
 <div class="hero-band">
+  <div class="hero-ring" aria-hidden="true"></div>
   <section class="hero">
+    <p class="hero-note"><span class="hero-type">Taste is a new core skill. Give your AI design taste.</span></p>
     <h1>A map of the good, unsloppy, tasteful web</h1>
     <p class="hero-tagline">Design inspiration, tools and standout sites worth keeping. Hand-indexed, tagged, and free of ranking noise.</p>
     <p class="hero-stats">
@@ -243,9 +245,11 @@ description: Explore Ramani, a map of 650+ websites for web design inspiration, 
     chip.setAttribute('aria-pressed', 'true');
   });
 
+  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
   // Hero band: a ring glow that follows the pointer.
   var band = document.querySelector('.hero-band');
-  if (band && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  if (band && !reduceMotion) {
     window.addEventListener('pointermove', function (event) {
       var rect = band.getBoundingClientRect();
       var near = event.clientY >= rect.top - 40 && event.clientY <= rect.bottom + 40;
@@ -258,6 +262,24 @@ description: Explore Ramani, a map of 650+ websites for web design inspiration, 
     function clearGlow() { band.classList.remove('is-lit'); }
     document.addEventListener('pointerleave', clearGlow);
     window.addEventListener('blur', clearGlow);
+  }
+
+  // Hero note: type the motto in, then let the caret rest.
+  var typed = document.querySelector('.hero-type');
+  if (typed && !reduceMotion) {
+    var full = typed.textContent;
+    var at = 0;
+    typed.textContent = '';
+    typed.classList.add('is-typing');
+    (function tick() {
+      typed.textContent = full.slice(0, at);
+      at += 1;
+      if (at <= full.length) {
+        window.setTimeout(tick, 28 + (at % 4) * 10);
+      } else {
+        typed.classList.remove('is-typing');
+      }
+    })();
   }
 
   filter(false);
