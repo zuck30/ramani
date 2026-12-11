@@ -243,6 +243,23 @@ description: Explore Ramani, a map of 650+ websites for web design inspiration, 
     chip.setAttribute('aria-pressed', 'true');
   });
 
+  // Dither band: a glow that follows the pointer across the scale texture.
+  var dither = document.querySelector('.dither');
+  if (dither && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    window.addEventListener('pointermove', function (event) {
+      var rect = dither.getBoundingClientRect();
+      var near = event.clientY >= rect.top - 72 && event.clientY <= rect.bottom + 72;
+      dither.classList.toggle('is-lit', near);
+      if (near) {
+        dither.style.setProperty('--mx', ((event.clientX - rect.left) / rect.width * 100) + '%');
+        dither.style.setProperty('--my', ((event.clientY - rect.top) / rect.height * 100) + '%');
+      }
+    }, { passive: true });
+    function clearGlow() { dither.classList.remove('is-lit'); }
+    document.addEventListener('pointerleave', clearGlow);
+    window.addEventListener('blur', clearGlow);
+  }
+
   filter(false);
 })();
 </script>
