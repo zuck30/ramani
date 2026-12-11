@@ -216,7 +216,7 @@
         if (link.tags[t] !== link.category) tags.push(link.tags[t]);
       }
       var meta = link.category;
-      if (tags.length) meta += ' / ' + tags.join(', ');
+      if (tags.length) meta += ', ' + tags.join(', ');
       row.appendChild(el('span', 'palette-meta', meta));
 
       row.addEventListener('mouseenter', function () {
