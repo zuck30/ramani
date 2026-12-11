@@ -40,9 +40,11 @@
   --border-strong:var(--grey-6);
   --link:light-dark(#3b5cf6,#6b8fff);
 
-  /* dither scale glow, bright in both themes */
-  --scale-glow:light-dark(#b9c8ff,#8aa4ff);
-  --scale-glow-edge:light-dark(#dbe3ff,#3b5cf6);
+  /* divider band, dark with a soft green horizon in both themes */
+  --dither-bg-a:light-dark(#0b100f,#0a100e);
+  --dither-bg-b:light-dark(#121816,#111a17);
+  --dither-green:light-dark(#7fd8a4,#6bd39a);
+  --dither-grid:light-dark(#2b3a32,#2b3d33);
 
   /* card media stays dark in both themes, like opencode's product tiles */
   --media:light-dark(#161616,#1a1a1a);
@@ -116,7 +118,7 @@ a{color:inherit}
   color:var(--text-faint);
 }
 
-/* dithered band - snake scales that breathe and glow under the pointer */
+/* dithered band - dark horizon, dotted rails, scales that glow under the pointer */
 .dither{
   --mx:50%;
   --my:50%;
@@ -127,6 +129,10 @@ a{color:inherit}
   overflow:hidden;
   pointer-events:none;
   margin-top:2rem;
+  background:
+    radial-gradient(circle 140px at 22% 150%,transparent 44%,color-mix(in srgb,var(--dither-green) 42%,transparent) 46%,transparent 53%),
+    radial-gradient(130% 170% at 22% 150%,color-mix(in srgb,var(--dither-green) 16%,transparent),transparent 60%),
+    linear-gradient(var(--dither-bg-a),var(--dither-bg-b));
 }
 .dither::before,
 .dither::after{
@@ -137,24 +143,25 @@ a{color:inherit}
   mask-image:linear-gradient(to bottom,#000,transparent 92%);
 }
 .dither::before{
-  color:var(--text-faint);
+  color:var(--dither-green);
   background-image:
+    radial-gradient(circle,var(--dither-grid) 1px,transparent 1.5px),
     radial-gradient(ellipse at 50% 100%,transparent 58%,currentColor 60%,currentColor 68%,transparent 70%),
     radial-gradient(ellipse at 50% 100%,transparent 58%,currentColor 60%,currentColor 68%,transparent 70%);
-  background-size:18px 18px;
-  background-position:0 0,9px 9px;
-  opacity:.32;
+  background-size:80px 10px,18px 18px,18px 18px;
+  background-position:0 0,0 0,9px 9px;
+  opacity:.16;
   animation:scale-breathe 7s ease-in-out infinite alternate;
 }
 .dither::after{
-  background:radial-gradient(190px 70px at var(--mx) var(--my),var(--scale-glow),var(--scale-glow-edge) 48%,transparent 78%);
+  background:radial-gradient(200px 80px at var(--mx) var(--my),color-mix(in srgb,var(--dither-green) 60%,transparent),transparent 72%);
   opacity:var(--glow);
   transition:opacity .4s var(--ease-out);
 }
-.dither.is-lit{--glow:.85}
+.dither.is-lit{--glow:.8}
 @keyframes scale-breathe{
-  from{background-position:0 0,9px 9px;opacity:.24}
-  to{background-position:0 -3px,9px 6px;opacity:.42}
+  from{opacity:.1}
+  to{opacity:.24}
 }
 
 /* ---------------- sidebar / topbar ---------------- */
