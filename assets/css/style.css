@@ -495,7 +495,7 @@ html[data-theme="dark"] .theme-toggle .theme-icon[data-when="dark"]{display:bloc
 
 #tags{
   display:flex;flex-wrap:wrap;align-items:center;
-  gap:.75rem;
+  gap:.35rem;
   margin-top:1rem;
 }
 
