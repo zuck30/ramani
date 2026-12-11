@@ -40,6 +40,10 @@
   --border-strong:var(--grey-6);
   --link:light-dark(#3b5cf6,#6b8fff);
 
+  /* dither scale glow, bright in both themes */
+  --scale-glow:light-dark(#b9c8ff,#8aa4ff);
+  --scale-glow-edge:light-dark(#dbe3ff,#3b5cf6);
+
   /* card media stays dark in both themes, like opencode's product tiles */
   --media:light-dark(#161616,#1a1a1a);
   --media-ink:light-dark(#fafafa,#fafafa);
@@ -112,17 +116,45 @@ a{color:inherit}
   color:var(--text-faint);
 }
 
-/* dithered band - opencode's texture flourish, done with dots */
+/* dithered band - snake scales that breathe and glow under the pointer */
 .dither{
+  --mx:50%;
+  --my:50%;
+  --glow:0;
+  position:relative;
+  isolation:isolate;
   height:3.5rem;
-  color:var(--text-strong);
-  background-image:radial-gradient(currentColor 1px,transparent 1px);
-  background-size:4px 4px;
-  opacity:.14;
+  overflow:hidden;
   pointer-events:none;
   margin-top:2rem;
-  -webkit-mask-image:linear-gradient(to bottom,#000,transparent 85%);
-  mask-image:linear-gradient(to bottom,#000,transparent 85%);
+}
+.dither::before,
+.dither::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  -webkit-mask-image:linear-gradient(to bottom,#000,transparent 92%);
+  mask-image:linear-gradient(to bottom,#000,transparent 92%);
+}
+.dither::before{
+  color:var(--text-faint);
+  background-image:
+    radial-gradient(ellipse at 50% 100%,transparent 58%,currentColor 60%,currentColor 68%,transparent 70%),
+    radial-gradient(ellipse at 50% 100%,transparent 58%,currentColor 60%,currentColor 68%,transparent 70%);
+  background-size:18px 18px;
+  background-position:0 0,9px 9px;
+  opacity:.32;
+  animation:scale-breathe 7s ease-in-out infinite alternate;
+}
+.dither::after{
+  background:radial-gradient(190px 70px at var(--mx) var(--my),var(--scale-glow),var(--scale-glow-edge) 48%,transparent 78%);
+  opacity:var(--glow);
+  transition:opacity .4s var(--ease-out);
+}
+.dither.is-lit{--glow:.85}
+@keyframes scale-breathe{
+  from{background-position:0 0,9px 9px;opacity:.24}
+  to{background-position:0 -3px,9px 6px;opacity:.42}
 }
 
 /* ---------------- sidebar / topbar ---------------- */
