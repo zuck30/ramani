@@ -509,27 +509,27 @@ html[data-theme="dark"] .theme-toggle .theme-icon[data-when="dark"]{display:bloc
   font-size:14px;
   font-weight:500;
   line-height:1;
-  color:#000;
-  background:#fff;
-  border:1px solid #e0e0e0;
+  color:light-dark(#fff,#000);
+  background:light-dark(#333,#fff);
+  border:1px solid light-dark(#333,#e0e0e0);
   border-radius:0;
   cursor:pointer;
   transition:color .15s ease,background-color .15s ease,border-color .15s ease;
 }
 .chip::before{content:none}
 .chip:hover{
-  color:#000;
-  background:#f2f2f2;
-  border-color:#d2d2d2;
+  color:light-dark(#fff,#000);
+  background:light-dark(#444,#f2f2f2);
+  border-color:light-dark(#444,#d2d2d2);
 }
 .chip.filter.active{
-  background:#333;
-  border-color:#333;
+  background:light-dark(#111,#333);
+  border-color:var(--card-accent);
   color:#fff;
 }
 .chip.filter.active:hover{
-  background:#444;
-  border-color:#444;
+  background:light-dark(#000,#444);
+  border-color:var(--card-accent);
 }
 .chip[data-tag="__clear"]{
   background:#333;
@@ -1474,7 +1474,6 @@ html[data-theme="dark"] .theme-toggle .theme-icon[data-when="dark"]{display:bloc
 }
 .palette-item[aria-selected="true"]{
   background:var(--bg-weaker);
-  box-shadow:inset 2px 0 0 var(--link);
   color:var(--text-strong);
 }
 .palette-title{
@@ -1493,10 +1492,12 @@ html[data-theme="dark"] .theme-toggle .theme-icon[data-when="dark"]{display:bloc
   mask:url('../icons/nav-search.png') center/contain no-repeat;
 }
 .palette-meta{
-  margin-inline-start:auto;
-  flex-shrink:0;
+  margin-inline-start:.6rem;
+  flex-shrink:1;
   font-size:11px;
   color:var(--text-faint);
+  overflow:hidden;
+  text-overflow:ellipsis;
   white-space:nowrap;
 }
 .palette-empty{
@@ -1553,15 +1554,11 @@ html[data-theme="dark"] .theme-toggle .theme-icon[data-when="dark"]{display:bloc
   0%,100%{background-position:0% 50%}
   50%{background-position:100% 50%}
 }
-.chip,
-.btn,
 .search-field,
 .palette-panel{
   position:relative;
   isolation:isolate;
 }
-.chip::after,
-.btn::after,
 .search-field::after,
 .palette-panel::after{
   content:"";
@@ -1585,28 +1582,43 @@ html[data-theme="dark"] .theme-toggle .theme-icon[data-when="dark"]{display:bloc
   mask-image:linear-gradient(#000 0 0),linear-gradient(#000 0 0);
   mask-clip:content-box,border-box;
   mask-composite:exclude;
-  opacity:0;
-  transition:opacity .3s ease;
-}
-.chip::after{opacity:.5}
-.btn::after,
-.search-field::after,
-.palette-panel::after{
   opacity:.85;
+  transition:opacity .3s ease;
   animation:glow-flow 9s ease-in-out infinite;
 }
-.chip:hover::after,
-.chip:focus-visible::after{
-  opacity:1;
-  animation:glow-flow 9s ease-in-out infinite;
-}
-.btn:hover::after,
-.btn:focus-visible::after,
 .search-field:focus-within::after{opacity:1}
-.chip:hover,
-.btn:hover{box-shadow:0 0 18px -6px color-mix(in srgb,var(--dither-green) 60%,transparent)}
 .search-field:focus-within{box-shadow:0 0 24px -8px color-mix(in srgb,var(--dither-green) 65%,transparent)}
 .palette-panel{box-shadow:0 24px 60px rgba(0,0,0,.22),0 0 34px -10px color-mix(in srgb,var(--dither-green) 60%,transparent)}
+
+/* liquid edge on cards, adapted from antera's blog cards */
+.card{isolation:isolate}
+.card::after{
+  content:"";
+  position:absolute;
+  inset:4px;
+  z-index:3;
+  border-radius:inherit;
+  padding:2px;
+  pointer-events:none;
+  background-image:linear-gradient(120deg,
+    color-mix(in srgb,var(--card-accent) 35%,transparent) 0%,
+    var(--card-accent) 22%,
+    color-mix(in srgb,var(--card-accent) 25%,#fff) 40%,
+    color-mix(in srgb,var(--card-accent) 15%,transparent) 58%,
+    var(--dither-green) 80%,
+    color-mix(in srgb,var(--card-accent) 35%,transparent) 100%);
+  background-size:220% 220%;
+  -webkit-mask-image:linear-gradient(#000 0 0),linear-gradient(#000 0 0);
+  -webkit-mask-clip:content-box,border-box;
+  -webkit-mask-composite:xor;
+  mask-image:linear-gradient(#000 0 0),linear-gradient(#000 0 0);
+  mask-clip:content-box,border-box;
+  mask-composite:exclude;
+  opacity:.8;
+  transition:opacity .2s ease;
+  animation:glow-flow 9s ease-in-out infinite;
+}
+.card:hover::after{opacity:1}
 
 @media (prefers-reduced-motion:reduce){
 
