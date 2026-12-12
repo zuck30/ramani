@@ -62,7 +62,7 @@ assert.ok(random.every((link) => link.tags.includes('minimal')), 'random links s
 
 const brief = search.buildBrief(links, { query: 'fintech dashboard', limit: 5 });
 assert.strictEqual(brief.picks.length, 5, 'brief should return the requested number of picks');
-assert.ok(search.formatBrief(brief).startsWith('# brief:'), 'brief output should use one hash');
+assert.ok(search.formatBrief(brief).startsWith('## brief:'), 'brief output should use ## heading');
 
 const promptText = briefPromptText(brief, search.formatBrief(brief));
 assert.ok(promptText.includes('pattern worth stealing'), 'prompt should ask for concrete patterns');
@@ -73,7 +73,7 @@ assert.ok(digest.count > 0, 'digest should find recent links');
 assert.ok(digest.links.every((link) => link.added >= digest.since), 'digest should respect the window');
 
 const exported = search.exportMarkdown('fintech', fintech);
-assert.ok(exported.startsWith('# ramani export: fintech'), 'export should use one hash');
+assert.ok(exported.startsWith('## ramani export: fintech'), 'export should use ## heading');
 assert.ok(exported.includes('](<https://'), 'export should use angle-bracket urls');
 
 const boards = require('./lib/boards').readBoards();

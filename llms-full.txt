@@ -1,10 +1,10 @@
-# ramani full index
+## ramani full index
 
 > ramani is a hand-curated map of 659 good, unsloppy, tasteful websites. every entry has a one-line note on why it is worth keeping, one category, and tags from a controlled vocabulary.
 
 659 links, updated 2026-12-11. source: https://zuck30.github.io/ramani/api/links.json. licence: mit.
 
-# landing pages
+## landing pages
 
 - [7-Eleven Careers](<https://careers.7-eleven.com/>): retail careers site; plain listing pages and a strong brand block. (tags: editorial, global; added: 2026-11-22)
 - [AIM India](<https://www.aimincorp.com/>): India-based wealth advisory firm offering accounting, tax, insurance and internships. (tags: fintech, global; added: 2026-12-11)
@@ -107,7 +107,7 @@
 - [Xiaomi Africa](<https://www.mi.com/africa-en/>): Xiaomi's Africa site; phones, wearables, and smart devices showcase. (tags: hardware, ecommerce, africa, global; added: 2026-11-17)
 - [Yango](<https://yango.com/>): Ride and delivery superapp; bold global brand pages. (tags: global, playful; added: 2026-11-12)
 
-# saas dashboards
+## saas dashboards
 
 - [3CX](<https://www.3cx.com/>): Self-hosted PBX; utilitarian software marketing. (tags: saas, tool, dev; added: 2026-11-12)
 - [Abacus AI](<https://abacus.ai/>): Enterprise AI platform; dense but confident. (tags: ai, saas; added: 2026-11-12)
@@ -252,7 +252,7 @@
 - [Zoho](<https://www.zoho.com/>): App suite empire; sprawling but consistent branding. (tags: saas, tool, global; added: 2026-11-12)
 - [ZoomInfo](<https://zoominfo.com/>): B2B data platform; assertive enterprise sales site. (tags: saas, tool, global; added: 2026-11-12)
 
-# fintech
+## fintech
 
 - [AgentaOS](<https://agentaos.ai/>): Agentic billing and tax OS; cross-border billing and tax so you can sell SaaS and digital products in over 190 countries. (tags: fintech, ai, global, saas; added: 2026-12-05)
 - [Akoya](<https://akoya.com/>): Financial data network; understated B2B design. (tags: fintech, saas, dev; added: 2026-11-12)
@@ -290,7 +290,7 @@
 - [Upstart](<https://www.upstart.com/>): ai lending marketplace; credit decisions and partner origination. (tags: fintech, ai, global; added: 2026-11-22)
 - [Yodlee](<https://www.yodlee.com/>): OG data aggregation; enterprise finance veteran. (tags: fintech, saas, global; added: 2026-11-12)
 
-# corporate defence
+## corporate defence
 
 - [Anduril](<https://www.anduril.com/>): Dark cinematic defence UI; great scroll reveals. (tags: defence, dark, cinematic, motion; added: 2026-11-12; favourite)
 - [exida](<https://www.exida.com/>): Functional safety firm; dense spec-heavy corporate site. (tags: hardware, reference; added: 2026-11-12)
@@ -300,7 +300,7 @@
 - [RTX](<https://www.rtx.com/>): Aerospace defence giant; clean engineering grids. (tags: defence, gov, global; added: 2026-11-12)
 - [Scout AI](<https://scoutco.ai/>): Defence robotics foundation model; dark mission-console framing for autonomous vehicles. (tags: defence, ai, hardware; added: 2026-11-28)
 
-# agriculture farms
+## agriculture farms
 
 - [Access Agriculture](<https://www.accessagriculture.org/>): Farmer training videos; practical global-south resource. (tags: farm, nonprofit, africa, education; added: 2026-11-12)
 - [Bee Worthy Farms](<https://www.beeworthyfarms.com/>): Bee farm brand; warm local produce story. (tags: farm, food, playful; added: 2026-11-12)
@@ -318,7 +318,7 @@
 - [Winter Spring Farm on CSA Coalition](<https://www.csacoalition.org/farms/winterspring-farm>): Farm directory listing; how CSAs get discovered. (tags: farm, reference; added: 2026-11-12)
 - [Woodstock Farm Sanctuary](<https://woodstocksanctuary.org/>): Farm sanctuary; compassionate, story-led design. (tags: farm, nonprofit, editorial; added: 2026-11-12)
 
-# food beverage
+## food beverage
 
 - [Burn Stoves](<https://www.burnstoves.com/>): Clean cookstoves; mission-driven product pages. (tags: food, africa, minimal; added: 2026-11-12)
 - [Concept Catering](<https://www.concept-catering.de/>): German caterers; refined event presentation. (tags: food, minimal, editorial; added: 2026-11-12)
@@ -329,7 +329,7 @@
 - [Pizza Hut Tanzania](<https://www.pizzahut.co.tz/>): Pizza Hut's Tanzanian site for ordering pizza online and booking delivery. (tags: food, tanzania, africa; added: 2026-12-11)
 - [The Little Sicilian](<https://thelittlesicilian.net/>): Family pizzeria; warm, homely menu site. (tags: food, playful; added: 2026-11-12)
 
-# education
+## education
 
 - [Academy of Art University](<https://www.academyart.edu/>): Art and design university site showcasing creative programs, admissions, and student work. (tags: education, design, reference; added: 2026-11-17)
 - [Adelphi University](<https://www.adelphi.edu/>): Private university site featuring academics, admissions, research, and campus resources. (tags: education, reference; added: 2026-11-17)
@@ -416,7 +416,7 @@
 - [Youngstown State University](<https://ysu.edu/>): Public university site in Ohio with academics, admissions, research, and campus life. (tags: education, reference; added: 2026-11-17)
 - [Youth Employment UK](<https://www.youthemployment.org.uk/>): Youth careers nonprofit; friendly, clear guidance. (tags: nonprofit, education; added: 2026-11-12)
 
-# portfolios creative
+## portfolios creative
 
 - [AND Walsh](<https://andwalsh.com/>): Design studio; bold, colorful identity work. (tags: agency, colorful, editorial; added: 2026-11-12)
 - [ArtCraft](<https://getartcraft.com/>): Studio portfolio; crafted case-study layouts. (tags: agency, colorful, playful; added: 2026-11-12)
@@ -460,7 +460,7 @@
 - [Vansita Addanki](<https://vansita.design/>): Product designer portfolio; AI and B2B case studies beside a playful experiments shelf. (tags: design, minimal; added: 2026-11-28)
 - [Wavemaker by The Web Kitchen](<https://www.thewebkitchen.co.uk/web-design/wavemaker/>): Case study; nice scroll-driven work. (tags: agency, motion, scroll-driven, editorial; added: 2026-11-12)
 
-# local tanzania
+## local tanzania
 
 - [Air Tanzania](<https://www.airtanzania.co.tz/>): National airline website for bookings, destinations, fleet, and travel information. (tags: tanzania, africa, travel, global; added: 2026-11-15)
 - [Antera](<https://antera.co.tz>): Tanzanian firm; clean corporate presence. (tags: tanzania, africa; added: 2026-11-12)
@@ -512,7 +512,7 @@
 - [Wazoefu](<https://www.wazoefu.com/>): Tanzanian business; worth a closer look. (tags: tanzania, africa; added: 2026-11-12)
 - [Wezatek](<https://www.wezatek.pro/>): Tanzanian digital product engineering company offering software development, UX design, and AI solutions. (tags: tanzania, africa, agency, dev; added: 2026-11-17)
 
-# resources
+## resources
 
 - [.NET](<https://dotnet.microsoft.com/en-us/>): Microsoft's developer platform and libraries for web, mobile, cloud and games. (tags: dev, developer, oss, reference; added: 2026-12-11)
 - [1001 Fonts](<https://www.1001fonts.com/>): Free font archive; old-school but useful. (tags: reference, tool, global; added: 2026-11-12)
@@ -654,7 +654,7 @@
 - [Zod](<https://zod.dev/>): TypeScript schema validation; tiny, essential, beloved. (tags: dev, oss, tool, minimal; added: 2026-11-12)
 - [Zotero](<https://www.zotero.org/>): free reference manager for collecting and citing research. (tags: reference, tool, open-source, global; added: 2026-12-07)
 
-# reading
+## reading
 
 - [AAP](<https://www.aap.ph/>): unclassified - revisit. (tags: reference; added: 2026-11-12)
 - [ADEC Kenya](<https://www.adec-kenya.com/>): unclassified - revisit. (tags: reference; added: 2026-11-12)

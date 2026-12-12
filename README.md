@@ -15,7 +15,7 @@
 [![license](https://img.shields.io/badge/license-mit-black)](LICENSE)
 [![prs welcome](https://img.shields.io/badge/prs-welcome-black)](CONTRIBUTION.md)
 
-# a map of the good, unsloppy, tasteful web: landing pages, saas dashboards, fintech, portfolios, developer tools, and sites across global, africa and tanzania.
+## a map of the good, unsloppy, tasteful web: landing pages, saas dashboards, fintech, portfolios, developer tools, and sites across global, africa and tanzania.
 
 visit the [website](https://zuck30.github.io/ramani/) or browse the [tags](https://zuck30.github.io/ramani/tags/)
 
@@ -31,23 +31,23 @@ visit the [website](https://zuck30.github.io/ramani/) or browse the [tags](https
 
 see [coding style](CODINGSTYLE.md) for the design language and code conventions.
 
-# getting started
+## getting started
 
 ramani is a static [jekyll](https://jekyllrb.com/) site backed by a single json data file. there is no database and no application server: the browser only loads html, one stylesheet and a few small vanilla-js scripts for search, filtering and the command palette. the same data is published as static json and plain text for agents.
 
-# why jekyll and ruby?
+## why jekyll and ruby?
 
 - **github pages builds it natively.** pushing to `main` runs jekyll in github actions and publishes the result, so hosting is free and requires no server.
 - **liquid keeps content and layout separate.** `data/links.json` is the only place links live; the home page, tag page and readme are all rendered from it.
 - **ruby is build-time only.** the language choice is about a mature static-site toolchain, not runtime dependencies. visitors download plain html, css and a few lines of javascript.
 - **it stays small and fast.** no bundler, hydration, cdn runtime or database means fast loads and easy long-term maintenance.
 
-# requirements
+## requirements
 
 - ruby 3.0+ and bundler (`gem install bundler`). ruby 4 works through the included compatibility shim.
 - node.js 20+ for the cli, mcp server, validation and generation. there are no npm dependencies.
 
-# run it locally
+## run it locally
 
 ```bash
 bundle install
@@ -69,7 +69,7 @@ RUBYOPT="-r./scripts/ruby4-compat.rb" bundle exec jekyll build --baseurl ""
 python3 -m http.server 4000 --directory _site
 ```
 
-# add a link
+## add a link
 
 1. add an object to [data/links.json](data/links.json):
 
@@ -99,7 +99,7 @@ optional fields are `screenshot`, `palette`, `stack`, `fonts` and `region`. add 
 
 for a one-off suggestion, the [submit a link form](https://github.com/zuck30/ramani/issues/new?template=submit-a-link.yml) is enough.
 
-# for agents
+## for agents
 
 the map is also a machine-readable dataset. every surface is static, versioned in git and free of auth:
 
@@ -116,7 +116,7 @@ the map is also a machine-readable dataset. every surface is static, versioned i
 
 coding agents should start with [AGENTS.md](AGENTS.md), which lists the commands and invariants. run `node scripts/validate.js` before committing.
 
-# cli and mcp
+## cli and mcp
 
 the repo ships a dependency-free cli and a local stdio mcp server. both read `data/links.json` directly.
 
@@ -134,7 +134,7 @@ node mcp/server.js
 
 `add` is a dry run by default. add `--write` to append the entry and regenerate the api and readme. `brief --prompt` prints a ready-to-paste prompt without calling a model. `export` writes markdown for notes or a brief. `digest` shows new links in a time window. boards are named collections, published at `api/boards.json` and shareable as `/?board=name`. `mcp/server.js` exposes search, get, similar, random, brief, boards, stats, validation and add to any mcp client. see [mcp](mcp/README.md) for the config.
 
-# project layout
+## project layout
 
 <div align="center">
 
@@ -191,7 +191,7 @@ node mcp/server.js
 
 </div>
 
-# kambarage
+## kambarage
 
 the site has a small chat panel called kambarage in the bottom right corner. it recommends links from the map and answers questions about the project itself. the page ranks the links in the browser and sends only a handful of candidates to a supabase edge function, which holds the api key and calls the model. the widget stays hidden until `chat.endpoint` is set in `_config.yml`. see [supabase](supabase/README.md) for the deploy steps.
 
@@ -203,19 +203,19 @@ the site has a small chat panel called kambarage in the bottom right corner. it 
   <img src="assets/shot-3.png" alt="kambarage continuing in swahili and pointing to the tags page" width="760">
 </div>
 
-# analytics
+## analytics
 
 page views and card clicks are measured with [goatcounter](https://www.goatcounter.com/) when `analytics.goatcounter` holds a site code in `_config.yml`. the script is only included in production builds, so analytics stays off locally and stays off in production until a code is set. the counts are aggregate and cookie-free; no ip addresses, cookies or cross-site identifiers are stored. the [privacy page](https://zuck30.github.io/ramani/privacy/) has the full note.
 
-# deployment
+## deployment
 
 pushing to `main` triggers [.github/workflows/jekyll.yml](.github/workflows/jekyll.yml), which builds the site with `actions/jekyll-build-pages` and deploys it to github pages. the production base url is `/ramani`, matching `baseurl` in `_config.yml`.
 
-# contributing
+## contributing
 
 suggestions and new links are welcome. use the [submit a link form](https://github.com/zuck30/ramani/issues/new?template=submit-a-link.yml), see [contribution](CONTRIBUTION.md), or open a pull request. please keep tags to the vocabulary listed on the [tags page](https://zuck30.github.io/ramani/tags/).
 
-# credits
+## credits
 
 built with these, and grateful for them.
 
@@ -251,7 +251,7 @@ built with these, and grateful for them.
 
 the interface takes its design language from [opencode](https://opencode.ai/).
 
-# license
+## license
 
 released under the [mit license](LICENSE).
 
@@ -259,7 +259,7 @@ beautifully made with love by [shadrackovsky](https://github.com/zuck30).
 
 ---
 
-# start here
+## start here
 
 | site | why | tags |
 |------|-----|------|
@@ -272,7 +272,7 @@ beautifully made with love by [shadrackovsky](https://github.com/zuck30).
 | [the odin project](https://www.theodinproject.com/) | free full-stack curriculum; the gold standard path. | `education` `dev` `oss` |
 | [untitled ui](https://www.untitledui.com/react/components) | best-in-class ui kit reference; every pattern solved. | `template` `reference` `minimal` `saas` |
 
-# landing pages
+## landing pages
 
 | site | why | tags |
 |------|-----|------|
@@ -377,7 +377,7 @@ beautifully made with love by [shadrackovsky](https://github.com/zuck30).
 | [xiaomi africa](https://www.mi.com/africa-en/) | xiaomi's africa site; phones, wearables, and smart devices showcase. | `hardware` `ecommerce` `africa` `global` |
 | [yango](https://yango.com/) | ride and delivery superapp; bold global brand pages. | `global` `playful` |
 
-# saas dashboards
+## saas dashboards
 
 | site | why | tags |
 |------|-----|------|
@@ -524,7 +524,7 @@ beautifully made with love by [shadrackovsky](https://github.com/zuck30).
 | [zoho](https://www.zoho.com/) | app suite empire; sprawling but consistent branding. | `saas` `tool` `global` |
 | [zoominfo](https://zoominfo.com/) | b2b data platform; assertive enterprise sales site. | `saas` `tool` `global` |
 
-# fintech
+## fintech
 
 | site | why | tags |
 |------|-----|------|
@@ -564,7 +564,7 @@ beautifully made with love by [shadrackovsky](https://github.com/zuck30).
 | [upstart](https://www.upstart.com/) | ai lending marketplace; credit decisions and partner origination. | `fintech` `ai` `global` |
 | [yodlee](https://www.yodlee.com/) | og data aggregation; enterprise finance veteran. | `fintech` `saas` `global` |
 
-# corporate defence
+## corporate defence
 
 | site | why | tags |
 |------|-----|------|
@@ -576,7 +576,7 @@ beautifully made with love by [shadrackovsky](https://github.com/zuck30).
 | [rtx](https://www.rtx.com/) | aerospace defence giant; clean engineering grids. | `defence` `gov` `global` |
 | [scout ai](https://scoutco.ai/) | defence robotics foundation model; dark mission-console framing for autonomous vehicles. | `defence` `ai` `hardware` |
 
-# agriculture farms
+## agriculture farms
 
 | site | why | tags |
 |------|-----|------|
@@ -596,7 +596,7 @@ beautifully made with love by [shadrackovsky](https://github.com/zuck30).
 | [winter spring farm on csa coalition](https://www.csacoalition.org/farms/winterspring-farm) | farm directory listing; how csas get discovered. | `farm` `reference` |
 | [woodstock farm sanctuary](https://woodstocksanctuary.org/) | farm sanctuary; compassionate, story-led design. | `farm` `nonprofit` `editorial` |
 
-# food beverage
+## food beverage
 
 | site | why | tags |
 |------|-----|------|
@@ -609,7 +609,7 @@ beautifully made with love by [shadrackovsky](https://github.com/zuck30).
 | [pizza hut tanzania](https://www.pizzahut.co.tz/) | pizza hut's tanzanian site for ordering pizza online and booking delivery. | `food` `tanzania` `africa` |
 | [the little sicilian](https://thelittlesicilian.net/) | family pizzeria; warm, homely menu site. | `food` `playful` |
 
-# education
+## education
 
 | site | why | tags |
 |------|-----|------|
@@ -698,7 +698,7 @@ beautifully made with love by [shadrackovsky](https://github.com/zuck30).
 | [youngstown state university](https://ysu.edu/) | public university site in ohio with academics, admissions, research, and campus life. | `education` `reference` |
 | [youth employment uk](https://www.youthemployment.org.uk/) | youth careers nonprofit; friendly, clear guidance. | `nonprofit` `education` |
 
-# portfolios creative
+## portfolios creative
 
 | site | why | tags |
 |------|-----|------|
@@ -744,7 +744,7 @@ beautifully made with love by [shadrackovsky](https://github.com/zuck30).
 | [vansita addanki](https://vansita.design/) | product designer portfolio; ai and b2b case studies beside a playful experiments shelf. | `design` `minimal` |
 | [wavemaker by the web kitchen](https://www.thewebkitchen.co.uk/web-design/wavemaker/) | case study; nice scroll-driven work. | `agency` `motion` `scroll-driven` `editorial` |
 
-# local tanzania
+## local tanzania
 
 | site | why | tags |
 |------|-----|------|
@@ -798,7 +798,7 @@ beautifully made with love by [shadrackovsky](https://github.com/zuck30).
 | [wazoefu](https://www.wazoefu.com/) | tanzanian business; worth a closer look. | `tanzania` `africa` |
 | [wezatek](https://www.wezatek.pro/) | tanzanian digital product engineering company offering software development, ux design, and ai solutions. | `tanzania` `africa` `agency` `dev` |
 
-# resources
+## resources
 
 | site | why | tags |
 |------|-----|------|
@@ -942,7 +942,7 @@ beautifully made with love by [shadrackovsky](https://github.com/zuck30).
 | [zod](https://zod.dev/) | typescript schema validation; tiny, essential, beloved. | `dev` `oss` `tool` `minimal` |
 | [zotero](https://www.zotero.org/) | free reference manager for collecting and citing research. | `reference` `tool` `open-source` `global` |
 
-# reading
+## reading
 
 | site | why | tags |
 |------|-----|------|

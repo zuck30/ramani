@@ -1,4 +1,4 @@
-# kambarage
+## kambarage
 
 the chat panel on the site. kambarage answers two kinds of question:
 
@@ -9,7 +9,7 @@ it is deliberately small. the page pre-filters the links in the browser and
 sends only about a dozen candidates per request, so the model never has to hold
 the whole directory and cannot invent a url.
 
-# how it fits together
+## how it fits together
 
 ```
 index.html  ->  assets/js/chat.js  ->  supabase edge function  ->  deepseek
@@ -23,7 +23,7 @@ index.html  ->  assets/js/chat.js  ->  supabase edge function  ->  deepseek
 - the widget does not exist until `chat.endpoint` is set in `_config.yml`, so the
   site works exactly as before until you deploy.
 
-# deploy
+## deploy
 
 1. install the supabase cli and log in.
 
@@ -83,7 +83,7 @@ chat:
   key: "<your anon public key>"
 ```
 
-# configuration
+## configuration
 
 | name | where | default | what it does |
 |------|-------|---------|--------------|
@@ -102,7 +102,7 @@ chat:
 `.env` is gitignored, and so is the `_config.local.yml` it generates. `.env.example`
 is tracked, so the shape of the file is always visible without the values.
 
-# local testing
+## local testing
 
 copy `.env.example` to `.env`, fill in the supabase url and anon key, run
 `node scripts/env.js`, then build with `--config _config.yml,_config.local.yml`.

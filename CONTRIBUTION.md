@@ -1,12 +1,12 @@
-# contributing to ramani
+## contributing to ramani
 
 `ramani` is a map of web uis, tools, and references. link data lives in [`data/links.json`](data/links.json); [`README.md`](README.md) is generated from it.
 
-# suggesting a link
+## suggesting a link
 
 the fastest route is the [submit a link form](https://github.com/zuck30/ramani/issues/new?template=submit-a-link.yml). it asks for the url, a title, a short note, a category and tags. if you prefer email, write to [mwalyangashadrack@gmail.com](mailto:mwalyangashadrack@gmail.com).
 
-# the fast local route
+## the fast local route
 
 if you have the repository checked out, the cli fetches the page, suggests a category and tags, and validates the candidate before writing:
 
@@ -17,7 +17,7 @@ node bin/ramani add https://example.com --write
 
 review the dry run first. `--write` regenerates the api and readme as well.
 
-# adding or updating a link
+## adding or updating a link
 
 1. edit `data/links.json` (do not edit generated tables in `README.md` directly).
 2. add or update an entry with these fields:
@@ -37,7 +37,7 @@ review the dry run first. `--write` regenerates the api and readme as well.
    ```
 4. verify the new/updated entry appears correctly in `README.md` and `api/links.json`.
 
-# guidelines
+## guidelines
 
 - keep entries unique (avoid duplicate urls).
 - prefer stable, top-level urls unless a specific page is the reference.
@@ -46,7 +46,7 @@ review the dry run first. `--write` regenerates the api and readme as well.
 - keep changes focused and include both `data/links.json` and regenerated `README.md` in the same contribution.
 - boards live in `data/boards.json`. add a url to a board only after it exists in `data/links.json`.
 
-# development notes
+## development notes
 
 - readme generation is handled by [`scripts/build-readme.js`](scripts/build-readme.js) and the static api by [`scripts/build-api.js`](scripts/build-api.js) (node.js, no external dependencies).
 - validation is handled by [`scripts/validate.js`](scripts/validate.js). it checks the schema fields, the tag vocabulary, duplicate urls and dates.

@@ -201,7 +201,7 @@ function main() {
   const favorites = links.filter((link) => link.favorite).sort(byTitle);
 
   const llms = [
-    '# ramani',
+    '## ramani',
     '',
     '> ramani is a hand-curated map of ' + links.length + ' good, unsloppy, tasteful websites across ' +
       liveCategories.length + ' categories and ' + liveTags.length +
@@ -210,7 +210,7 @@ function main() {
     'ramani is a static site. the source data is at ' + SITE + 'data/links.json, the full index is at ' +
       SITE + 'llms-full.txt, and a compact json api is under ' + SITE + 'api/.',
     '',
-    '# data',
+    '## data',
     '',
     '- [links.json](' + SITE + 'api/links.json): every link, newest first.',
     '- [tags.json](' + SITE + 'api/tags.json): tag counts, groups and the controlled vocabulary.',
@@ -220,7 +220,7 @@ function main() {
     '- [schema](' + SITE + 'data/links.schema.json): json schema for the source data.',
     '- [source](https://github.com/' + REPO + '): the repository, issues and submit a link form.',
     '',
-    '# start here',
+    '## start here',
     '',
   ];
 
@@ -232,17 +232,17 @@ function main() {
     llms.push('- no favourites are marked yet.');
   }
 
-  llms.push('', '# categories', '');
+  llms.push('', '## categories', '');
   for (const category of liveCategories) {
     llms.push('- ' + category.label + ': ' + category.count + ' links');
   }
 
-  llms.push('', '# tags', '');
+  llms.push('', '## tags', '');
   for (const group of groups) {
     llms.push('- ' + group.name + ': ' + group.tags.join(', '));
   }
 
-  llms.push('', '# about', '');
+  llms.push('', '## about', '');
   llms.push('- made by shadrackovsky.');
   llms.push('- licence: mit.');
   llms.push('- contact: ' + siteEmail() + '.');
@@ -251,7 +251,7 @@ function main() {
   write('llms.txt', llms.join('\n'));
 
   const full = [
-    '# ramani full index',
+    '## ramani full index',
     '',
     '> ramani is a hand-curated map of ' + links.length + ' good, unsloppy, tasteful websites. ' +
       'every entry has a one-line note on why it is worth keeping, one category, and tags from a controlled vocabulary.',
@@ -263,7 +263,7 @@ function main() {
   for (const slug of CATEGORY_ORDER) {
     const items = links.filter((link) => link.category === slug).sort(byTitle);
     if (!items.length) continue;
-    full.push('# ' + label(slug), '');
+    full.push('## ' + label(slug), '');
     for (const link of items) {
       full.push(
         '- ' + mdLink(link.title, link.url) + ': ' + link.why +

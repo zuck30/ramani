@@ -1,4 +1,4 @@
-# ramani mcp
+## ramani mcp
 
 a local, dependency-free [model context protocol](https://modelcontextprotocol.io/) server over [`data/links.json`](../data/links.json). no api key, no network call, no database.
 
@@ -10,7 +10,7 @@ node mcp/server.js
 
 the server speaks json-rpc over stdio. stdout is reserved for the protocol, so never add `console.log` to the server or its imports. log to stderr instead.
 
-# opencode
+## opencode
 
 add this to your opencode config:
 
@@ -26,7 +26,7 @@ add this to your opencode config:
 }
 ```
 
-# claude desktop
+## claude desktop
 
 add this to `claude_desktop_config.json`:
 
@@ -41,7 +41,7 @@ add this to `claude_desktop_config.json`:
 }
 ```
 
-# tools
+## tools
 
 - `search_links`: ranked search over title, tags, why and category. filters by tag, category and favourite.
 - `get_link`: one entry by url or title.
@@ -52,7 +52,7 @@ add this to `claude_desktop_config.json`:
 - `validate_data`: the same checks as `scripts/validate.js`.
 - `add_link`: capture a url into a candidate entry. dry run by default; set `dry_run` to `false` to write and regenerate.
 
-# resources
+## resources
 
 - `ramani://links`
 - `ramani://tags`
@@ -63,11 +63,11 @@ add this to `claude_desktop_config.json`:
 - `ramani://style`
 - `ramani://agents`
 
-# prompts
+## prompts
 
 - `brief`: takes a `query` and an optional `limit`.
 
-# cli
+## cli
 
 the same search functions power [`bin/ramani`](../bin/ramani):
 

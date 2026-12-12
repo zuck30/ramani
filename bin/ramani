@@ -136,7 +136,7 @@ function openUrls(links, flag) {
 }
 
 function printLinks(links, heading) {
-  if (heading) process.stdout.write('# ' + heading + '\n\n');
+  if (heading) process.stdout.write('## ' + heading + '\n\n');
   if (!links.length) {
     process.stdout.write('no links matched. try a broader query or tag.\n');
     return;
@@ -157,7 +157,7 @@ function boardView(data, name, links) {
 }
 
 function printBoard(view) {
-  process.stdout.write('# board: ' + view.title + '\n\n');
+  process.stdout.write('## board: ' + view.title + '\n\n');
   if (view.description) process.stdout.write(view.description + '\n\n');
   if (!view.links.length) {
     process.stdout.write('empty board.\n');
@@ -170,7 +170,7 @@ function printBoard(view) {
 
 function printAdd(result) {
   if (result.ok && result.dry_run) {
-    process.stdout.write('# add: ' + result.entry.title + '\n\n');
+    process.stdout.write('## add: ' + result.entry.title + '\n\n');
     json(result.entry);
     if (result.notes && result.notes.length) {
       process.stdout.write('\nnotes:\n');
@@ -354,7 +354,7 @@ async function main() {
   if (command === 'tags') {
     const groups = search.tagReport(links, readTagGroups());
     if (flags.json === true) return json(groups);
-    process.stdout.write('# tags\n\n');
+    process.stdout.write('## tags\n\n');
     for (const group of groups) {
       process.stdout.write(group.name + '\n');
       for (const tag of group.tags) {
@@ -368,7 +368,7 @@ async function main() {
   if (command === 'categories') {
     const categories = search.categoryReport(links);
     if (flags.json === true) return json(categories);
-    process.stdout.write('# categories\n\n');
+    process.stdout.write('## categories\n\n');
     for (const category of categories) {
       process.stdout.write('- ' + category.label + ': ' + category.count + '\n');
     }
@@ -378,7 +378,7 @@ async function main() {
   if (command === 'stats') {
     const result = search.stats(links);
     if (flags.json === true) return json(result);
-    process.stdout.write('# stats\n\n');
+    process.stdout.write('## stats\n\n');
     process.stdout.write(result.links + ' links\n');
     process.stdout.write(result.tags + ' tags\n');
     process.stdout.write(result.categories + ' categories\n');
@@ -422,7 +422,7 @@ async function main() {
 
     if (action === 'list') {
       if (flags.json === true) return json(data.boards);
-      process.stdout.write('# boards\n\n');
+      process.stdout.write('## boards\n\n');
       if (!data.boards.length) {
         process.stdout.write('no boards yet. create one with ramani board create <name>.\n');
         return;
