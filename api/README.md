@@ -1,4 +1,4 @@
-# ramani api
+## ramani api
 
 read-only json generated from [`data/links.json`](../data/links.json) by [`scripts/build-api.js`](../scripts/build-api.js). no auth, no cookies, no rate limit.
 

@@ -1,8 +1,8 @@
-# agents
+## agents
 
 ramani is a static jekyll directory of hand-picked websites. this file is the contract for coding agents working in the repository. read it before changing anything.
 
-# source of truth
+## source of truth
 
 - [`data/links.json`](data/links.json) is the only content source.
 - [`data/links.schema.json`](data/links.schema.json) is the json schema for that file.
@@ -10,7 +10,7 @@ ramani is a static jekyll directory of hand-picked websites. this file is the co
 - [`scripts/lib/taxonomy.js`](scripts/lib/taxonomy.js) holds the category order.
 - [`README.md`](README.md), `api/`, [`llms.txt`](llms.txt) and [`llms-full.txt`](llms-full.txt) are generated. never edit them by hand.
 
-# commands
+## commands
 
 ```bash
 # check the data, vocabulary, duplicates and dates
@@ -50,7 +50,7 @@ RUBYOPT="-r./scripts/ruby4-compat.rb" bundle exec jekyll serve --baseurl "" --po
 
 run all three node scripts and the search checks before committing when the data, tags or scripts change.
 
-# adding a link
+## adding a link
 
 the fastest route is the cli. it fetches the title and description, suggests a category and tags, validates the candidate, and does not write until you pass `--write`:
 
@@ -85,7 +85,7 @@ node scripts/build-readme.js
 
 commit the data and every regenerated file together.
 
-# invariants
+## invariants
 
 - `url` must be the canonical `https` page and must be unique. duplicates are compared after dropping the protocol, a leading `www.`, the hash and a trailing slash.
 - `title` is one line, 1 to 120 characters.
@@ -106,7 +106,7 @@ commit the data and every regenerated file together.
 - never commit `.env`, `_config.local.yml` or a model api key. the chat secret lives in supabase.
 - the site must keep working without javascript. scripts only add search, filtering, the palette and the chat.
 
-# generated surfaces
+## generated surfaces
 
 `scripts/build-api.js` writes the machine-readable layer:
 
@@ -120,7 +120,7 @@ commit the data and every regenerated file together.
 
 `scripts/build-readme.js` writes `README.md`. both scripts are deterministic: the `updated` value is the newest `added` date, not the build time.
 
-# layout
+## layout
 
 - `index.html` is the home page: hero, search, tag filters, command palette, board and category deep links, and the grid.
 - `cli.md` is the public command line reference at `/cli/`.

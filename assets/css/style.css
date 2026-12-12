@@ -326,6 +326,20 @@ a{color:inherit}
   opacity:.75;
 }
 
+.sidebar-qr{
+  display:block;
+  width:max-content;
+  margin:auto auto 1.3rem;
+  padding:4px;
+  line-height:0;
+  border:1px solid var(--border);
+  background:#fff;
+  opacity:.85;
+  transition:opacity .15s ease;
+}
+.sidebar-qr:hover{opacity:1}
+.sidebar-qr img{display:block;width:112px;height:112px}
+
 .sidebar-actions{
   position:fixed;
   top:1.35rem;
@@ -950,6 +964,7 @@ html[data-theme="dark"] .theme-toggle .theme-icon[data-when="dark"]{display:bloc
     .sidebar{background:var(--bg)}
   }
   .brand-word{display:inline}
+  .sidebar-qr{display:none}
   .sidenav{display:none}
   .sidebar-actions{
     position:static;

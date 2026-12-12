@@ -39,7 +39,7 @@ function tagList(l) {
 }
 
 function linkUrl(url) {
-  // keep the README to a single '#' (the title heading)
+  // encode '#' in urls so a fragment never becomes a heading
   return String(url).replace(/#/g, '%23');
 }
 
@@ -88,7 +88,7 @@ function intro(links) {
 
     badges(links.length),
     '',
-    '# a map of the good, unsloppy, tasteful web: landing pages, saas dashboards, fintech, portfolios, developer tools, and sites across global, africa and tanzania.',
+    '## a map of the good, unsloppy, tasteful web: landing pages, saas dashboards, fintech, portfolios, developer tools, and sites across global, africa and tanzania.',
     '',
     `visit the [website](${SITE}) or browse the [tags](${SITE}tags/)`,
     '',
@@ -104,23 +104,23 @@ function intro(links) {
     '',
     'see [coding style](CODINGSTYLE.md) for the design language and code conventions.',
     '',
-    '# getting started',
+    '## getting started',
     '',
     'ramani is a static [jekyll](https://jekyllrb.com/) site backed by a single json data file. there is no database and no application server: the browser only loads html, one stylesheet and a few small vanilla-js scripts for search, filtering and the command palette. the same data is published as static json and plain text for agents.',
     '',
-    '# why jekyll and ruby?',
+    '## why jekyll and ruby?',
     '',
     '- **github pages builds it natively.** pushing to `main` runs jekyll in github actions and publishes the result, so hosting is free and requires no server.',
     '- **liquid keeps content and layout separate.** `data/links.json` is the only place links live; the home page, tag page and readme are all rendered from it.',
     '- **ruby is build-time only.** the language choice is about a mature static-site toolchain, not runtime dependencies. visitors download plain html, css and a few lines of javascript.',
     '- **it stays small and fast.** no bundler, hydration, cdn runtime or database means fast loads and easy long-term maintenance.',
     '',
-    '# requirements',
+    '## requirements',
     '',
     '- ruby 3.0+ and bundler (`gem install bundler`). ruby 4 works through the included compatibility shim.',
     '- node.js 20+ for the cli, mcp server, validation and generation. there are no npm dependencies.',
     '',
-    '# run it locally',
+    '## run it locally',
     '',
     '```bash',
     'bundle install',
@@ -142,7 +142,7 @@ function intro(links) {
     'python3 -m http.server 4000 --directory _site',
     '```',
     '',
-    '# add a link',
+    '## add a link',
     '',
     '1. add an object to [data/links.json](data/links.json):',
     '',
@@ -172,7 +172,7 @@ function intro(links) {
     '',
     'for a one-off suggestion, the [submit a link form](https://github.com/zuck30/ramani/issues/new?template=submit-a-link.yml) is enough.',
     '',
-    '# for agents',
+    '## for agents',
     '',
     'the map is also a machine-readable dataset. every surface is static, versioned in git and free of auth:',
     '',
@@ -189,7 +189,7 @@ function intro(links) {
     '',
     'coding agents should start with [AGENTS.md](AGENTS.md), which lists the commands and invariants. run `node scripts/validate.js` before committing.',
     '',
-    '# cli and mcp',
+    '## cli and mcp',
     '',
     'the repo ships a dependency-free cli and a local stdio mcp server. both read `data/links.json` directly.',
     '',
@@ -207,7 +207,7 @@ function intro(links) {
     '',
     '`add` is a dry run by default. add `--write` to append the entry and regenerate the api and readme. `brief --prompt` prints a ready-to-paste prompt without calling a model. `export` writes markdown for notes or a brief. `digest` shows new links in a time window. boards are named collections, published at `api/boards.json` and shareable as `/?board=name`. `mcp/server.js` exposes search, get, similar, random, brief, boards, stats, validation and add to any mcp client. see [mcp](mcp/README.md) for the config.',
     '',
-    '# project layout',
+    '## project layout',
     '',
     '<div align="center">',
     '',
@@ -264,7 +264,7 @@ function intro(links) {
     '',
     '</div>',
     '',
-    '# kambarage',
+    '## kambarage',
     '',
     'the site has a small chat panel called kambarage in the bottom right corner. it recommends links from the map and answers questions about the project itself. the page ranks the links in the browser and sends only a handful of candidates to a supabase edge function, which holds the api key and calls the model. the widget stays hidden until `chat.endpoint` is set in `_config.yml`. see [supabase](supabase/README.md) for the deploy steps.',
     '',
@@ -276,19 +276,19 @@ function intro(links) {
     '  <img src="assets/shot-3.png" alt="kambarage continuing in swahili and pointing to the tags page" width="760">',
     '</div>',
     '',
-    '# analytics',
+    '## analytics',
     '',
     'page views and card clicks are measured with [goatcounter](https://www.goatcounter.com/) when `analytics.goatcounter` holds a site code in `_config.yml`. the script is only included in production builds, so analytics stays off locally and stays off in production until a code is set. the counts are aggregate and cookie-free; no ip addresses, cookies or cross-site identifiers are stored. the [privacy page](https://zuck30.github.io/ramani/privacy/) has the full note.',
     '',
-    '# deployment',
+    '## deployment',
     '',
     'pushing to `main` triggers [.github/workflows/jekyll.yml](.github/workflows/jekyll.yml), which builds the site with `actions/jekyll-build-pages` and deploys it to github pages. the production base url is `/ramani`, matching `baseurl` in `_config.yml`.',
     '',
-    '# contributing',
+    '## contributing',
     '',
     'suggestions and new links are welcome. use the [submit a link form](https://github.com/zuck30/ramani/issues/new?template=submit-a-link.yml), see [contribution](CONTRIBUTION.md), or open a pull request. please keep tags to the vocabulary listed on the [tags page](https://zuck30.github.io/ramani/tags/).',
     '',
-    '# credits',
+    '## credits',
     '',
     'built with these, and grateful for them.',
     '',
@@ -324,7 +324,7 @@ function intro(links) {
     '',
     'the interface takes its design language from [opencode](https://opencode.ai/).',
     '',
-    '# license',
+    '## license',
     '',
     'released under the [mit license](LICENSE).',
     '',
@@ -350,7 +350,7 @@ function generateReadme(links) {
     .filter((l) => l.favorite)
     .sort((a, b) => a.title.localeCompare(b.title));
   if (favorites.length > 0) {
-    md += '# start here\n\n' + TABLE_HEADER;
+    md += '## start here\n\n' + TABLE_HEADER;
     for (const l of favorites) md += tableRow(l);
     md += '\n';
   }
@@ -359,7 +359,7 @@ function generateReadme(links) {
     const items = groups.get(cat);
     if (!items || items.length === 0) continue;
     items.sort((a, b) => a.title.localeCompare(b.title));
-    md += '# ' + label(cat) + '\n\n' + TABLE_HEADER;
+    md += '## ' + label(cat) + '\n\n' + TABLE_HEADER;
     for (const l of items) md += tableRow(l);
     md += '\n';
   }
@@ -374,7 +374,7 @@ function main() {
   }
 
   fs.writeFileSync(OUT_FILE, generateReadme(links));
-  console.log('README.md rebuilt: ' + links.length + ' links, lowercase, single-hash headings.');
+  console.log('README.md rebuilt: ' + links.length + ' links, lowercase, ## headings.');
 }
 
 main();

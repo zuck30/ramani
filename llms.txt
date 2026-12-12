@@ -1,10 +1,10 @@
-# ramani
+## ramani
 
 > ramani is a hand-curated map of 659 good, unsloppy, tasteful websites across 11 categories and 52 tags. every entry has a one-line note on why it is worth keeping. the data is released under the mit licence.
 
 ramani is a static site. the source data is at https://zuck30.github.io/ramani/data/links.json, the full index is at https://zuck30.github.io/ramani/llms-full.txt, and a compact json api is under https://zuck30.github.io/ramani/api/.
 
-# data
+## data
 
 - [links.json](https://zuck30.github.io/ramani/api/links.json): every link, newest first.
 - [tags.json](https://zuck30.github.io/ramani/api/tags.json): tag counts, groups and the controlled vocabulary.
@@ -14,7 +14,7 @@ ramani is a static site. the source data is at https://zuck30.github.io/ramani/d
 - [schema](https://zuck30.github.io/ramani/data/links.schema.json): json schema for the source data.
 - [source](https://github.com/zuck30/ramani): the repository, issues and submit a link form.
 
-# start here
+## start here
 
 - [Anduril](<https://www.anduril.com/>): Dark cinematic defence UI; great scroll reveals.
 - [Apify](<https://apify.com/>): Web scraping platform; playful yet technical brand.
@@ -25,7 +25,7 @@ ramani is a static site. the source data is at https://zuck30.github.io/ramani/d
 - [The Odin Project](<https://www.theodinproject.com/>): Free full-stack curriculum; the gold standard path.
 - [Untitled UI](<https://www.untitledui.com/react/components>): Best-in-class UI kit reference; every pattern solved.
 
-# categories
+## categories
 
 - landing pages: 100 links
 - saas dashboards: 142 links
@@ -39,7 +39,7 @@ ramani is a static site. the source data is at https://zuck30.github.io/ramani/d
 - resources: 139 links
 - reading: 39 links
 
-# tags
+## tags
 
 - theme: dark, light, colorful, monochrome
 - style: minimal, brutalist, glass, editorial, playful, cinematic
@@ -49,7 +49,7 @@ ramani is a static site. the source data is at https://zuck30.github.io/ramani/d
 - region: tanzania, kenya, africa, global
 - use: reference, template, tool, reading, portfolio
 
-# about
+## about
 
 - made by shadrackovsky.
 - licence: mit.

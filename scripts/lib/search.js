@@ -291,7 +291,7 @@ function digestLinks(links, options = {}) {
 }
 
 function exportMarkdown(query, links) {
-  const lines = ['# ramani export: ' + (query || 'all'), ''];
+  const lines = ['## ramani export: ' + (query || 'all'), ''];
 
   if (!links.length) {
     lines.push('no links matched.');
@@ -308,7 +308,7 @@ function exportMarkdown(query, links) {
 }
 
 function formatDigest(digest) {
-  const lines = ['# digest: since ' + digest.since, '', digest.count + ' new links', ''];
+  const lines = ['## digest: since ' + digest.since, '', digest.count + ' new links', ''];
   if (!digest.links.length) {
     lines.push('nothing new in that window.');
     return lines.join('\n');
@@ -394,7 +394,7 @@ function formatLink(link, rank) {
 }
 
 function formatBrief(brief) {
-  const lines = ['# brief: ' + (brief.query || 'untitled'), ''];
+  const lines = ['## brief: ' + (brief.query || 'untitled'), ''];
   if (!brief.picks.length) {
     lines.push('no links matched. try a broader query or tag.');
     return lines.join('\n');
