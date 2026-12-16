@@ -1,8 +1,8 @@
 ## ramani full index
 
-> ramani is a hand-curated map of 659 good, unsloppy, tasteful websites. every entry has a one-line note on why it is worth keeping, one category, and tags from a controlled vocabulary.
+> ramani is a hand-curated map of 660 good, unsloppy, tasteful websites. every entry has a one-line note on why it is worth keeping, one category, and tags from a controlled vocabulary.
 
-659 links, updated 2026-12-11. source: https://zuck30.github.io/ramani/api/links.json. licence: mit.
+660 links, updated 2026-12-16. source: https://zuck30.github.io/ramani/api/links.json. licence: mit.
 
 ## landing pages
 
@@ -566,6 +566,7 @@
 - [Google Labs](<https://labs.google/>): Google's experiments hub; playful product grid. (tags: ai, global, playful; added: 2026-11-12)
 - [GOV.UK](<https://www.gov.uk/>): UK government services and information portal; benchmark for clear public digital design. (tags: reference, global, minimal; added: 2026-11-17)
 - [GPUI Kit](<https://gpui-kit.com/>): Zed's GPUI components; native UI kit for Rust. (tags: dev, oss, tool, minimal; added: 2026-11-12)
+- [Health Vietnam](<https://healthvietnam.com/>): Multilingual evidence-based clinical encyclopedia and free browser-private WHO Asia-Pacific BMI, nutrition, and health calculators across 15 languages. (tags: health, reference, tool, api, global; added: 2026-12-16)
 - [Hotwire](<https://hotwired.dev/>): 37signals' HTML-over-the-wire toolkit; clear docs for Turbo and Stimulus without heavy JavaScript. (tags: dev, open-source, frontend, reference, global; added: 2026-11-30)
 - [ICANN](<https://www.icann.org/en>): Internet governance body; dry but authoritative. (tags: gov, reference, global; added: 2026-11-12)
 - [Iced](<https://iced.rs/>): Rust GUI library; Elm-inspired and tidy. (tags: dev, oss, tool; added: 2026-11-12)

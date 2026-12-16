@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generated_by": "scripts/build-api.js",
-  "updated": "2026-12-11",
+  "updated": "2026-12-16",
   "groups": [
     {
       "name": "theme",
@@ -98,7 +98,7 @@
   "tags": [
     {
       "name": "global",
-      "count": 241,
+      "count": 242,
       "categories": [
         "landing-pages",
         "saas-dashboards",
@@ -127,7 +127,7 @@
     },
     {
       "name": "tool",
-      "count": 188,
+      "count": 189,
       "categories": [
         "resources",
         "saas-dashboards",
@@ -169,7 +169,7 @@
     },
     {
       "name": "reference",
-      "count": 140,
+      "count": 141,
       "categories": [
         "education",
         "resources",
@@ -324,6 +324,16 @@
       ]
     },
     {
+      "name": "api",
+      "count": 22,
+      "categories": [
+        "resources",
+        "fintech",
+        "saas-dashboards",
+        "local-tanzania"
+      ]
+    },
+    {
       "name": "colorful",
       "count": 22,
       "categories": [
@@ -333,16 +343,6 @@
         "saas-dashboards",
         "agriculture-farms",
         "resources"
-      ]
-    },
-    {
-      "name": "api",
-      "count": 21,
-      "categories": [
-        "resources",
-        "fintech",
-        "saas-dashboards",
-        "local-tanzania"
       ]
     },
     {
@@ -447,6 +447,18 @@
       ]
     },
     {
+      "name": "health",
+      "count": 10,
+      "categories": [
+        "landing-pages",
+        "education",
+        "saas-dashboards",
+        "fintech",
+        "local-tanzania",
+        "resources"
+      ]
+    },
+    {
       "name": "reading",
       "count": 10,
       "categories": [
@@ -463,17 +475,6 @@
         "resources",
         "saas-dashboards",
         "portfolios-creative"
-      ]
-    },
-    {
-      "name": "health",
-      "count": 9,
-      "categories": [
-        "landing-pages",
-        "education",
-        "saas-dashboards",
-        "fintech",
-        "local-tanzania"
       ]
     },
     {

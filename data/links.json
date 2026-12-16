@@ -8745,5 +8745,20 @@
     "category": "saas-dashboards",
     "added": "2026-12-11",
     "favorite": false
+  },
+  {
+    "url": "https://healthvietnam.com/",
+    "title": "Health Vietnam",
+    "why": "Multilingual evidence-based clinical encyclopedia and free browser-private WHO Asia-Pacific BMI, nutrition, and health calculators across 15 languages.",
+    "tags": [
+      "health",
+      "reference",
+      "tool",
+      "api",
+      "global"
+    ],
+    "category": "resources",
+    "added": "2026-12-16",
+    "favorite": false
   }
 ]

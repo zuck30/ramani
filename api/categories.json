@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generated_by": "scripts/build-api.js",
-  "updated": "2026-12-11",
+  "updated": "2026-12-16",
   "count": 11,
   "categories": [
     {
@@ -52,7 +52,7 @@
     {
       "slug": "resources",
       "label": "resources",
-      "count": 139
+      "count": 140
     },
     {
       "slug": "reading",

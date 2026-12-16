@@ -8,6 +8,21 @@
   "generated_by": "scripts/build-api.js",
   "items": [
     {
+      "id": "https://healthvietnam.com/",
+      "url": "https://healthvietnam.com/",
+      "title": "Health Vietnam",
+      "content_text": "Multilingual evidence-based clinical encyclopedia and free browser-private WHO Asia-Pacific BMI, nutrition, and health calculators across 15 languages.\n\ncategory: resources\ntags: health, reference, tool, api, global",
+      "date_published": "2026-12-16T00:00:00Z",
+      "tags": [
+        "resources",
+        "health",
+        "reference",
+        "tool",
+        "api",
+        "global"
+      ]
+    },
+    {
       "id": "https://dotnet.microsoft.com/en-us/",
       "url": "https://dotnet.microsoft.com/en-us/",
       "title": ".NET",
@@ -396,19 +411,6 @@
         "landing-pages",
         "ai",
         "ml",
-        "global"
-      ]
-    },
-    {
-      "id": "https://geo-jobe.com/",
-      "url": "https://geo-jobe.com/",
-      "title": "GEO Jobe",
-      "content_text": "GIS consultancy simplifying Esri cloud migration, geospatial data and application development.\n\ncategory: landing pages\ntags: agency, tool, global",
-      "date_published": "2026-12-11T00:00:00Z",
-      "tags": [
-        "landing-pages",
-        "agency",
-        "tool",
         "global"
       ]
     }

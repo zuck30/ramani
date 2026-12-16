@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generated_by": "scripts/build-api.js",
-  "updated": "2026-12-11",
+  "updated": "2026-12-16",
   "title": "ramani",
   "description": "a map of the good, unsloppy, tasteful web.",
   "home_page_url": "https://zuck30.github.io/ramani/",
@@ -9,8 +9,24 @@
   "schema": "https://zuck30.github.io/ramani/data/links.schema.json",
   "license": "MIT",
   "order": "added descending, then title",
-  "count": 659,
+  "count": 660,
   "links": [
+    {
+      "id": "healthvietnam-com-666e49",
+      "url": "https://healthvietnam.com/",
+      "title": "Health Vietnam",
+      "why": "Multilingual evidence-based clinical encyclopedia and free browser-private WHO Asia-Pacific BMI, nutrition, and health calculators across 15 languages.",
+      "tags": [
+        "health",
+        "reference",
+        "tool",
+        "api",
+        "global"
+      ],
+      "category": "resources",
+      "added": "2026-12-16",
+      "favorite": false
+    },
     {
       "id": "dotnet-microsoft-com-en-us-f76843",
       "url": "https://dotnet.microsoft.com/en-us/",
